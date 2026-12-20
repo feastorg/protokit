@@ -1,0 +1,112 @@
+import contextlib
+import io
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import generate  # noqa: E402
+
+ITEM = """\
+name: {name}
+kind: board
+summary: "A board"
+source: {source}
+origin: null
+licence: CERN-OHL-S-2.0
+status: concept
+"""
+
+# A stand-in for a pkidl board file: each board writes its name, so a test sees which
+# board went where without pkidl.
+BOARD_PY = """\
+from pathlib import Path
+
+class Board:
+    def __init__(self, name):
+        self.name = name
+
+    def write(self, path):
+        Path(path).write_text(self.name)
+        return Path(path)
+
+boards = {boards}
+"""
+
+
+class GenerateTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / "LICENSES").mkdir()
+        (self.root / "LICENSES" / "CERN-OHL-S-2.0.txt").write_text("x")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def item(self, name, boards="{}", source="pkidl"):
+        d = self.root / "boards" / name
+        d.mkdir(parents=True)
+        (d / "item.yaml").write_text(ITEM.format(name=name, source=source))
+        (d / f"{name}.kicad_pro").write_text(json.dumps({"board": {"rules": 1}, "meta": {"filename": f"{name}.kicad_pro"}}))
+        if source == "pkidl":
+            (d / "board.py").write_text(BOARD_PY.format(boards=boards))
+        return d
+
+    def run_main(self):
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            code = generate.main(self.root)
+        return code, out.getvalue()
+
+    def test_each_board_is_written_into_its_folder_with_the_family_rules(self):
+        d = self.item("fam", '{"1x2": Board("fam_1x2"), "3x4": Board("fam_3x4")}')
+        code, out = self.run_main()
+        self.assertEqual(code, 0)
+        self.assertEqual((d / "1x2" / "fam_1x2.kicad_pcb").read_text(), "fam_1x2")
+        self.assertEqual((d / "3x4" / "fam_3x4.kicad_pcb").read_text(), "fam_3x4")
+        project = json.loads((d / "3x4" / "fam_3x4.kicad_pro").read_text())
+        self.assertEqual(project, {"board": {"rules": 1}, "meta": {"filename": "fam_3x4.kicad_pro"}})
+        self.assertIn("wrote boards/fam/1x2/fam_1x2.kicad_pcb", out)
+
+    def test_a_kicad_item_is_left_alone(self):
+        d = self.item("hand", source="kicad")
+        self.assertEqual(self.run_main(), (0, ""))
+        self.assertEqual(sorted(p.name for p in d.iterdir()), ["hand.kicad_pro", "item.yaml"])
+
+    def test_a_board_file_without_boards_is_an_error(self):
+        for i, boards in enumerate(("[]", "{}")):
+            with self.subTest(boards=boards):
+                self.item(f"fam{i}", boards)
+                with self.assertRaisesRegex(SystemExit, "defines no `boards`, each board by its folder"):
+                    self.run_main()
+                shutil.rmtree(self.root / "boards" / f"fam{i}")
+
+    def test_a_board_board_py_no_longer_makes_stops_the_run(self):
+        d = self.item("fam", '{"1x2": Board("fam_1x2")}')
+        for folder, name in (("9x9", "fam_9x9"), ("1x2", "fam_old")):
+            (d / folder).mkdir(exist_ok=True)
+            (d / folder / f"{name}.kicad_pcb").write_text("old")
+        with self.assertRaisesRegex(SystemExit, "boards/fam/1x2/fam_old.kicad_pcb\nboards/fam/9x9/fam_9x9.kicad_pcb"):
+            self.run_main()
+        self.assertEqual((d / "9x9" / "fam_9x9.kicad_pcb").read_text(), "old")
+
+    def test_a_rerun_overwrites_its_own_boards(self):
+        d = self.item("fam", '{"1x2": Board("fam_1x2")}')
+        self.run_main()
+        (d / "1x2" / "fam_1x2.kicad_pcb").write_text("edited")
+        self.assertEqual(self.run_main()[0], 0)
+        self.assertEqual((d / "1x2" / "fam_1x2.kicad_pcb").read_text(), "fam_1x2")
+
+    def test_item_yaml_errors_stop_the_run(self):
+        d = self.item("fam", '{"1x2": Board("fam_1x2")}')
+        (d / "item.yaml").write_text(ITEM.format(name="fam", source="pkidl") + "release: maybe\n")
+        with self.assertRaisesRegex(SystemExit, "item.yaml errors"):
+            self.run_main()
+        self.assertFalse((d / "1x2").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

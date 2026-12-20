@@ -1,0 +1,4 @@
+[submodule "lib/KiCad-Master-Lib"]
+	path = lib/KiCad-Master-Lib
+	url = https://github.com/feastorg/KiCad-Master-Lib
+	shallow = true
