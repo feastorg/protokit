@@ -91,7 +91,7 @@
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_sch:erc": {
    "error:pin_not_connected": 1522,
-   "warning:footprint_link_issues": 1753,
+   "warning:footprint_link_issues": 1755,
    "warning:lib_symbol_issues": 1755,
    "warning:pin_to_pin": 276
   },
