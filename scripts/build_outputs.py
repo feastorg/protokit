@@ -12,6 +12,7 @@ timestamps so the same files make the same zip, and build/outputs/MANIFEST.txt l
 each zip and what is in it.
 """
 
+import re
 import shutil
 import subprocess
 import sys
@@ -25,8 +26,10 @@ from kicad_check import TIMEOUT, kicad_cli  # noqa: E402
 
 OUTPUTS = Path("build") / "outputs"
 LAYERS = ["F.Cu", "B.Cu", "F.Paste", "B.Paste", "F.Silkscreen", "B.Silkscreen", "F.Mask", "B.Mask", "Edge.Cuts"]
-# The gerbers a fab cannot do without, by kicad-cli's file suffix.
-REQUIRED = ["F_Cu", "B_Cu", "F_Mask", "B_Mask", "Edge_Cuts"]
+# The gerbers a fab cannot do without, by their X2 file function: a board may name its
+# layers (grid-smt's copper is "Front" and "Back"), and its file names follow.
+REQUIRED = ["Copper,L1,Top", "Copper,L2,Bot", "Soldermask,Top", "Soldermask,Bot", "Profile"]
+FILE_FUNCTION = re.compile(r"%TF\.FileFunction,([^*]*)\*%")
 STAMP = (1980, 1, 1, 0, 0, 0)  # zip's earliest date: the same files make the same zip
 
 
@@ -60,11 +63,18 @@ def export(board: Path, out: Path) -> list[Path]:
         f"{board.name}: gerbers")
     run(["pcb", "export", "drill", "--excellon-separate-th", "-o", f"{out}/", str(board)], f"{board.name}: drill")
     files = sorted(p for p in out.iterdir() if p.is_file())
-    names = {p.name for p in files}
-    missing = [s for s in REQUIRED if f"{board.stem}-{s}.gbr" not in names]
-    if missing or not any(p.suffix == ".drl" for p in files):
-        raise RuntimeError(f"{board.name}: kicad-cli wrote no {', '.join(missing) or 'drill files'}: {sorted(names)}")
-    if "D01*" not in (out / f"{board.stem}-Edge_Cuts.gbr").read_text():
+    functions = {}
+    for f in files:
+        if f.suffix == ".gbr":
+            m = FILE_FUNCTION.search(f.read_text(errors="replace"))
+            if m:
+                functions[m.group(1)] = f
+    found = {r: next((f for fn, f in functions.items() if fn.startswith(r)), None) for r in REQUIRED}
+    missing = [r for r, f in found.items() if f is None]
+    if missing or not any(f.suffix == ".drl" for f in files):
+        raise RuntimeError(f"{board.name}: kicad-cli wrote no {'; '.join(missing) or 'drill files'}: "
+                           f"{sorted(f.name for f in files)}")
+    if "D01*" not in found["Profile"].read_text(errors="replace"):
         raise RuntimeError(f"{board.name}: the board outline (Edge.Cuts) draws nothing")
     return files
 

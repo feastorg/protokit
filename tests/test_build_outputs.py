@@ -32,10 +32,9 @@ if {fail!r} in args:
 out = Path(args[args.index("-o") + 1])
 stem = Path(args[-1]).stem
 if args[:3] == ["pcb", "export", "gerbers"]:
-    for layer in {layers!r}:
-        (out / f"{{stem}}-{{layer}}.gbr").write_text("G04 layer*")
-    if "Edge_Cuts" in {layers!r}:
-        (out / f"{{stem}}-Edge_Cuts.gbr").write_text({edge!r})
+    for name, function in {layers!r}:
+        body = {edge!r} if function.startswith("Profile") else "X0Y0D03*\\n"
+        (out / f"{{stem}}-{{name}}.gbr").write_text(f"%TF.FileFunction,{{function}}*%\\n{{body}}M02*\\n")
 if args[:3] == ["pcb", "export", "drill"]:
     (out / f"{{stem}}-PTH.drl").write_text("M48")
 """
@@ -64,9 +63,12 @@ class BuildOutputsTest(unittest.TestCase):
         (d / f"{name}.kicad_pcb").write_text("")
         (d / "item.yaml").write_text(ITEM.format(name=name, extra=extra))
 
-    def stub(self, layers=("F_Cu", "B_Cu", "F_Mask", "B_Mask", "Edge_Cuts"), edge="X0Y0D02*\nX1Y0D01*\n", fail="never"):
+    LAYERS = (("F_Cu", "Copper,L1,Top"), ("B_Cu", "Copper,L2,Bot"), ("F_Mask", "Soldermask,Top"),
+              ("B_Mask", "Soldermask,Bot"), ("Edge_Cuts", "Profile,NP"))
+
+    def stub(self, layers=LAYERS, edge="X0Y0D02*\nX1Y0D01*\n", fail="never"):
         script = self.root / "kicad_cli_stub.py"
-        script.write_text(STUB.format(log=str(self.log), layers=list(layers), edge=edge, fail=fail))
+        script.write_text(STUB.format(log=str(self.log), layers=[list(x) for x in layers], edge=edge, fail=fail))
         kicad_check.os.environ["KICAD_CLI"] = f"{sys.executable} {script}"
 
     def build(self):
@@ -133,9 +135,23 @@ class BuildOutputsTest(unittest.TestCase):
 
     def test_a_board_missing_a_mask_layer_is_an_error(self):
         self.widget("led-x")
-        self.stub(layers=("F_Cu", "B_Cu", "F_Mask", "Edge_Cuts"))
-        with self.assertRaisesRegex(RuntimeError, "led-x.kicad_pcb: kicad-cli wrote no B_Mask"):
+        self.stub(layers=[x for x in self.LAYERS if x[0] != "B_Mask"])
+        with self.assertRaisesRegex(RuntimeError, "led-x.kicad_pcb: kicad-cli wrote no Soldermask,Bot"):
             self.build()
+
+    def test_each_required_layer_missing_is_an_error(self):
+        self.widget("led-x")
+        for name, function in self.LAYERS:
+            with self.subTest(function=function):
+                self.stub(layers=[x for x in self.LAYERS if x[0] != name])
+                with self.assertRaisesRegex(RuntimeError, f"kicad-cli wrote no {function.split(',NP')[0]}"):
+                    self.build()
+
+    def test_copper_layers_with_their_own_names_are_found(self):
+        self.widget("led-x")
+        self.stub(layers=[("Front", "Copper,L1,Top"), ("Back", "Copper,L2,Bot")] + list(self.LAYERS[2:]))
+        self.assertEqual(self.build(), 0)
+        self.assertIn("led-x-Front.gbr", self.zip_names("led-x"))
 
     def test_a_board_whose_outline_draws_nothing_is_an_error(self):
         self.widget("led-x")
