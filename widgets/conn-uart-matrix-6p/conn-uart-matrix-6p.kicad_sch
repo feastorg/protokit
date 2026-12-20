@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "f981cbd3-fb9c-49c6-aedf-c8a4eb20de30")
 	(paper "A4")
 	(lib_symbols
@@ -9,8 +9,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at -1.27 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
@@ -20,42 +24,52 @@
 			)
 			(property "Value" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Footprint" "UART matrix v0.2:M1X6"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_locked" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -226,8 +240,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "JP"
 				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
@@ -237,6 +255,8 @@
 			)
 			(property "Value" ""
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
@@ -246,33 +266,41 @@
 			)
 			(property "Footprint" "UART matrix v0.2:FTDI_DEVICE_SIDE"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Connector which mates to FTDI basic or FTDI cable."
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_locked" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -443,8 +471,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "SJ"
 				(at 2.54 0.381 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
@@ -454,6 +486,8 @@
 			)
 			(property "Value" ""
 				(at 2.54 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
@@ -463,33 +497,41 @@
 			)
 			(property "Footprint" "UART matrix v0.2:SJ_2"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Solder Jumper 2 way solder jumper"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_locked" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -605,24 +647,6 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 0 5.08 270)
 					(length 2.54)
 					(name "1"
@@ -633,6 +657,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 0 0)
@@ -2358,13 +2400,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 162.56 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "05402874-5184-4bbd-b396-5ad55eb6a64e")
 		(property "Reference" "SJ16"
 			(at 165.1 121.539 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2374,39 +2420,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 165.1 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 162.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 162.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 162.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -2419,7 +2473,7 @@
 			(uuid "cec0bb35-2ced-4625-a80a-5a068b87b65b")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ16")
 					(unit 1)
@@ -2431,13 +2485,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 132.08 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "0958457d-e357-4bbd-9d94-ccbf4366257d")
 		(property "Reference" "SJ7"
 			(at 134.62 101.219 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2447,39 +2505,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 134.62 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 132.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 132.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 132.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2492,7 +2558,7 @@
 			(uuid "f3c82763-e7a8-401d-8fbc-feac1135bcef")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ7")
 					(unit 1)
@@ -2504,13 +2570,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 142.24 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "271f875b-817b-4c62-a41d-6faf2a7c44ba")
 		(property "Reference" "SJ8"
 			(at 144.78 101.219 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2520,39 +2590,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 144.78 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 142.24 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 142.24 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 142.24 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2565,7 +2643,7 @@
 			(uuid "27f1c1ea-14d7-4b1d-9ac1-48307b282907")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ8")
 					(unit 1)
@@ -2577,13 +2655,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 182.88 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "37c296da-c159-437a-ab6a-6b28e21d033d")
 		(property "Reference" "SJ12"
 			(at 185.42 101.219 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2593,39 +2675,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 185.42 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -2638,7 +2728,7 @@
 			(uuid "f4dae6a7-d0c7-41cc-9efb-e734f88f4f78")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ12")
 					(unit 1)
@@ -2650,13 +2740,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 152.4 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4189f322-2a2d-4db2-8294-b252ed03ddd6")
 		(property "Reference" "SJ3"
 			(at 154.94 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2666,39 +2760,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 154.94 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 152.4 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 152.4 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2711,7 +2813,7 @@
 			(uuid "47ce5053-f7cc-40c5-a996-173672dc94f4")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ3")
 					(unit 1)
@@ -2723,13 +2825,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 182.88 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bbcd7cc-ab8f-480a-a5b1-3e8532db9be3")
 		(property "Reference" "SJ6"
 			(at 185.42 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2739,39 +2845,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 185.42 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 182.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 182.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2784,7 +2898,7 @@
 			(uuid "72b1bcc8-5ecd-435b-9751-5a8765ecbad8")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ6")
 					(unit 1)
@@ -2796,13 +2910,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:CON_HEADER_1X06-PTH")
 		(at 106.68 106.68 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d265758-32e3-4047-8641-213b1b9fe02b")
 		(property "Reference" "J1"
 			(at 105.41 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2812,38 +2930,46 @@
 		)
 		(property "Value" "CON_HEADER_1X06-PTH"
 			(at 106.68 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:M1X6"
 			(at 106.68 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 106.68 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 106.68 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "5"
@@ -2865,7 +2991,7 @@
 			(uuid "294c5334-de97-4ba6-9fe4-75c8d866c6a1")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "J1")
 					(unit 1)
@@ -2877,13 +3003,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 132.08 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ddf84f6-7967-466a-94e5-e322761e68f0")
 		(property "Reference" "SJ13"
 			(at 134.62 121.539 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2893,39 +3023,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 134.62 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 132.08 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 132.08 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 132.08 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2938,7 +3076,7 @@
 			(uuid "c3f32cba-7914-48a7-a845-27338874618e")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ13")
 					(unit 1)
@@ -2950,13 +3088,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 172.72 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fbb0b20-15cf-4feb-8cf8-93728d45aa54")
 		(property "Reference" "SJ5"
 			(at 175.26 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -2966,39 +3108,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 175.26 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 172.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 172.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 172.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3011,7 +3161,7 @@
 			(uuid "af2c8878-fc3e-48f1-9d90-c1e23b6d5871")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ5")
 					(unit 1)
@@ -3023,13 +3173,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 152.4 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "73f1ec17-5624-43a2-8f27-edcb5360cbb0")
 		(property "Reference" "SJ9"
 			(at 154.94 101.219 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3039,39 +3193,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 154.94 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3084,7 +3246,7 @@
 			(uuid "b899f48d-041e-4af5-9e72-0c1969c2e4c5")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ9")
 					(unit 1)
@@ -3096,13 +3258,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 142.24 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "78c13f4a-dd4d-45dd-aef3-4a031f9e594d")
 		(property "Reference" "SJ2"
 			(at 144.78 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3112,39 +3278,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 144.78 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 142.24 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 142.24 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 142.24 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3157,7 +3331,7 @@
 			(uuid "f641a205-9f38-4171-bdd6-6fece5dcf0cb")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ2")
 					(unit 1)
@@ -3169,13 +3343,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 182.88 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "97dfd242-8e09-4d39-8dbf-8087fff29417")
 		(property "Reference" "SJ18"
 			(at 185.42 121.539 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3185,39 +3363,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 185.42 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 182.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 182.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3230,7 +3416,7 @@
 			(uuid "cfdd7aac-5c5b-4dd9-9794-dd4cf877380d")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ18")
 					(unit 1)
@@ -3242,13 +3428,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 162.56 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaff0595-f40a-41b3-b8d0-6513f8db5103")
 		(property "Reference" "SJ10"
 			(at 165.1 101.219 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3258,39 +3448,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 165.1 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 162.56 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 162.56 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 162.56 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -3303,7 +3501,7 @@
 			(uuid "be93c9be-3355-4dfb-bb47-4417b72b5038")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ10")
 					(unit 1)
@@ -3315,13 +3513,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 162.56 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b21ad83f-846e-4c8b-aa57-4c84b560805b")
 		(property "Reference" "SJ4"
 			(at 165.1 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3331,39 +3533,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 165.1 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 162.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3376,7 +3586,7 @@
 			(uuid "67bf01ca-4665-4bca-bc13-0f76701c6bea")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ4")
 					(unit 1)
@@ -3388,13 +3598,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 172.72 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8c2fad3-285c-4119-93df-20f5072b2a2f")
 		(property "Reference" "SJ11"
 			(at 175.26 101.219 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3404,39 +3618,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 175.26 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 172.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 172.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 172.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3449,7 +3671,7 @@
 			(uuid "915e5f97-5f3c-40ad-83d9-2664e5f87ce6")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ11")
 					(unit 1)
@@ -3461,13 +3683,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 172.72 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0a1f23f-f8c7-440b-9403-8a1a2550f917")
 		(property "Reference" "SJ17"
 			(at 175.26 121.539 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3477,39 +3703,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 175.26 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 172.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 172.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 172.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3522,7 +3756,7 @@
 			(uuid "379e8d60-c571-450c-89fe-9da12f69c4d4")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ17")
 					(unit 1)
@@ -3534,13 +3768,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 132.08 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4aaf17b-7151-4025-8b58-fe433e78f1aa")
 		(property "Reference" "SJ1"
 			(at 134.62 80.899 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3550,39 +3788,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 134.62 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 132.08 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 132.08 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 132.08 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3595,7 +3841,7 @@
 			(uuid "3c5205b1-8dca-460c-b32b-585ed2a74187")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ1")
 					(unit 1)
@@ -3607,13 +3853,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 142.24 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4d1556b-f987-4f03-9ae9-7ef38abe3a74")
 		(property "Reference" "SJ14"
 			(at 144.78 121.539 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3623,39 +3873,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 144.78 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -3668,7 +3926,7 @@
 			(uuid "add7d03f-dfd8-4336-ba1b-90e43ee120a2")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ14")
 					(unit 1)
@@ -3680,13 +3938,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:FTDI_DEVICE")
 		(at 111.76 86.36 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6ad85a0-f1a7-452d-945f-b9aa5969b181")
 		(property "Reference" "FTDI0"
 			(at 111.76 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3696,6 +3958,8 @@
 		)
 		(property "Value" "FTDI_DEVICE"
 			(at 111.76 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3705,29 +3969,35 @@
 		)
 		(property "Footprint" "UART matrix v0.2:FTDI_DEVICE_SIDE"
 			(at 111.76 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 111.76 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 111.76 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "P$1"
@@ -3749,7 +4019,7 @@
 			(uuid "82ca4ed4-6103-4f24-acb1-362ddc29875c")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "FTDI0")
 					(unit 1)
@@ -3761,13 +4031,17 @@
 		(lib_id "UART matrix v0.2-eagle-import:SOLDERJUMPER_2WAYT")
 		(at 152.4 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb1270b9-8f46-4a99-86f4-1e08d262b576")
 		(property "Reference" "SJ15"
 			(at 154.94 121.539 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -3777,39 +4051,47 @@
 		)
 		(property "Value" "SOLDERJUMPER_2WAYT"
 			(at 154.94 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "UART matrix v0.2:SJ_2"
 			(at 152.4 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 152.4 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -3822,7 +4104,7 @@
 			(uuid "c68094c8-aac2-443b-91bf-2a71728ba02e")
 		)
 		(instances
-			(project ""
+			(project "conn-uart-matrix-6p"
 				(path "/f981cbd3-fb9c-49c6-aedf-c8a4eb20de30"
 					(reference "SJ15")
 					(unit 1)
@@ -3835,5 +4117,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

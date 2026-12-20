@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(general
 		(thickness 1.6)
 		(legacy_teardrops no)
@@ -36,7 +36,20 @@
 	(setup
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
-		(tenting front back)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -45,15 +58,12 @@
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
-			(dashed_line_dash_ratio 12.000000)
-			(dashed_line_gap_ratio 3.000000)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
 			(plotframeref no)
 			(mode 1)
 			(useauxorigin no)
-			(hpglpennumber 1)
-			(hpglpenspeed 20)
-			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
 			(pdf_metadata yes)
@@ -77,11 +87,6 @@
 			(outputdirectory "")
 		)
 	)
-	(net 0 "")
-	(net 1 "DIN")
-	(net 2 "DOUT")
-	(net 3 "VDD")
-	(net 4 "GND")
 	(footprint "WS2812B breakout:1X03_LOCK_513"
 		(layer "F.Cu")
 		(uuid "1d9be39b-87b1-4e1e-9fbb-1765327669d3")
@@ -137,6 +142,7 @@
 				)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.715 -1.27)
 			(end 6.35 -0.635)
@@ -379,7 +385,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 3 "VDD")
+			(net "VDD")
 			(solder_mask_margin 0.0508)
 			(thermal_bridge_angle 0)
 			(uuid "6ac620b2-ab89-4a0f-9891-d118b5adfc75")
@@ -390,7 +396,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 2 "DOUT")
+			(net "DOUT")
 			(solder_mask_margin 0.0508)
 			(thermal_bridge_angle 0)
 			(uuid "3838476a-094a-4906-bdaf-bbd3edc76c6f")
@@ -401,7 +407,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 4 "GND")
+			(net "GND")
 			(solder_mask_margin 0.0508)
 			(thermal_bridge_angle 0)
 			(uuid "17ca5b29-528c-408b-863f-ad31569c5b04")
@@ -463,6 +469,7 @@
 				)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.4384 -2.616203)
 			(end -2.4384 -2.611121)
@@ -647,7 +654,7 @@
 			(at -2.577 -1.6 90)
 			(size 1.651 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 3 "VDD")
+			(net "VDD")
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -657,7 +664,7 @@
 			(at -2.577 1.6 90)
 			(size 1.651 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 2 "DOUT")
+			(net "DOUT")
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -667,7 +674,7 @@
 			(at 2.577 1.6 90)
 			(size 1.651 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 4 "GND")
+			(net "GND")
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -677,7 +684,7 @@
 			(at 2.577 -1.6 90)
 			(size 1.651 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 1 "DIN")
+			(net "DIN")
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -740,6 +747,7 @@
 				)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.27)
 			(end -0.635 1.27)
@@ -982,7 +990,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 4 "GND")
+			(net "GND")
 			(solder_mask_margin 0.0508)
 			(thermal_bridge_angle 0)
 			(uuid "60bbb5b8-e7d4-47ea-b4dc-258b711c66b4")
@@ -993,7 +1001,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 1 "DIN")
+			(net "DIN")
 			(solder_mask_margin 0.0508)
 			(thermal_bridge_angle 0)
 			(uuid "d0d663fc-9196-410c-a365-8216e8a21f29")
@@ -1004,7 +1012,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 3 "VDD")
+			(net "VDD")
 			(solder_mask_margin 0.0508)
 			(thermal_bridge_angle 0)
 			(uuid "86533b1e-9a12-4929-a176-afadba90d359")
@@ -1016,7 +1024,7 @@
 		(uuid "3035a63a-d423-4e29-8c30-678b5d5fa97c")
 		(at 148.5011 105.0036 90)
 		(property "Reference" "C1"
-			(at 1.905 0.9525 -0)
+			(at 1.905 0.9525 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "3ebf041e-ca66-476e-954e-6e337a3cdad7")
@@ -1029,7 +1037,7 @@
 			)
 		)
 		(property "Value" ".1uF"
-			(at -2.8575 1.27 -0)
+			(at -2.8575 1.27 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "dd13841d-ba1e-4a63-8c51-acce2842f7c7")
@@ -1042,7 +1050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ada37d27-6aa1-4154-9f8d-7da8ff429546")
@@ -1055,7 +1063,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 -90)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "125837c7-ae62-4da3-8ab2-06fc39042d1a")
@@ -1067,6 +1075,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.41 -0.635)
 			(end 0.41 -0.635)
@@ -1115,7 +1124,7 @@
 			(at -0.95 0 90)
 			(size 1.3 1.5)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net 3 "VDD")
+			(net "VDD")
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -1125,7 +1134,7 @@
 			(at 0.95 0 90)
 			(size 1.3 1.5)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net 4 "GND")
+			(net "GND")
 			(solder_mask_margin 0.0508)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -1174,26 +1183,6 @@
 		(uuid "dd4c83f3-6021-4090-ad52-941e8a198adf")
 	)
 	(gr_line
-		(start 149.7711 108.8136)
-		(end 149.1361 109.4486)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "0b7f28d0-a724-4fc3-9fac-82f838a6165d")
-	)
-	(gr_line
-		(start 149.1361 101.8286)
-		(end 149.1361 100.5586)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "218100b8-e537-45b6-8e4c-6f42f0e0ac27")
-	)
-	(gr_line
 		(start 147.2311 101.1936)
 		(end 149.7711 101.1936)
 		(stroke
@@ -1202,26 +1191,6 @@
 		)
 		(layer "B.SilkS")
 		(uuid "34628ab3-e33d-4197-abb2-fa37aa034562")
-	)
-	(gr_line
-		(start 149.1361 100.5586)
-		(end 149.7711 101.1936)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "3a406269-3162-4a28-bb3f-a871e609d055")
-	)
-	(gr_line
-		(start 149.1361 109.4486)
-		(end 149.1361 108.1786)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "8d2584b1-d6a6-48c1-8d19-f78abfee521e")
 	)
 	(gr_line
 		(start 147.2311 108.8136)
@@ -1234,14 +1203,24 @@
 		(uuid "915dc9c9-8aac-42f5-b3f3-79e225ea20cf")
 	)
 	(gr_line
-		(start 149.7711 101.1936)
-		(end 149.1361 101.8286)
+		(start 149.1361 100.5586)
+		(end 149.7711 101.1936)
 		(stroke
 			(width 0.508)
 			(type solid)
 		)
 		(layer "B.SilkS")
-		(uuid "e155adb3-a8ca-482f-bfc4-37f5ce1a3e15")
+		(uuid "3a406269-3162-4a28-bb3f-a871e609d055")
+	)
+	(gr_line
+		(start 149.1361 101.8286)
+		(end 149.1361 100.5586)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "218100b8-e537-45b6-8e4c-6f42f0e0ac27")
 	)
 	(gr_line
 		(start 149.1361 108.1786)
@@ -1254,14 +1233,66 @@
 		(uuid "ecb49941-036a-43a4-86b8-01a5eba4589d")
 	)
 	(gr_line
-		(start 153.5811 107.5436)
-		(end 153.5811 102.4636)
+		(start 149.1361 109.4486)
+		(end 149.1361 108.1786)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "8d2584b1-d6a6-48c1-8d19-f78abfee521e")
+	)
+	(gr_line
+		(start 149.7711 101.1936)
+		(end 149.1361 101.8286)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "e155adb3-a8ca-482f-bfc4-37f5ce1a3e15")
+	)
+	(gr_line
+		(start 149.7711 108.8136)
+		(end 149.1361 109.4486)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "0b7f28d0-a724-4fc3-9fac-82f838a6165d")
+	)
+	(gr_line
+		(start 143.4211 102.4636)
+		(end 143.4211 107.5436)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "Edge.Cuts")
-		(uuid "1231d688-c4e0-459d-bdb2-a54dcdf9b817")
+		(uuid "60238fc4-5f1f-4dbd-bc6a-1b9ecf269a98")
+	)
+	(gr_arc
+		(start 143.4211 102.4636)
+		(mid 144.165049 100.667549)
+		(end 145.9611 99.9236)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8abda915-039f-4d8e-84c7-da2def424e5c")
+	)
+	(gr_arc
+		(start 145.9611 110.0836)
+		(mid 144.165049 109.339651)
+		(end 143.4211 107.5436)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6f059ac1-64a8-4fb3-9ef8-359747d19e46")
 	)
 	(gr_line
 		(start 145.9611 110.0836)
@@ -1282,38 +1313,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "302a0c1f-a76f-4d19-82e8-3a13ab8f87e9")
-	)
-	(gr_line
-		(start 143.4211 102.4636)
-		(end 143.4211 107.5436)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "60238fc4-5f1f-4dbd-bc6a-1b9ecf269a98")
-	)
-	(gr_arc
-		(start 145.9611 110.0836)
-		(mid 144.165049 109.339651)
-		(end 143.4211 107.5436)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "6f059ac1-64a8-4fb3-9ef8-359747d19e46")
-	)
-	(gr_arc
-		(start 143.4211 102.4636)
-		(mid 144.165049 100.667549)
-		(end 145.9611 99.9236)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "8abda915-039f-4d8e-84c7-da2def424e5c")
 	)
 	(gr_arc
 		(start 151.0411 99.9236)
@@ -1336,6 +1335,16 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "d02347a5-08cb-4c29-8c09-a9634a09c5b1")
+	)
+	(gr_line
+		(start 153.5811 107.5436)
+		(end 153.5811 102.4636)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1231d688-c4e0-459d-bdb2-a54dcdf9b817")
 	)
 	(gr_text "I"
 		(at 145.6436 101.5111 0)
@@ -1373,18 +1382,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "+"
-		(at 148.5011 110.0836 0)
-		(layer "F.SilkS")
-		(uuid "c3c853e6-19b7-4b22-8a22-3aa180ff16b6")
-		(effects
-			(font
-				(size 1.775968 1.775968)
-				(thickness 0.154432)
-			)
-			(justify bottom)
-		)
-	)
 	(gr_text "O"
 		(at 150.4061 109.7661 0)
 		(layer "F.SilkS")
@@ -1395,6 +1392,18 @@
 				(thickness 0.1016)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "+"
+		(at 148.5011 110.0836 0)
+		(layer "F.SilkS")
+		(uuid "c3c853e6-19b7-4b22-8a22-3aa180ff16b6")
+		(effects
+			(font
+				(size 1.775968 1.775968)
+				(thickness 0.154432)
+			)
+			(justify bottom)
 		)
 	)
 	(gr_text "-"
@@ -1409,10 +1418,10 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "-\nO\n+"
-		(at 150.4061 105.0036 -0)
+	(gr_text "-\nI\n+"
+		(at 146.2786 105.0036 -0)
 		(layer "B.SilkS")
-		(uuid "3679190e-bb01-496f-beb7-52bb2096768d")
+		(uuid "e25d9d83-12ab-4b7c-b082-c4b7fbaf8e71")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -1421,10 +1430,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "-\nI\n+"
-		(at 146.2786 105.0036 -0)
+	(gr_text "-\nO\n+"
+		(at 150.4061 105.0036 -0)
 		(layer "B.SilkS")
-		(uuid "e25d9d83-12ab-4b7c-b082-c4b7fbaf8e71")
+		(uuid "3679190e-bb01-496f-beb7-52bb2096768d")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -1438,7 +1447,7 @@
 		(end 146.64159 103.05311)
 		(width 0.4064)
 		(layer "F.Cu")
-		(net 1)
+		(net "DIN")
 		(uuid "dbe6987b-dbb1-41da-ad25-d9fd78acc347")
 	)
 	(arc
@@ -1447,7 +1456,7 @@
 		(end 146.9011 102.4266)
 		(width 0.4064)
 		(layer "F.Cu")
-		(net 1)
+		(net "DIN")
 		(uuid "4ef3b42c-613c-4f6b-9d3d-f3321247eeef")
 	)
 	(segment
@@ -1455,7 +1464,7 @@
 		(end 150.360609 106.954091)
 		(width 0.4064)
 		(layer "F.Cu")
-		(net 2)
+		(net "DOUT")
 		(uuid "9e4723b0-9abe-4e4e-99af-2f7c1b54c027")
 	)
 	(arc
@@ -1464,7 +1473,7 @@
 		(end 150.1011 107.5806)
 		(width 0.4064)
 		(layer "F.Cu")
-		(net 2)
+		(net "DOUT")
 		(uuid "64234a9f-01b3-4e0d-bfe1-31dd6302638e")
 	)
 	(segment
@@ -1472,7 +1481,7 @@
 		(end 146.9011 107.5806)
 		(width 1.27)
 		(layer "F.Cu")
-		(net 3)
+		(net "VDD")
 		(uuid "caf8bbb7-33c6-4269-9980-3815b7285f3e")
 	)
 	(arc
@@ -1481,7 +1490,7 @@
 		(end 144.780425 107.5806)
 		(width 1.27)
 		(layer "F.Cu")
-		(net 3)
+		(net "VDD")
 		(uuid "78d9ffb8-e969-4df9-ad75-d953d80ad960")
 	)
 	(segment
@@ -1489,7 +1498,7 @@
 		(end 148.5011 107.5436)
 		(width 1.27)
 		(layer "B.Cu")
-		(net 3)
+		(net "VDD")
 		(uuid "257593c6-76fb-4ae0-921c-9240f75af3eb")
 	)
 	(segment
@@ -1497,7 +1506,7 @@
 		(end 148.5011 107.5436)
 		(width 1.27)
 		(layer "B.Cu")
-		(net 3)
+		(net "VDD")
 		(uuid "d63d105a-a357-4266-b982-38fc4c5408ab")
 	)
 	(segment
@@ -1505,7 +1514,7 @@
 		(end 144.8181 107.5436)
 		(width 1.27)
 		(layer "B.Cu")
-		(net 3)
+		(net "VDD")
 		(uuid "e266c662-8d28-427d-ac91-55cca251be5e")
 	)
 	(via
@@ -1513,7 +1522,17 @@
 		(size 0.9048)
 		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "1fecd238-5df6-4625-89fb-fea3181d92a2")
 	)
 	(via
@@ -1521,7 +1540,17 @@
 		(size 0.9048)
 		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "506009e6-96ce-4eb1-88cc-e470c7ebbdff")
 	)
 	(via
@@ -1529,7 +1558,17 @@
 		(size 0.9048)
 		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "a6031726-f697-4899-991c-6a896a9bcaf5")
 	)
 	(via
@@ -1537,12 +1576,21 @@
 		(size 0.9048)
 		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "b7db8896-9259-4ec8-8acb-708be45ba466")
 	)
 	(zone
-		(net 4)
-		(net_name "GND")
+		(net "GND")
 		(layer "F.Cu")
 		(uuid "f6b7d2b9-d312-4245-a35c-235295f58260")
 		(hatch edge 0.5)
@@ -1551,10 +1599,10 @@
 			(clearance 0.000001)
 		)
 		(min_thickness 0.2032)
-		(filled_areas_thickness no)
 		(fill yes
 			(thermal_gap 0.4564)
 			(thermal_bridge_width 0.4564)
+			(island_removal_mode 0)
 		)
 		(polygon
 			(pts
@@ -1694,8 +1742,7 @@
 		)
 	)
 	(zone
-		(net 4)
-		(net_name "GND")
+		(net "GND")
 		(layer "B.Cu")
 		(uuid "569ca202-e56f-4ac4-9daf-67dc49458abd")
 		(hatch edge 0.5)
@@ -1704,10 +1751,10 @@
 			(clearance 0.000001)
 		)
 		(min_thickness 0.2032)
-		(filled_areas_thickness no)
 		(fill yes
 			(thermal_gap 0.4564)
 			(thermal_bridge_width 0.4564)
+			(island_removal_mode 0)
 		)
 		(polygon
 			(pts

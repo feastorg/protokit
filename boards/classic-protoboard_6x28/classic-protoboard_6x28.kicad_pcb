@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(general
 		(thickness 1.6)
 		(legacy_teardrops no)
@@ -32,7 +32,20 @@
 	(setup
 		(pad_to_mask_clearance 0.05)
 		(allow_soldermask_bridges_in_footprints no)
-		(tenting front back)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
 		(grid_origin 24.13 24.13)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
@@ -42,15 +55,12 @@
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
-			(dashed_line_dash_ratio 12.000000)
-			(dashed_line_gap_ratio 3.000000)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
 			(plotframeref no)
 			(mode 1)
 			(useauxorigin no)
-			(hpglpennumber 1)
-			(hpglpenspeed 20)
-			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
 			(pdf_metadata yes)
@@ -74,7 +84,6 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(net 0 "")
 	(footprint "Proto:Proto_EdgePad_SMD_3.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f349d68")
@@ -128,6 +137,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -231,6 +241,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -334,6 +345,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -439,6 +451,7 @@
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -523,6 +536,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -628,6 +642,7 @@
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -712,6 +727,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -815,6 +831,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -918,6 +935,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -1023,6 +1041,7 @@
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -1107,6 +1126,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 0.762)
 			(end 0.762 0.762)
@@ -1212,6 +1232,7 @@
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -1296,6 +1317,7 @@
 			)
 		)
 		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
 				(xy -3.911352 4.271317) (xy -4.189341 4.633268) (xy -5.002847 4.636796) (xy -5.815647 4.640324)
@@ -2072,6 +2094,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd oval
 			(at 0 0)
 			(size 3.048 1.524)
@@ -2137,6 +2160,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 -0.762)
 			(end 0.762 -0.762)
@@ -2241,6 +2265,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd oval
 			(at 0 0)
 			(size 3.048 1.524)
@@ -2306,6 +2331,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.762 -0.762)
 			(end 0.762 -0.762)
@@ -2410,6 +2436,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd oval
 			(at 0 0)
 			(size 3.048 1.524)
@@ -2472,6 +2499,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd oval
 			(at 0 0)
 			(size 3.048 1.524)
@@ -2534,6 +2562,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd oval
 			(at 0 0)
 			(size 3.048 1.524)
@@ -2596,6 +2625,7 @@
 				(justify mirror)
 			)
 		)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd oval
 			(at 0 0)
 			(size 3.048 1.524)
@@ -2615,36 +2645,25 @@
 		(layer "Edge.Cuts")
 		(uuid "3c646371-90a0-4f8f-ba7d-2036be37f8e2")
 	)
-	(gr_text "R"
-		(at 155.012 118.718 0)
+	(gr_text "01"
+		(at 181.64 123.29 90)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d1d")
+		(uuid "00000000-0000-0000-0000-00005f349d67")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.508 0.508)
+				(thickness 0.127)
 			)
 		)
 	)
-	(gr_text "S"
-		(at 157.552 118.718 0)
+	(gr_text "02"
+		(at 181.64 125.83 90)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d1e")
+		(uuid "00000000-0000-0000-0000-00005f349e25")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "D"
-		(at 119.452 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d1f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.508 0.508)
+				(thickness 0.127)
 			)
 		)
 	)
@@ -2652,61 +2671,6 @@
 		(at 181.64 128.37 90)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-00005f349d20")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-		)
-	)
-	(gr_text "W"
-		(at 167.712 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d58")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "K"
-		(at 137.232 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d61")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "01"
-		(at 110.63 123.29 270)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d63")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-		)
-	)
-	(gr_text "I"
-		(at 132.152 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d65")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "01"
-		(at 181.64 123.29 90)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349d67")
 		(effects
 			(font
 				(size 0.508 0.508)
@@ -2725,6 +2689,39 @@
 			)
 		)
 	)
+	(gr_text "01"
+		(at 110.63 123.29 270)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349d63")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.127)
+			)
+		)
+	)
+	(gr_text "02"
+		(at 110.63 125.83 270)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e62")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.127)
+			)
+		)
+	)
+	(gr_text "03"
+		(at 110.63 128.37 270)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e42")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.127)
+			)
+		)
+	)
 	(gr_text "04"
 		(at 110.63 130.91 270)
 		(layer "F.SilkS")
@@ -2736,54 +2733,10 @@
 			)
 		)
 	)
-	(gr_text "H"
-		(at 129.612 135.482 0)
+	(gr_text "A"
+		(at 111.832 118.718 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349dbe")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "O"
-		(at 147.392 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349dc0")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "P"
-		(at 149.932 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349dff")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "E"
-		(at 121.992 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e00")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "J"
-		(at 134.692 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e02")
+		(uuid "00000000-0000-0000-0000-00005f349e4b")
 		(effects
 			(font
 				(size 1 1)
@@ -2802,87 +2755,10 @@
 			)
 		)
 	)
-	(gr_text "E"
-		(at 121.992 135.482 0)
+	(gr_text "B"
+		(at 114.372 118.718 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e24")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "02"
-		(at 181.64 125.83 90)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e25")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-		)
-	)
-	(gr_text "Q"
-		(at 152.472 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e26")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "S"
-		(at 157.552 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e28")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "H"
-		(at 129.612 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e29")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "I"
-		(at 132.152 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e2a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "N"
-		(at 144.852 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e2b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "M"
-		(at 142.312 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e2c")
+		(uuid "00000000-0000-0000-0000-00005f349e50")
 		(effects
 			(font
 				(size 1 1)
@@ -2902,50 +2778,6 @@
 		)
 	)
 	(gr_text "C"
-		(at 116.912 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e3f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "N"
-		(at 144.852 118.718 180)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e41")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "03"
-		(at 110.63 128.37 270)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e42")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-		)
-	)
-	(gr_text "J"
-		(at 134.692 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e43")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "C"
 		(at 116.912 118.718 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-00005f349e44")
@@ -2956,175 +2788,10 @@
 			)
 		)
 	)
-	(gr_text "F"
-		(at 124.532 135.482 0)
+	(gr_text "C"
+		(at 116.912 135.482 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e45")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "V"
-		(at 165.172 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e46")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "R"
-		(at 155.012 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e47")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "U"
-		(at 162.632 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e48")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "O"
-		(at 147.392 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e49")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "V"
-		(at 165.172 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e4a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "A"
-		(at 111.832 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e4b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "G"
-		(at 127.072 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e4c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "P"
-		(at 149.932 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e4d")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "X"
-		(at 170.252 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e4e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "K"
-		(at 137.232 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e4f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "B"
-		(at 114.372 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e50")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "L"
-		(at 139.772 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e59")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "02"
-		(at 110.63 125.83 270)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e62")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-		)
-	)
-	(gr_text "G"
-		(at 127.072 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e73")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "Q"
-		(at 152.472 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349e7e")
+		(uuid "00000000-0000-0000-0000-00005f349e3f")
 		(effects
 			(font
 				(size 1 1)
@@ -3143,10 +2810,10 @@
 			)
 		)
 	)
-	(gr_text "U"
-		(at 162.632 118.718 0)
+	(gr_text "D"
+		(at 119.452 135.482 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349ee4")
+		(uuid "00000000-0000-0000-0000-00005f349d1f")
 		(effects
 			(font
 				(size 1 1)
@@ -3154,10 +2821,10 @@
 			)
 		)
 	)
-	(gr_text "X"
-		(at 170.252 135.482 0)
+	(gr_text "E"
+		(at 121.992 118.718 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349ee5")
+		(uuid "00000000-0000-0000-0000-00005f349e00")
 		(effects
 			(font
 				(size 1 1)
@@ -3165,21 +2832,10 @@
 			)
 		)
 	)
-	(gr_text "W"
-		(at 167.712 118.718 0)
+	(gr_text "E"
+		(at 121.992 135.482 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349ee6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "M"
-		(at 142.312 135.482 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349ee8")
+		(uuid "00000000-0000-0000-0000-00005f349e24")
 		(effects
 			(font
 				(size 1 1)
@@ -3198,10 +2854,10 @@
 			)
 		)
 	)
-	(gr_text "T"
-		(at 160.092 135.482 0)
+	(gr_text "F"
+		(at 124.532 135.482 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349eea")
+		(uuid "00000000-0000-0000-0000-00005f349e45")
 		(effects
 			(font
 				(size 1 1)
@@ -3209,10 +2865,120 @@
 			)
 		)
 	)
-	(gr_text "T"
-		(at 160.092 118.718 0)
+	(gr_text "G"
+		(at 127.072 118.718 0)
 		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f349eec")
+		(uuid "00000000-0000-0000-0000-00005f349e73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "G"
+		(at 127.072 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "H"
+		(at 129.612 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e29")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "H"
+		(at 129.612 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349dbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "I"
+		(at 132.152 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "I"
+		(at 132.152 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349d65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "J"
+		(at 134.692 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "J"
+		(at 134.692 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e43")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "K"
+		(at 137.232 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e4f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "K"
+		(at 137.232 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349d61")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "L"
+		(at 139.772 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e59")
 		(effects
 			(font
 				(size 1 1)
@@ -3231,43 +2997,263 @@
 			)
 		)
 	)
+	(gr_text "M"
+		(at 142.312 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e2c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "M"
+		(at 142.312 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349ee8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "N"
+		(at 144.852 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "O"
+		(at 147.392 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e49")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "O"
+		(at 147.392 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349dc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "P"
+		(at 149.932 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "P"
+		(at 149.932 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349dff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Q"
+		(at 152.472 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Q"
+		(at 152.472 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e26")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "R"
+		(at 155.012 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349d1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "R"
+		(at 155.012 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "S"
+		(at 157.552 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349d1e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "S"
+		(at 157.552 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "T"
+		(at 160.092 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349eec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "T"
+		(at 160.092 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349eea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "U"
+		(at 162.632 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349ee4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "U"
+		(at 162.632 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e48")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "V"
+		(at 165.172 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e46")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "V"
+		(at 165.172 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e4a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "W"
+		(at 167.712 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349ee6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "W"
+		(at 167.712 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349d58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "X"
+		(at 170.252 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "X"
+		(at 170.252 135.482 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349ee5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "Y"
 		(at 172.792 118.718 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-00005f34a532")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "Z"
-		(at 175.332 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f34a534")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "A"
-		(at 177.872 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f34a536")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "B"
-		(at 180.412 118.718 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-00005f34a538")
 		(effects
 			(font
 				(size 1 1)
@@ -3287,9 +3273,31 @@
 		)
 	)
 	(gr_text "Z"
+		(at 175.332 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f34a534")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Z"
 		(at 175.332 135.482 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-00005f34a547")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 177.872 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f34a536")
 		(effects
 			(font
 				(size 1 1)
@@ -3309,6 +3317,17 @@
 		)
 	)
 	(gr_text "B"
+		(at 180.412 118.718 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f34a538")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "B"
 		(at 180.412 135.482 0)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-00005f34a54b")
@@ -3319,14 +3338,25 @@
 			)
 		)
 	)
-	(gr_text "G"
-		(at 127.07 135.48 0)
-		(layer "B.SilkS")
-		(uuid "01ac4ed2-f56a-4807-bd58-d20d7365cc00")
+	(gr_text "N"
+		(at 144.852 118.718 180)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-0000-0000-00005f349e41")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "01"
+		(at 181.668 123.29 90)
+		(layer "B.SilkS")
+		(uuid "f717c5c5-2d42-4f08-b84f-1bec833bfb73")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.127)
 			)
 			(justify mirror)
 		)
@@ -3335,582 +3365,6 @@
 		(at 181.668 125.83 90)
 		(layer "B.SilkS")
 		(uuid "0626aeb7-1e33-4437-85f8-3cf8a6a67704")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "W"
-		(at 167.72 118.71 0)
-		(layer "B.SilkS")
-		(uuid "07f22062-cfb3-4b65-8768-c242a2a6f3aa")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "B"
-		(at 114.37 135.48 0)
-		(layer "B.SilkS")
-		(uuid "0b50b652-82d3-4f31-9409-633e1b917719")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P"
-		(at 149.93 135.48 0)
-		(layer "B.SilkS")
-		(uuid "0f0ce15b-2984-4388-8f95-db9d6d96d2cc")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "O"
-		(at 147.4 118.71 0)
-		(layer "B.SilkS")
-		(uuid "154ab118-845a-4884-9f67-3d0de971434e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "X"
-		(at 170.26 118.71 0)
-		(layer "B.SilkS")
-		(uuid "20d90322-2369-449a-88af-14aeb5d7cacc")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "F"
-		(at 124.53 135.48 0)
-		(layer "B.SilkS")
-		(uuid "2142d394-bde3-4a3f-b5a5-ed2e676e6dc5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "C"
-		(at 116.91 135.48 0)
-		(layer "B.SilkS")
-		(uuid "240aecfa-6589-464a-8629-98a406c79ca1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "N"
-		(at 144.85 135.48 0)
-		(layer "B.SilkS")
-		(uuid "29d6c694-6449-4396-a8f1-c9ca763239fe")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "B"
-		(at 180.42 118.71 0)
-		(layer "B.SilkS")
-		(uuid "2c94a3e4-75fc-4cb9-8189-914d143e3894")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "L"
-		(at 139.78 118.71 0)
-		(layer "B.SilkS")
-		(uuid "31cbdd7f-353e-4d59-ad13-4ee4ed34537b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "04"
-		(at 181.668 130.91 90)
-		(layer "B.SilkS")
-		(uuid "32df9479-45cc-484e-9da9-f71a12976469")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "U"
-		(at 162.63 135.48 0)
-		(layer "B.SilkS")
-		(uuid "3c0149f8-0f7f-4cf3-b682-7821a7d9d422")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "Y"
-		(at 172.79 135.48 0)
-		(layer "B.SilkS")
-		(uuid "3c774565-6b04-457c-8ce2-b12e5b9b0c57")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H"
-		(at 129.61 135.48 0)
-		(layer "B.SilkS")
-		(uuid "4597ff4b-f3b6-49af-9e34-7489686b4b0e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J"
-		(at 134.69 135.48 0)
-		(layer "B.SilkS")
-		(uuid "45ac218b-7ea9-4e8e-b7a1-f0d490df1500")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "U"
-		(at 162.64 118.71 0)
-		(layer "B.SilkS")
-		(uuid "473672cc-6fbf-461d-81c7-fd70d338ce95")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "B"
-		(at 114.38 118.71 0)
-		(layer "B.SilkS")
-		(uuid "4a7ac26c-c645-4c3b-b3bf-389521b88014")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "B"
-		(at 180.41 135.48 0)
-		(layer "B.SilkS")
-		(uuid "5302ee15-53ce-4d23-95c4-927498721edd")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "D"
-		(at 119.45 135.48 0)
-		(layer "B.SilkS")
-		(uuid "539f4272-9733-4be0-953c-f88f52777775")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "X"
-		(at 170.25 135.48 0)
-		(layer "B.SilkS")
-		(uuid "554a210d-0ae8-4034-acbb-9affeada87b8")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "F"
-		(at 124.54 118.71 0)
-		(layer "B.SilkS")
-		(uuid "5bf7d964-3968-4982-a11d-d5f3a0c13da8")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "E"
-		(at 121.99 135.48 0)
-		(layer "B.SilkS")
-		(uuid "60e56455-b8f0-4916-b4d5-b988255a3374")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "V"
-		(at 165.17 135.48 0)
-		(layer "B.SilkS")
-		(uuid "61490516-daae-4217-9c1e-77b51d42ec83")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "N"
-		(at 144.86 118.71 180)
-		(layer "B.SilkS")
-		(uuid "631353e7-dddf-42a0-8538-5ecee68e5a6a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "S"
-		(at 157.56 118.71 0)
-		(layer "B.SilkS")
-		(uuid "690fad7c-c18b-48ee-af8c-0386bf2dce88")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "K"
-		(at 137.23 135.48 0)
-		(layer "B.SilkS")
-		(uuid "6e8eec41-62b5-49a5-aba0-30fb090a6c58")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "O"
-		(at 147.39 135.48 0)
-		(layer "B.SilkS")
-		(uuid "7272e15a-e7c2-4ef4-ac42-ce80b2b1633c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P"
-		(at 149.94 118.71 0)
-		(layer "B.SilkS")
-		(uuid "7c50771d-280f-42c2-a00c-3e1d2d911ca2")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "R"
-		(at 155.01 135.48 0)
-		(layer "B.SilkS")
-		(uuid "7cf6c35f-14ea-4397-8869-4b8b89556250")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H"
-		(at 129.62 118.71 0)
-		(layer "B.SilkS")
-		(uuid "7faf34e5-7c8b-437f-9af9-d252d1f26ffe")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "Y"
-		(at 172.8 118.71 0)
-		(layer "B.SilkS")
-		(uuid "83a51ce5-2483-4480-b541-b228237b1dc6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "E"
-		(at 122 118.71 0)
-		(layer "B.SilkS")
-		(uuid "857313aa-32fe-474c-9834-5da7a1ad9bfc")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "T"
-		(at 160.1 118.71 0)
-		(layer "B.SilkS")
-		(uuid "86611659-941e-47ed-819c-2c1079587fe8")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "04"
-		(at 110.628 130.91 270)
-		(layer "B.SilkS")
-		(uuid "8cfbfde9-3781-4057-ad5f-319967d2507c")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "T"
-		(at 160.09 135.48 0)
-		(layer "B.SilkS")
-		(uuid "8e8489ec-dfe0-4dac-86f8-f9e285ba55e1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "Q"
-		(at 152.47 135.48 0)
-		(layer "B.SilkS")
-		(uuid "97544dce-ae7e-447c-a0c0-eaf656844aa1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "R"
-		(at 155.02 118.71 0)
-		(layer "B.SilkS")
-		(uuid "9eef248d-a9d0-4f82-aaa5-f24e1df970f8")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "D"
-		(at 119.46 118.71 0)
-		(layer "B.SilkS")
-		(uuid "a6295a4d-c24c-4488-a4a8-524dcb79912a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "03"
-		(at 110.628 128.37 270)
-		(layer "B.SilkS")
-		(uuid "a9a86010-fbd4-4f4f-b682-7b7f286bab43")
-		(effects
-			(font
-				(size 0.508 0.508)
-				(thickness 0.127)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "A"
-		(at 111.83 135.48 0)
-		(layer "B.SilkS")
-		(uuid "abf6e7e5-1bc9-4433-9c3b-106bb925ab26")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "Z"
-		(at 175.34 118.71 0)
-		(layer "B.SilkS")
-		(uuid "b2da1e89-3899-47a4-a62c-6ac476c6d2ff")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "M"
-		(at 142.31 135.48 0)
-		(layer "B.SilkS")
-		(uuid "b5db1735-ac2d-4f32-9de6-be0708e99ae0")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "S"
-		(at 157.55 135.48 0)
-		(layer "B.SilkS")
-		(uuid "bb09478e-d950-4373-bb44-a4606ab244ac")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "A"
-		(at 177.88 118.71 0)
-		(layer "B.SilkS")
-		(uuid "bbbf6bdc-2dd2-485a-ba2c-69681db9b48e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "Q"
-		(at 152.48 118.71 0)
-		(layer "B.SilkS")
-		(uuid "c47024f7-c512-44de-9a25-87fcf88097c1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "C"
-		(at 116.92 118.71 0)
-		(layer "B.SilkS")
-		(uuid "c971c0a8-d0d2-44f1-a979-88f568c48101")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "W"
-		(at 167.71 135.48 0)
-		(layer "B.SilkS")
-		(uuid "ca5344fb-0a6d-4a7a-a21c-bb58cebb120e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "01"
-		(at 110.628 123.29 270)
-		(layer "B.SilkS")
-		(uuid "cf9648d1-5a7d-4a35-903f-7d80834a344d")
 		(effects
 			(font
 				(size 0.508 0.508)
@@ -3931,38 +3385,26 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "K"
-		(at 137.24 118.71 0)
+	(gr_text "04"
+		(at 181.668 130.91 90)
 		(layer "B.SilkS")
-		(uuid "d0bcc958-53a8-4843-bfe9-0a36c57815d6")
+		(uuid "32df9479-45cc-484e-9da9-f71a12976469")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.508 0.508)
+				(thickness 0.127)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "M"
-		(at 142.32 118.71 0)
+	(gr_text "01"
+		(at 110.628 123.29 270)
 		(layer "B.SilkS")
-		(uuid "d9214a0c-1f2b-4f9e-81e6-5011b6b3ce68")
+		(uuid "cf9648d1-5a7d-4a35-903f-7d80834a344d")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "V"
-		(at 165.18 118.71 0)
-		(layer "B.SilkS")
-		(uuid "d99dd43a-6e19-4834-a748-8c12054293e3")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.508 0.508)
+				(thickness 0.127)
 			)
 			(justify mirror)
 		)
@@ -3979,70 +3421,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Z"
-		(at 175.33 135.48 0)
+	(gr_text "03"
+		(at 110.628 128.37 270)
 		(layer "B.SilkS")
-		(uuid "ea3d5472-a0fe-4a35-8a38-2893ab4d4572")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "L"
-		(at 139.77 135.48 0)
-		(layer "B.SilkS")
-		(uuid "ec9cab2b-3b30-425a-88a2-500dee028d95")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "G"
-		(at 127.08 118.71 0)
-		(layer "B.SilkS")
-		(uuid "ef20fa57-80ca-4bac-95c4-7580ef975c7f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J"
-		(at 134.7 118.71 0)
-		(layer "B.SilkS")
-		(uuid "ef89397d-794c-416e-89e1-47ec99b77325")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "A"
-		(at 177.87 135.48 0)
-		(layer "B.SilkS")
-		(uuid "f5fde757-9d4b-4245-a367-81643e6bc0b5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "01"
-		(at 181.668 123.29 90)
-		(layer "B.SilkS")
-		(uuid "f717c5c5-2d42-4f08-b84f-1bec833bfb73")
+		(uuid "a9a86010-fbd4-4f4f-b682-7b7f286bab43")
 		(effects
 			(font
 				(size 0.508 0.508)
@@ -4051,10 +3433,22 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "I"
-		(at 132.16 118.71 0)
+	(gr_text "04"
+		(at 110.628 130.91 270)
 		(layer "B.SilkS")
-		(uuid "f7a2fdd7-f2ca-4124-b39d-e2b293894469")
+		(uuid "8cfbfde9-3781-4057-ad5f-319967d2507c")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.127)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 111.83 135.48 0)
+		(layer "B.SilkS")
+		(uuid "abf6e7e5-1bc9-4433-9c3b-106bb925ab26")
 		(effects
 			(font
 				(size 1 1)
@@ -4075,10 +3469,646 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "B"
+		(at 114.37 135.48 0)
+		(layer "B.SilkS")
+		(uuid "0b50b652-82d3-4f31-9409-633e1b917719")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "B"
+		(at 114.38 118.71 0)
+		(layer "B.SilkS")
+		(uuid "4a7ac26c-c645-4c3b-b3bf-389521b88014")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "C"
+		(at 116.91 135.48 0)
+		(layer "B.SilkS")
+		(uuid "240aecfa-6589-464a-8629-98a406c79ca1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "C"
+		(at 116.92 118.71 0)
+		(layer "B.SilkS")
+		(uuid "c971c0a8-d0d2-44f1-a979-88f568c48101")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D"
+		(at 119.45 135.48 0)
+		(layer "B.SilkS")
+		(uuid "539f4272-9733-4be0-953c-f88f52777775")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D"
+		(at 119.46 118.71 0)
+		(layer "B.SilkS")
+		(uuid "a6295a4d-c24c-4488-a4a8-524dcb79912a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "E"
+		(at 121.99 135.48 0)
+		(layer "B.SilkS")
+		(uuid "60e56455-b8f0-4916-b4d5-b988255a3374")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "E"
+		(at 122 118.71 0)
+		(layer "B.SilkS")
+		(uuid "857313aa-32fe-474c-9834-5da7a1ad9bfc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "F"
+		(at 124.53 135.48 0)
+		(layer "B.SilkS")
+		(uuid "2142d394-bde3-4a3f-b5a5-ed2e676e6dc5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "F"
+		(at 124.54 118.71 0)
+		(layer "B.SilkS")
+		(uuid "5bf7d964-3968-4982-a11d-d5f3a0c13da8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "G"
+		(at 127.07 135.48 0)
+		(layer "B.SilkS")
+		(uuid "01ac4ed2-f56a-4807-bd58-d20d7365cc00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "G"
+		(at 127.08 118.71 0)
+		(layer "B.SilkS")
+		(uuid "ef20fa57-80ca-4bac-95c4-7580ef975c7f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H"
+		(at 129.61 135.48 0)
+		(layer "B.SilkS")
+		(uuid "4597ff4b-f3b6-49af-9e34-7489686b4b0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H"
+		(at 129.62 118.71 0)
+		(layer "B.SilkS")
+		(uuid "7faf34e5-7c8b-437f-9af9-d252d1f26ffe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "I"
 		(at 132.15 135.48 0)
 		(layer "B.SilkS")
 		(uuid "ffabfdaf-5502-4a45-83cc-8499942b39c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "I"
+		(at 132.16 118.71 0)
+		(layer "B.SilkS")
+		(uuid "f7a2fdd7-f2ca-4124-b39d-e2b293894469")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "J"
+		(at 134.69 135.48 0)
+		(layer "B.SilkS")
+		(uuid "45ac218b-7ea9-4e8e-b7a1-f0d490df1500")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "J"
+		(at 134.7 118.71 0)
+		(layer "B.SilkS")
+		(uuid "ef89397d-794c-416e-89e1-47ec99b77325")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "K"
+		(at 137.23 135.48 0)
+		(layer "B.SilkS")
+		(uuid "6e8eec41-62b5-49a5-aba0-30fb090a6c58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "K"
+		(at 137.24 118.71 0)
+		(layer "B.SilkS")
+		(uuid "d0bcc958-53a8-4843-bfe9-0a36c57815d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "L"
+		(at 139.77 135.48 0)
+		(layer "B.SilkS")
+		(uuid "ec9cab2b-3b30-425a-88a2-500dee028d95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "L"
+		(at 139.78 118.71 0)
+		(layer "B.SilkS")
+		(uuid "31cbdd7f-353e-4d59-ad13-4ee4ed34537b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "M"
+		(at 142.31 135.48 0)
+		(layer "B.SilkS")
+		(uuid "b5db1735-ac2d-4f32-9de6-be0708e99ae0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "M"
+		(at 142.32 118.71 0)
+		(layer "B.SilkS")
+		(uuid "d9214a0c-1f2b-4f9e-81e6-5011b6b3ce68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "N"
+		(at 144.85 135.48 0)
+		(layer "B.SilkS")
+		(uuid "29d6c694-6449-4396-a8f1-c9ca763239fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "O"
+		(at 147.39 135.48 0)
+		(layer "B.SilkS")
+		(uuid "7272e15a-e7c2-4ef4-ac42-ce80b2b1633c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "O"
+		(at 147.4 118.71 0)
+		(layer "B.SilkS")
+		(uuid "154ab118-845a-4884-9f67-3d0de971434e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "P"
+		(at 149.93 135.48 0)
+		(layer "B.SilkS")
+		(uuid "0f0ce15b-2984-4388-8f95-db9d6d96d2cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "P"
+		(at 149.94 118.71 0)
+		(layer "B.SilkS")
+		(uuid "7c50771d-280f-42c2-a00c-3e1d2d911ca2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Q"
+		(at 152.47 135.48 0)
+		(layer "B.SilkS")
+		(uuid "97544dce-ae7e-447c-a0c0-eaf656844aa1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Q"
+		(at 152.48 118.71 0)
+		(layer "B.SilkS")
+		(uuid "c47024f7-c512-44de-9a25-87fcf88097c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "R"
+		(at 155.01 135.48 0)
+		(layer "B.SilkS")
+		(uuid "7cf6c35f-14ea-4397-8869-4b8b89556250")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "R"
+		(at 155.02 118.71 0)
+		(layer "B.SilkS")
+		(uuid "9eef248d-a9d0-4f82-aaa5-f24e1df970f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "S"
+		(at 157.55 135.48 0)
+		(layer "B.SilkS")
+		(uuid "bb09478e-d950-4373-bb44-a4606ab244ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "S"
+		(at 157.56 118.71 0)
+		(layer "B.SilkS")
+		(uuid "690fad7c-c18b-48ee-af8c-0386bf2dce88")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "T"
+		(at 160.09 135.48 0)
+		(layer "B.SilkS")
+		(uuid "8e8489ec-dfe0-4dac-86f8-f9e285ba55e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "T"
+		(at 160.1 118.71 0)
+		(layer "B.SilkS")
+		(uuid "86611659-941e-47ed-819c-2c1079587fe8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "U"
+		(at 162.63 135.48 0)
+		(layer "B.SilkS")
+		(uuid "3c0149f8-0f7f-4cf3-b682-7821a7d9d422")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "U"
+		(at 162.64 118.71 0)
+		(layer "B.SilkS")
+		(uuid "473672cc-6fbf-461d-81c7-fd70d338ce95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "V"
+		(at 165.17 135.48 0)
+		(layer "B.SilkS")
+		(uuid "61490516-daae-4217-9c1e-77b51d42ec83")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "V"
+		(at 165.18 118.71 0)
+		(layer "B.SilkS")
+		(uuid "d99dd43a-6e19-4834-a748-8c12054293e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "W"
+		(at 167.71 135.48 0)
+		(layer "B.SilkS")
+		(uuid "ca5344fb-0a6d-4a7a-a21c-bb58cebb120e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "W"
+		(at 167.72 118.71 0)
+		(layer "B.SilkS")
+		(uuid "07f22062-cfb3-4b65-8768-c242a2a6f3aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "X"
+		(at 170.25 135.48 0)
+		(layer "B.SilkS")
+		(uuid "554a210d-0ae8-4034-acbb-9affeada87b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "X"
+		(at 170.26 118.71 0)
+		(layer "B.SilkS")
+		(uuid "20d90322-2369-449a-88af-14aeb5d7cacc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Y"
+		(at 172.79 135.48 0)
+		(layer "B.SilkS")
+		(uuid "3c774565-6b04-457c-8ce2-b12e5b9b0c57")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Y"
+		(at 172.8 118.71 0)
+		(layer "B.SilkS")
+		(uuid "83a51ce5-2483-4480-b541-b228237b1dc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Z"
+		(at 175.33 135.48 0)
+		(layer "B.SilkS")
+		(uuid "ea3d5472-a0fe-4a35-8a38-2893ab4d4572")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Z"
+		(at 175.34 118.71 0)
+		(layer "B.SilkS")
+		(uuid "b2da1e89-3899-47a4-a62c-6ac476c6d2ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 177.87 135.48 0)
+		(layer "B.SilkS")
+		(uuid "f5fde757-9d4b-4245-a367-81643e6bc0b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 177.88 118.71 0)
+		(layer "B.SilkS")
+		(uuid "bbbf6bdc-2dd2-485a-ba2c-69681db9b48e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "B"
+		(at 180.41 135.48 0)
+		(layer "B.SilkS")
+		(uuid "5302ee15-53ce-4d23-95c4-927498721edd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "B"
+		(at 180.42 118.71 0)
+		(layer "B.SilkS")
+		(uuid "2c94a3e4-75fc-4cb9-8189-914d143e3894")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "N"
+		(at 144.86 118.71 180)
+		(layer "B.SilkS")
+		(uuid "631353e7-dddf-42a0-8538-5ecee68e5a6a")
 		(effects
 			(font
 				(size 1 1)
@@ -4168,8 +4198,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d21")
 	)
 	(via
@@ -4177,8 +4220,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d23")
 	)
 	(via
@@ -4186,8 +4242,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d26")
 	)
 	(via
@@ -4195,8 +4264,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d27")
 	)
 	(via
@@ -4204,8 +4286,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d2b")
 	)
 	(via
@@ -4213,8 +4308,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d2c")
 	)
 	(via
@@ -4222,8 +4330,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d2d")
 	)
 	(via
@@ -4231,8 +4352,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d2e")
 	)
 	(via
@@ -4240,8 +4374,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d2f")
 	)
 	(via
@@ -4249,8 +4396,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d31")
 	)
 	(via
@@ -4258,8 +4418,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d34")
 	)
 	(via
@@ -4267,8 +4440,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d36")
 	)
 	(via
@@ -4276,8 +4462,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d37")
 	)
 	(via
@@ -4285,8 +4484,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d38")
 	)
 	(via
@@ -4294,8 +4506,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d39")
 	)
 	(via
@@ -4303,8 +4528,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d3a")
 	)
 	(via
@@ -4312,8 +4550,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d3b")
 	)
 	(via
@@ -4321,8 +4572,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d3c")
 	)
 	(via
@@ -4330,8 +4594,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d3d")
 	)
 	(via
@@ -4339,8 +4616,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d3e")
 	)
 	(via
@@ -4348,8 +4638,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d40")
 	)
 	(via
@@ -4357,8 +4660,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d41")
 	)
 	(via
@@ -4366,8 +4682,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d42")
 	)
 	(via
@@ -4375,8 +4704,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d43")
 	)
 	(via
@@ -4384,8 +4726,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d45")
 	)
 	(via
@@ -4393,8 +4748,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d4a")
 	)
 	(via
@@ -4402,8 +4770,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d4b")
 	)
 	(via
@@ -4411,8 +4792,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d4d")
 	)
 	(via
@@ -4420,8 +4814,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d4e")
 	)
 	(via
@@ -4429,8 +4836,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d53")
 	)
 	(via
@@ -4438,8 +4858,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d54")
 	)
 	(via
@@ -4447,8 +4880,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d55")
 	)
 	(via
@@ -4456,8 +4902,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d56")
 	)
 	(via
@@ -4465,8 +4924,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d57")
 	)
 	(via
@@ -4474,8 +4946,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d66")
 	)
 	(via
@@ -4483,8 +4968,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d78")
 	)
 	(via
@@ -4492,8 +4990,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d79")
 	)
 	(via
@@ -4501,8 +5012,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d7a")
 	)
 	(via
@@ -4510,8 +5034,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d7b")
 	)
 	(via
@@ -4519,8 +5056,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d7e")
 	)
 	(via
@@ -4528,8 +5078,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d7f")
 	)
 	(via
@@ -4537,8 +5100,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d82")
 	)
 	(via
@@ -4546,8 +5122,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d86")
 	)
 	(via
@@ -4555,8 +5144,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d8b")
 	)
 	(via
@@ -4564,8 +5166,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d8c")
 	)
 	(via
@@ -4573,8 +5188,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d8d")
 	)
 	(via
@@ -4582,8 +5210,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d97")
 	)
 	(via
@@ -4591,8 +5232,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d98")
 	)
 	(via
@@ -4600,8 +5254,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d99")
 	)
 	(via
@@ -4609,8 +5276,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d9a")
 	)
 	(via
@@ -4618,8 +5298,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d9b")
 	)
 	(via
@@ -4627,8 +5320,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d9c")
 	)
 	(via
@@ -4636,8 +5342,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d9e")
 	)
 	(via
@@ -4645,8 +5364,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349d9f")
 	)
 	(via
@@ -4654,8 +5386,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349da0")
 	)
 	(via
@@ -4663,8 +5408,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349da1")
 	)
 	(via
@@ -4672,8 +5430,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dab")
 	)
 	(via
@@ -4681,8 +5452,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dac")
 	)
 	(via
@@ -4690,8 +5474,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dad")
 	)
 	(via
@@ -4699,8 +5496,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dae")
 	)
 	(via
@@ -4708,8 +5518,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349daf")
 	)
 	(via
@@ -4717,8 +5540,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db0")
 	)
 	(via
@@ -4726,8 +5562,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db1")
 	)
 	(via
@@ -4735,8 +5584,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db2")
 	)
 	(via
@@ -4744,8 +5606,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db3")
 	)
 	(via
@@ -4753,8 +5628,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db4")
 	)
 	(via
@@ -4762,8 +5650,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db5")
 	)
 	(via
@@ -4771,8 +5672,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db6")
 	)
 	(via
@@ -4780,8 +5694,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349db7")
 	)
 	(via
@@ -4789,8 +5716,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dc9")
 	)
 	(via
@@ -4798,8 +5738,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dca")
 	)
 	(via
@@ -4807,8 +5760,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dcb")
 	)
 	(via
@@ -4816,8 +5782,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dcc")
 	)
 	(via
@@ -4825,8 +5804,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dcf")
 	)
 	(via
@@ -4834,8 +5826,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd0")
 	)
 	(via
@@ -4843,8 +5848,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd1")
 	)
 	(via
@@ -4852,8 +5870,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd3")
 	)
 	(via
@@ -4861,8 +5892,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd4")
 	)
 	(via
@@ -4870,8 +5914,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd5")
 	)
 	(via
@@ -4879,8 +5936,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd6")
 	)
 	(via
@@ -4888,8 +5958,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd7")
 	)
 	(via
@@ -4897,8 +5980,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd8")
 	)
 	(via
@@ -4906,8 +6002,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dd9")
 	)
 	(via
@@ -4915,8 +6024,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dda")
 	)
 	(via
@@ -4924,8 +6046,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ddb")
 	)
 	(via
@@ -4933,8 +6068,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ddc")
 	)
 	(via
@@ -4942,8 +6090,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ddd")
 	)
 	(via
@@ -4951,8 +6112,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dde")
 	)
 	(via
@@ -4960,8 +6134,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ddf")
 	)
 	(via
@@ -4969,8 +6156,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349de0")
 	)
 	(via
@@ -4978,8 +6178,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349de1")
 	)
 	(via
@@ -4987,8 +6200,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349de9")
 	)
 	(via
@@ -4996,8 +6222,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349dea")
 	)
 	(via
@@ -5005,8 +6244,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349deb")
 	)
 	(via
@@ -5014,8 +6266,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ded")
 	)
 	(via
@@ -5023,8 +6288,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349def")
 	)
 	(via
@@ -5032,8 +6310,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349df0")
 	)
 	(via
@@ -5041,8 +6332,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349df1")
 	)
 	(via
@@ -5050,8 +6354,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349df3")
 	)
 	(via
@@ -5059,8 +6376,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349df4")
 	)
 	(via
@@ -5068,8 +6398,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349df6")
 	)
 	(via
@@ -5077,8 +6420,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e03")
 	)
 	(via
@@ -5086,8 +6442,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e05")
 	)
 	(via
@@ -5095,8 +6464,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e06")
 	)
 	(via
@@ -5104,8 +6486,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e19")
 	)
 	(via
@@ -5113,8 +6508,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e1e")
 	)
 	(via
@@ -5122,8 +6530,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e22")
 	)
 	(via
@@ -5131,8 +6552,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e36")
 	)
 	(via
@@ -5140,8 +6574,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e8f")
 	)
 	(via
@@ -5149,8 +6596,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e92")
 	)
 	(via
@@ -5158,8 +6618,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e94")
 	)
 	(via
@@ -5167,8 +6640,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e95")
 	)
 	(via
@@ -5176,8 +6662,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e96")
 	)
 	(via
@@ -5185,8 +6684,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349e98")
 	)
 	(via
@@ -5194,8 +6706,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349eb6")
 	)
 	(via
@@ -5203,8 +6728,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349eb7")
 	)
 	(via
@@ -5212,8 +6750,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349eb9")
 	)
 	(via
@@ -5221,8 +6772,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349eba")
 	)
 	(via
@@ -5230,8 +6794,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ebb")
 	)
 	(via
@@ -5239,8 +6816,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ebc")
 	)
 	(via
@@ -5248,8 +6838,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ebd")
 	)
 	(via
@@ -5257,8 +6860,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ebe")
 	)
 	(via
@@ -5266,8 +6882,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ebf")
 	)
 	(via
@@ -5275,8 +6904,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ec0")
 	)
 	(via
@@ -5284,8 +6926,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ec3")
 	)
 	(via
@@ -5293,8 +6948,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ec4")
 	)
 	(via
@@ -5302,8 +6970,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ec9")
 	)
 	(via
@@ -5311,8 +6992,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349eca")
 	)
 	(via
@@ -5320,8 +7014,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ecb")
 	)
 	(via
@@ -5329,8 +7036,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ed0")
 	)
 	(via
@@ -5338,8 +7058,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ed5")
 	)
 	(via
@@ -5347,8 +7080,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ed6")
 	)
 	(via
@@ -5356,8 +7102,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ed7")
 	)
 	(via
@@ -5365,8 +7124,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ed8")
 	)
 	(via
@@ -5374,8 +7146,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ed9")
 	)
 	(via
@@ -5383,8 +7168,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349eda")
 	)
 	(via
@@ -5392,8 +7190,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349edb")
 	)
 	(via
@@ -5401,8 +7212,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349edc")
 	)
 	(via
@@ -5410,8 +7234,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349edd")
 	)
 	(via
@@ -5419,8 +7256,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ede")
 	)
 	(via
@@ -5428,8 +7278,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349edf")
 	)
 	(via
@@ -5437,8 +7300,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ee0")
 	)
 	(via
@@ -5446,8 +7322,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ee1")
 	)
 	(via
@@ -5455,8 +7344,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f349ee2")
 	)
 	(via
@@ -5464,8 +7366,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a4f6")
 	)
 	(via
@@ -5473,8 +7388,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a4f8")
 	)
 	(via
@@ -5482,8 +7410,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a4fa")
 	)
 	(via
@@ -5491,8 +7432,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a4fc")
 	)
 	(via
@@ -5500,8 +7454,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a4ff")
 	)
 	(via
@@ -5509,8 +7476,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a501")
 	)
 	(via
@@ -5518,8 +7498,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a503")
 	)
 	(via
@@ -5527,8 +7520,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a505")
 	)
 	(via
@@ -5536,8 +7542,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a508")
 	)
 	(via
@@ -5545,8 +7564,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a50a")
 	)
 	(via
@@ -5554,8 +7586,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a50c")
 	)
 	(via
@@ -5563,8 +7608,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a50e")
 	)
 	(via
@@ -5572,8 +7630,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a511")
 	)
 	(via
@@ -5581,8 +7652,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a513")
 	)
 	(via
@@ -5590,8 +7674,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a515")
 	)
 	(via
@@ -5599,8 +7696,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a517")
 	)
 	(via
@@ -5608,8 +7718,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a51a")
 	)
 	(via
@@ -5617,8 +7740,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a51c")
 	)
 	(via
@@ -5626,8 +7762,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a51e")
 	)
 	(via
@@ -5635,8 +7784,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a520")
 	)
 	(via
@@ -5644,8 +7806,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a523")
 	)
 	(via
@@ -5653,8 +7828,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a525")
 	)
 	(via
@@ -5662,8 +7850,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a527")
 	)
 	(via
@@ -5671,8 +7872,21 @@
 		(size 2)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
-		(tenting none)
-		(net 0)
+		(tenting
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "")
 		(uuid "00000000-0000-0000-0000-00005f34a529")
 	)
 	(embedded_fonts no)
