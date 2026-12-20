@@ -4233,7 +4233,7 @@
 	)
 	(dimension
 		(type aligned)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "1f673a59-64f1-427b-af36-e3d6e43c7d60")
 		(pts
 			(xy 138.9761 124.0536) (xy 158.0261 124.0536)
@@ -4257,7 +4257,7 @@
 		)
 		(gr_text "19.05 mm"
 			(at 148.5011 126.0856 0)
-			(layer "Edge.Cuts")
+			(layer "Dwgs.User")
 			(uuid "1f673a59-64f1-427b-af36-e3d6e43c7d60")
 			(effects
 				(font
@@ -4269,7 +4269,7 @@
 	)
 	(dimension
 		(type aligned)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "c460faec-d2bb-4762-8434-6d250b39f10d")
 		(pts
 			(xy 138.9761 124.0536) (xy 138.9761 85.9536)
@@ -4293,7 +4293,7 @@
 		)
 		(gr_text "38.10 mm"
 			(at 123.228104 105.0036 90)
-			(layer "Edge.Cuts")
+			(layer "Dwgs.User")
 			(uuid "c460faec-d2bb-4762-8434-6d250b39f10d")
 			(effects
 				(font
