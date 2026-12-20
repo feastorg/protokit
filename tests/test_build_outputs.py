@@ -63,8 +63,9 @@ class BuildOutputsTest(unittest.TestCase):
         (d / f"{name}.kicad_pcb").write_text("")
         (d / "item.yaml").write_text(ITEM.format(name=name, extra=extra))
 
-    LAYERS = (("F_Cu", "Copper,L1,Top"), ("B_Cu", "Copper,L2,Bot"), ("F_Mask", "Soldermask,Top"),
-              ("B_Mask", "Soldermask,Bot"), ("Edge_Cuts", "Profile,NP"))
+    LAYERS = (("F_Cu", "Copper,L1,Top"), ("B_Cu", "Copper,L2,Bot"), ("F_Paste", "Paste,Top"),
+              ("B_Paste", "Paste,Bot"), ("F_Silkscreen", "Legend,Top"), ("B_Silkscreen", "Legend,Bot"),
+              ("F_Mask", "Soldermask,Top"), ("B_Mask", "Soldermask,Bot"), ("Edge_Cuts", "Profile,NP"))
 
     def stub(self, layers=LAYERS, edge="X0Y0D02*\nX1Y0D01*\n", fail="never"):
         script = self.root / "kicad_cli_stub.py"
@@ -83,8 +84,7 @@ class BuildOutputsTest(unittest.TestCase):
         self.widget("led-x")
         self.stub()
         self.assertEqual(self.build(), 0)
-        self.assertEqual(self.zip_names("led-x"), ["led-x-B_Cu.gbr", "led-x-B_Mask.gbr", "led-x-Edge_Cuts.gbr",
-                                                   "led-x-F_Cu.gbr", "led-x-F_Mask.gbr", "led-x-PTH.drl"])
+        self.assertEqual(self.zip_names("led-x"), sorted([f"led-x-{n}.gbr" for n, _ in self.LAYERS] + ["led-x-PTH.drl"]))
         self.assertIn("led-x.zip  (widgets/led-x/led-x.kicad_pcb)",
                       (self.root / "build" / "outputs" / "MANIFEST.txt").read_text())
 
@@ -96,7 +96,7 @@ class BuildOutputsTest(unittest.TestCase):
         self.assertFalse((self.root / "build" / "outputs" / "relay-y.zip").exists())
         self.assertTrue((self.root / "build" / "outputs" / "led-x.zip").exists())
 
-    def test_gerbers_are_one_fixed_layer_set_and_drills_split_plated_holes(self):
+    def test_gerbers_are_one_fixed_layer_set_with_zones_refilled_and_silk_clipped(self):
         self.widget("led-x")
         self.stub()
         self.build()
@@ -104,8 +104,10 @@ class BuildOutputsTest(unittest.TestCase):
         gerbers = next(c for c in calls if c[:3] == ["pcb", "export", "gerbers"])
         drill = next(c for c in calls if c[:3] == ["pcb", "export", "drill"])
         self.assertNotIn("--board-plot-params", gerbers)
-        self.assertEqual(gerbers[gerbers.index("--layers") + 1], ",".join(build_outputs.LAYERS))
-        self.assertIn("Edge.Cuts", build_outputs.LAYERS)
+        self.assertEqual(gerbers[gerbers.index("--layers") + 1],
+                         "F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts")
+        self.assertIn("--check-zones", gerbers)
+        self.assertIn("--subtract-soldermask", gerbers)
         self.assertIn("--no-protel-ext", gerbers)
         self.assertIn("--excellon-separate-th", drill)
 
@@ -155,9 +157,59 @@ class BuildOutputsTest(unittest.TestCase):
 
     def test_a_board_whose_outline_draws_nothing_is_an_error(self):
         self.widget("led-x")
-        self.stub(edge="G04 empty*\nM02*\n")
-        with self.assertRaisesRegex(RuntimeError, "the board outline \\(Edge.Cuts\\) draws nothing"):
+        for edge in ("G04 empty*\nM02*\n", "X0Y0D02*\nX1Y0D02*\n"):
+            with self.subTest(edge=edge):
+                self.stub(edge=edge)
+                with self.assertRaisesRegex(RuntimeError, "the board outline \\(Edge.Cuts\\) draws nothing"):
+                    self.build()
+
+    def test_a_board_without_drill_files_is_an_error(self):
+        self.widget("led-x")
+        self.stub(fail="never-drill")
+        (self.root / "kicad_cli_stub.py").write_text(
+            (self.root / "kicad_cli_stub.py").read_text().replace('write_text("M48")', 'parent.mkdir(exist_ok=True)'))
+        with self.assertRaisesRegex(RuntimeError, "kicad-cli wrote no drill files"):
             self.build()
+
+    def test_two_boards_with_the_same_file_name_are_an_error(self):
+        self.widget("led-x")
+        other = self.root / "widgets" / "led-y" / "v2"
+        self.widget("led-y")
+        other.mkdir()
+        (other / "led-x.kicad_pcb").write_text("")
+        self.stub()
+        with self.assertRaisesRegex(SystemExit, "two boards would make the same zip: led-x"):
+            self.build()
+
+    def test_a_rebuild_removes_the_last_build(self):
+        self.widget("led-x")
+        self.stub()
+        stale = self.root / "build" / "outputs" / "gone.zip"
+        stale.parent.mkdir(parents=True)
+        stale.write_text("x")
+        self.build()
+        self.assertFalse(stale.exists())
+
+    def test_the_manifest_lists_each_zip_s_files(self):
+        self.widget("led-x")
+        self.stub()
+        self.build()
+        manifest = (self.root / "build" / "outputs" / "MANIFEST.txt").read_text().splitlines()
+        self.assertIn("  led-x-PTH.drl", manifest)
+        self.assertIn("  led-x-F_Silkscreen.gbr", manifest)
+
+    def test_kicad_cli_taking_too_long_is_an_error(self):
+        self.widget("led-x")
+        self.stub()
+        script = self.root / "kicad_cli_stub.py"
+        script.write_text("import time\ntime.sleep(5)\n")
+        saved = build_outputs.TIMEOUT
+        build_outputs.TIMEOUT = 0.5
+        try:
+            with self.assertRaisesRegex(RuntimeError, "led-x.kicad_pcb: gerbers: kicad-cli took more than"):
+                self.build()
+        finally:
+            build_outputs.TIMEOUT = saved
 
     def test_kicad_cli_failing_is_an_error(self):
         self.widget("led-x")
