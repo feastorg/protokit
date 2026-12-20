@@ -15,6 +15,8 @@ An item is a folder directly under boards/ or widgets/. Its item.yaml says:
         licence: <licence>
     licence: <licence>
     status: concept | prototype | released | deprecated
+    release: false                  # optional: leave the item out of the fab-output
+                                    # release; true when absent
 
 A licence is an SPDX id whose text is LICENSES/<id>.txt. NOASSERTION, SPDX's term, marks a licence
 nobody has stated. An item derived from a design under NOASSERTION is NOASSERTION too:
@@ -36,6 +38,7 @@ STATUSES = {"concept", "prototype", "released", "deprecated"}
 LICENSES = Path("LICENSES")
 OWN_LICENCE = "CERN-OHL-S-2.0"  # our own hardware designs (LICENSING.md)
 KEYS = {"name", "kind", "summary", "source", "origin", "licence", "status"}
+OPTIONAL_KEYS = {"release"}
 ORIGIN_KEYS = {"author", "url", "licence"}
 AUTHOR = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._-]*$")
 URL = re.compile(r"^https://[^\s()\[\]|<>]+$")
@@ -98,7 +101,9 @@ def check_item(d: Path, data: object, known: set[str]) -> list[str]:
     if not isinstance(data, dict):
         return [f"{where}: not a mapping"]
     errors = []
-    missing, extra = KEYS - data.keys(), data.keys() - KEYS
+    missing, extra = KEYS - data.keys(), data.keys() - KEYS - OPTIONAL_KEYS
+    if "release" in data and not isinstance(data["release"], bool):
+        errors.append(f"{where}: release is {data['release']!r}, not true or false")
     if missing:
         errors.append(f"{where}: missing {', '.join(sorted(missing))}")
     if extra:
@@ -172,13 +177,15 @@ def render(items: list[tuple[Path, dict]]) -> str:
         "Status is `concept` for a design never ordered from this catalog, `prototype` once",
         "built from it, `released` once tested. A licence of `NOASSERTION` means nobody has",
         "stated one. Origin lists the designs an item derives from, the original first.",
+        "An item marked `not released` is left out of the fab-output releases.",
     ]
     for top, title in (("boards", "Boards"), ("widgets", "Widgets")):
         rows = [(d, it) for d, it in items if d.parent.name == top]
         out += ["", f"## {title}", "", "| Item | Summary | Origin | Licence | Status |", "| --- | --- | --- | --- | --- |"]
         for d, it in rows:
             link = f"[`{it['name']}`]({REPO_URL}/{top}/{it['name']})"
-            out.append(f"| {link} | {it['summary']} | {origin_cell(it['origin'])} | {it['licence']} | {it['status']} |")
+            status = it["status"] + ("" if it.get("release", True) else ", not released")
+            out.append(f"| {link} | {it['summary']} | {origin_cell(it['origin'])} | {it['licence']} | {status} |")
     return "\n".join(out) + "\n"
 
 

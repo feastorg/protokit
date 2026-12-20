@@ -22,3 +22,7 @@ kicad:
 # Record checks/kicad-baseline.json from scratch, with the KiCad version CI runs
 kicad-baseline:
     python3 scripts/kicad_check.py --write
+
+# Gerbers and drill files of every released board, one zip each, in build/outputs (needs kicad-cli)
+outputs:
+    python3 scripts/build_outputs.py
