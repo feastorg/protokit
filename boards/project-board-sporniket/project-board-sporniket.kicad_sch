@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "f91e5124-b989-4501-893a-f62ba600b1ac")
 	(paper "A3")
 	(title_block
@@ -20,8 +20,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -30,6 +34,8 @@
 			)
 			(property "Value" "Conn_01x06"
 				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -38,47 +44,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Conn_01x06_1_1"
@@ -278,8 +294,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 43.18 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -288,6 +308,8 @@
 			)
 			(property "Value" "Conn_01x34"
 				(at 0 -45.72 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -296,47 +318,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x34, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Conn_01x34_1_1"
@@ -1348,8 +1380,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "JP"
 				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1358,6 +1394,8 @@
 			)
 			(property "Value" "SolderJumper_2_Open"
 				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1366,47 +1404,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "solder jumper SPST"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "SolderJumper*Open*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "SolderJumper_2_Open_0_1"
@@ -1530,8 +1578,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "H"
 				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1540,6 +1592,8 @@
 			)
 			(property "Value" "MountingHole"
 				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1548,47 +1602,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Mounting Hole without connection"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "mounting hole"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "MountingHole*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "MountingHole_0_1"
@@ -37980,13 +38044,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 127 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632a9318")
 		(property "Reference" "J119"
 			(at 127 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37995,6 +38063,8 @@
 		)
 		(property "Value" "s"
 			(at 127 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38003,24 +38073,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 127 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 127 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 127 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38130,7 +38206,7 @@
 			(uuid "9586d621-9d9d-4254-8d68-acacce88ef97")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J119")
 					(unit 1)
@@ -38142,13 +38218,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 139.7 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632a9340")
 		(property "Reference" "J120"
 			(at 139.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38157,6 +38237,8 @@
 		)
 		(property "Value" "t"
 			(at 139.7 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38165,24 +38247,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 139.7 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 139.7 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 139.7 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38292,7 +38380,7 @@
 			(uuid "a477004d-0d62-45f7-b38d-d201afd13a32")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J120")
 					(unit 1)
@@ -38304,13 +38392,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 152.4 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632a9368")
 		(property "Reference" "J121"
 			(at 152.4 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38319,6 +38411,8 @@
 		)
 		(property "Value" "u"
 			(at 152.4 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38327,24 +38421,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 152.4 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 152.4 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 152.4 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38454,7 +38554,7 @@
 			(uuid "95b13174-7121-42b9-8352-65010f8e8d66")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J121")
 					(unit 1)
@@ -38466,13 +38566,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 165.1 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632a9390")
 		(property "Reference" "J122"
 			(at 165.1 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38481,6 +38585,8 @@
 		)
 		(property "Value" "v"
 			(at 165.1 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38489,24 +38595,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 165.1 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 165.1 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 165.1 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38616,7 +38728,7 @@
 			(uuid "7793f60d-bd19-4a06-bacb-3699d6fd2950")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J122")
 					(unit 1)
@@ -38628,13 +38740,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 177.8 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632a93b8")
 		(property "Reference" "J123"
 			(at 177.8 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38643,6 +38759,8 @@
 		)
 		(property "Value" "w"
 			(at 177.8 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38651,24 +38769,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 177.8 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 177.8 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 177.8 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38778,7 +38902,7 @@
 			(uuid "f63b8fe0-1d24-43dd-aa5a-7a6df0441cf4")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J123")
 					(unit 1)
@@ -38790,13 +38914,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 190.5 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632a93e0")
 		(property "Reference" "J124"
 			(at 190.5 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38805,6 +38933,8 @@
 		)
 		(property "Value" "x"
 			(at 190.5 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38813,24 +38943,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 190.5 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 190.5 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 190.5 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38940,7 +39076,7 @@
 			(uuid "db2f104e-7dbc-46a1-a775-7a9111dc8f75")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J124")
 					(unit 1)
@@ -38952,13 +39088,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 241.3 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632ca061")
 		(property "Reference" "J1"
 			(at 241.3 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38967,6 +39107,8 @@
 		)
 		(property "Value" "⊕"
 			(at 241.3 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38975,24 +39117,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 241.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 241.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 241.3 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39102,7 +39250,7 @@
 			(uuid "5aae4001-ac4f-4261-b364-abfe8c4dd0b0")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J1")
 					(unit 1)
@@ -39114,13 +39262,17 @@
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 241.3 139.7 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000632d0006")
 		(property "Reference" "J2"
 			(at 241.3 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39129,6 +39281,8 @@
 		)
 		(property "Value" "⊕"
 			(at 241.3 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39137,24 +39291,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x6"
 			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 241.3 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39180,7 +39340,7 @@
 			(uuid "a5cd6863-62cf-4884-9ba3-bbb55affa835")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J2")
 					(unit 1)
@@ -39192,13 +39352,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 127 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006520d0ca")
 		(property "Reference" "J107"
 			(at 127 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39207,6 +39371,8 @@
 		)
 		(property "Value" "g"
 			(at 127 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39215,24 +39381,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 127 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 127 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 127 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39342,7 +39514,7 @@
 			(uuid "30225f64-4f4e-4aaa-a815-c42e0528b715")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J107")
 					(unit 1)
@@ -39354,13 +39526,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 139.7 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006520d0f2")
 		(property "Reference" "J108"
 			(at 139.7 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39369,6 +39545,8 @@
 		)
 		(property "Value" "h"
 			(at 139.7 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39377,24 +39555,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 139.7 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 139.7 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 139.7 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39504,7 +39688,7 @@
 			(uuid "df3b4518-1aa1-4820-8efa-01949ef7eda3")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J108")
 					(unit 1)
@@ -39516,13 +39700,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 152.4 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006520d11a")
 		(property "Reference" "J109"
 			(at 152.4 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39531,6 +39719,8 @@
 		)
 		(property "Value" "i"
 			(at 152.4 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39539,24 +39729,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 152.4 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39666,7 +39862,7 @@
 			(uuid "ea26b00b-938b-4a42-9244-28f6c235ee3b")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J109")
 					(unit 1)
@@ -39678,13 +39874,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 165.1 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006520d142")
 		(property "Reference" "J110"
 			(at 165.1 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39693,6 +39893,8 @@
 		)
 		(property "Value" "j"
 			(at 165.1 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39701,24 +39903,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 165.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 165.1 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 165.1 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39828,7 +40036,7 @@
 			(uuid "2dd34add-0971-4476-8041-e9be583684e2")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J110")
 					(unit 1)
@@ -39840,13 +40048,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 177.8 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006520d16a")
 		(property "Reference" "J111"
 			(at 177.8 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39855,6 +40067,8 @@
 		)
 		(property "Value" "k"
 			(at 177.8 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39863,24 +40077,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 177.8 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 177.8 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 177.8 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39990,7 +40210,7 @@
 			(uuid "83734f24-08ff-4a31-a373-7e00ea51f5d8")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J111")
 					(unit 1)
@@ -40002,13 +40222,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 190.5 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006520d192")
 		(property "Reference" "J112"
 			(at 190.5 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40017,6 +40241,8 @@
 		)
 		(property "Value" "l"
 			(at 190.5 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40025,24 +40251,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 190.5 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 190.5 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 190.5 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40152,7 +40384,7 @@
 			(uuid "abd09e6a-2229-409a-8e87-6ec97928e672")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J112")
 					(unit 1)
@@ -40164,13 +40396,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 40.64 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065333296")
 		(property "Reference" "J101"
 			(at 40.64 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40179,6 +40415,8 @@
 		)
 		(property "Value" "a"
 			(at 40.64 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40187,24 +40425,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 40.64 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40.64 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40314,7 +40558,7 @@
 			(uuid "b7044171-7b8f-4aa7-87f9-d59eb2393a12")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J101")
 					(unit 1)
@@ -40326,13 +40570,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 53.34 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000653332be")
 		(property "Reference" "J102"
 			(at 53.34 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40341,6 +40589,8 @@
 		)
 		(property "Value" "b"
 			(at 53.34 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40349,24 +40599,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 53.34 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 53.34 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 53.34 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40476,7 +40732,7 @@
 			(uuid "7fc0e8c0-e2e0-4ade-984a-e19ea6232cbe")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J102")
 					(unit 1)
@@ -40488,13 +40744,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 66.04 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000653332e6")
 		(property "Reference" "J103"
 			(at 66.04 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40503,6 +40763,8 @@
 		)
 		(property "Value" "c"
 			(at 66.04 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40511,24 +40773,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 66.04 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 66.04 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 66.04 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40638,7 +40906,7 @@
 			(uuid "4e3525fc-bbbd-4592-bb34-4effaadbbb12")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J103")
 					(unit 1)
@@ -40650,13 +40918,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 78.74 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006533330e")
 		(property "Reference" "J104"
 			(at 78.74 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40665,6 +40937,8 @@
 		)
 		(property "Value" "d"
 			(at 78.74 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40673,24 +40947,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 78.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 78.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 78.74 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40800,7 +41080,7 @@
 			(uuid "5c2c116e-ca9b-4c87-a9a5-4cb589766214")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J104")
 					(unit 1)
@@ -40812,13 +41092,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 91.44 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065333336")
 		(property "Reference" "J105"
 			(at 91.44 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40827,6 +41111,8 @@
 		)
 		(property "Value" "e"
 			(at 91.44 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40835,24 +41121,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 91.44 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 91.44 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 91.44 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40962,7 +41254,7 @@
 			(uuid "3fe7fe09-c2cc-4fca-83b0-979e6b819624")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J105")
 					(unit 1)
@@ -40974,13 +41266,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 104.14 91.44 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006533335e")
 		(property "Reference" "J106"
 			(at 104.14 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40989,6 +41285,8 @@
 		)
 		(property "Value" "f"
 			(at 104.14 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40997,24 +41295,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 104.14 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 104.14 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 104.14 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41124,7 +41428,7 @@
 			(uuid "edc973ae-7b93-4e26-8708-52da0bb7c014")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J106")
 					(unit 1)
@@ -41136,13 +41440,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 40.64 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065577ade")
 		(property "Reference" "J113"
 			(at 40.64 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41151,6 +41459,8 @@
 		)
 		(property "Value" "m"
 			(at 40.64 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41159,24 +41469,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 40.64 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 40.64 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40.64 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41286,7 +41602,7 @@
 			(uuid "21231a6d-ca30-4bea-b61e-5f192afbcf39")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J113")
 					(unit 1)
@@ -41298,13 +41614,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 53.34 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065577b06")
 		(property "Reference" "J114"
 			(at 53.34 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41313,6 +41633,8 @@
 		)
 		(property "Value" "n"
 			(at 53.34 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41321,24 +41643,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 53.34 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 53.34 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 53.34 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41448,7 +41776,7 @@
 			(uuid "bab12eb3-9efa-495b-aee0-a7fb8262e33c")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J114")
 					(unit 1)
@@ -41460,13 +41788,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 66.04 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065577b2e")
 		(property "Reference" "J115"
 			(at 66.04 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41475,6 +41807,8 @@
 		)
 		(property "Value" "o"
 			(at 66.04 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41483,24 +41817,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 66.04 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 66.04 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 66.04 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41610,7 +41950,7 @@
 			(uuid "4c190afb-f0de-4332-8025-058ae5c90e7a")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J115")
 					(unit 1)
@@ -41622,13 +41962,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 78.74 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065577b56")
 		(property "Reference" "J116"
 			(at 78.74 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41637,6 +41981,8 @@
 		)
 		(property "Value" "p"
 			(at 78.74 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41645,24 +41991,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 78.74 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 78.74 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 78.74 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41772,7 +42124,7 @@
 			(uuid "1515391c-e8fe-463c-8b0d-0bed7252ab53")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J116")
 					(unit 1)
@@ -41784,13 +42136,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 91.44 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065577b7e")
 		(property "Reference" "J117"
 			(at 91.44 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41799,6 +42155,8 @@
 		)
 		(property "Value" "q"
 			(at 91.44 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41807,24 +42165,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 91.44 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 91.44 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 91.44 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41934,7 +42298,7 @@
 			(uuid "752aa095-7ee2-4421-a902-d262e6eb4b81")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J117")
 					(unit 1)
@@ -41946,13 +42310,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 104.14 198.12 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065577ba6")
 		(property "Reference" "J118"
 			(at 104.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41961,6 +42329,8 @@
 		)
 		(property "Value" "r"
 			(at 104.14 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41969,24 +42339,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 104.14 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 104.14 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 104.14 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42096,7 +42472,7 @@
 			(uuid "fa14c191-b00e-47d8-a524-5a8902a6bc75")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J118")
 					(unit 1)
@@ -42108,13 +42484,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 266.7 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006ad30c4f")
 		(property "Reference" "J3"
 			(at 266.7 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42123,6 +42503,8 @@
 		)
 		(property "Value" "⊕"
 			(at 266.7 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42131,24 +42513,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 266.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 266.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 266.7 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42258,7 +42646,7 @@
 			(uuid "7150ddf9-d261-4167-804a-cda4d397fca1")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J3")
 					(unit 1)
@@ -42270,13 +42658,17 @@
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 266.7 139.7 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006ad30c55")
 		(property "Reference" "J4"
 			(at 266.7 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42285,6 +42677,8 @@
 		)
 		(property "Value" "⊕"
 			(at 266.7 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42293,24 +42687,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x6"
 			(at 266.7 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 266.7 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 266.7 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42336,7 +42736,7 @@
 			(uuid "cf610c1f-3928-413a-bc68-9eb7c930b096")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J4")
 					(unit 1)
@@ -42348,13 +42748,17 @@
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 247.65 157.48 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006af48643")
 		(property "Reference" "JP101"
 			(at 247.65 155.448 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42363,6 +42767,8 @@
 		)
 		(property "Value" "⊕"
 			(at 247.65 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42371,24 +42777,30 @@
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 247.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 247.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 247.65 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42402,7 +42814,7 @@
 			(uuid "c6f4bb96-fcf9-4426-bfb2-bcb3f60cf0af")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "JP101")
 					(unit 1)
@@ -42414,13 +42826,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 304.8 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006b38ca29")
 		(property "Reference" "J5"
 			(at 304.8 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42429,6 +42845,8 @@
 		)
 		(property "Value" "⊖"
 			(at 304.8 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42437,24 +42855,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 304.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 304.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 304.8 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42564,7 +42988,7 @@
 			(uuid "e8727cc2-7995-45be-91a0-872fdec6e9ee")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J5")
 					(unit 1)
@@ -42576,13 +43000,17 @@
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 304.8 139.7 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006b38ca2f")
 		(property "Reference" "J6"
 			(at 304.8 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42591,6 +43019,8 @@
 		)
 		(property "Value" "⊖"
 			(at 304.8 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42599,24 +43029,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x6"
 			(at 304.8 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 304.8 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 304.8 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42642,7 +43078,7 @@
 			(uuid "dcd6475a-0a5b-4a14-bacb-1e87a6b6a218")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J6")
 					(unit 1)
@@ -42654,13 +43090,17 @@
 		(lib_id "Connector_Generic:Conn_01x34")
 		(at 330.2 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006b38cac2")
 		(property "Reference" "J7"
 			(at 330.2 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42669,6 +43109,8 @@
 		)
 		(property "Value" "⊖"
 			(at 330.2 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42677,24 +43119,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x34"
 			(at 330.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 330.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 330.2 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42804,7 +43252,7 @@
 			(uuid "cb884b65-ddd0-4037-a9b1-9cab2bf6a270")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J7")
 					(unit 1)
@@ -42816,13 +43264,17 @@
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 330.2 139.7 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006b38cac8")
 		(property "Reference" "J8"
 			(at 330.2 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42831,6 +43283,8 @@
 		)
 		(property "Value" "⊖"
 			(at 330.2 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42839,24 +43293,30 @@
 		)
 		(property "Footprint" "protoboard:rows_of_pins_1x6"
 			(at 330.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 330.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 330.2 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42882,7 +43342,7 @@
 			(uuid "718d0ac0-cd27-4b25-a7cb-8853b5b3e4dc")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "J8")
 					(unit 1)
@@ -42894,13 +43354,17 @@
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 311.15 157.48 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006b38cb5b")
 		(property "Reference" "JP102"
 			(at 311.15 155.448 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42909,6 +43373,8 @@
 		)
 		(property "Value" "⊖"
 			(at 311.15 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42917,24 +43383,30 @@
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 311.15 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 311.15 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 311.15 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42948,7 +43420,7 @@
 			(uuid "0065abe8-576d-4dc9-9d6a-3e8cfca4ffa0")
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "JP102")
 					(unit 1)
@@ -42960,13 +43432,17 @@
 		(lib_id "Mechanical:MountingHole")
 		(at 292.1 203.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006bd35fe3")
 		(property "Reference" "H101"
 			(at 292.1 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42975,6 +43451,8 @@
 		)
 		(property "Value" "M2"
 			(at 292.1 200.025 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42983,24 +43461,30 @@
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 292.1 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 292.1 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 292.1 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43008,7 +43492,7 @@
 			)
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "H101")
 					(unit 1)
@@ -43020,13 +43504,17 @@
 		(lib_id "Mechanical:MountingHole")
 		(at 304.8 203.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006bd3c916")
 		(property "Reference" "H102"
 			(at 304.8 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43035,6 +43523,8 @@
 		)
 		(property "Value" "M2"
 			(at 304.8 200.025 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43043,24 +43533,30 @@
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 304.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 304.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 304.8 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43068,7 +43564,7 @@
 			)
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "H102")
 					(unit 1)
@@ -43080,13 +43576,17 @@
 		(lib_id "Mechanical:MountingHole")
 		(at 317.5 203.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006bd3cb27")
 		(property "Reference" "H103"
 			(at 317.5 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43095,6 +43595,8 @@
 		)
 		(property "Value" "M2"
 			(at 317.5 200.025 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43103,24 +43605,30 @@
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 317.5 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 317.5 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 317.5 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43128,7 +43636,7 @@
 			)
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "H103")
 					(unit 1)
@@ -43140,13 +43648,17 @@
 		(lib_id "Mechanical:MountingHole")
 		(at 330.2 203.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006bd3ce4b")
 		(property "Reference" "H104"
 			(at 330.2 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43155,6 +43667,8 @@
 		)
 		(property "Value" "M2"
 			(at 330.2 200.025 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43163,24 +43677,30 @@
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 330.2 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 330.2 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 330.2 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43188,7 +43708,7 @@
 			)
 		)
 		(instances
-			(project "protoboard"
+			(project "project-board-sporniket"
 				(path "/f91e5124-b989-4501-893a-f62ba600b1ac"
 					(reference "H104")
 					(unit 1)
@@ -43201,5 +43721,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

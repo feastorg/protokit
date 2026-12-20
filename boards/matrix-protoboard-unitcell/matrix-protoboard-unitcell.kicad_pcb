@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(general
 		(thickness 1.6)
 		(legacy_teardrops no)
@@ -37,7 +37,20 @@
 	(setup
 		(pad_to_mask_clearance 0.2)
 		(allow_soldermask_bridges_in_footprints no)
-		(tenting front back)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_00000000_000000a5)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -46,15 +59,12 @@
 			(usegerberattributes no)
 			(usegerberadvancedattributes no)
 			(creategerberjobfile no)
-			(dashed_line_dash_ratio 12.000000)
-			(dashed_line_gap_ratio 3.000000)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
 			(plotframeref no)
 			(mode 1)
 			(useauxorigin no)
-			(hpglpennumber 1)
-			(hpglpenspeed 20)
-			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
 			(pdf_metadata yes)
@@ -78,7 +88,6 @@
 			(outputdirectory "out/")
 		)
 	)
-	(net 0 "")
 	(footprint "Proto-Matrix:center-pad-spikes"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000059d4047c")
@@ -132,6 +141,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -209,6 +219,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -298,6 +309,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -387,6 +399,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -476,6 +489,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -563,6 +577,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -640,6 +655,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -729,6 +745,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -818,6 +835,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -907,6 +925,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -996,6 +1015,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -1085,6 +1105,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -1172,6 +1193,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -1247,6 +1269,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -1324,6 +1347,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -1413,6 +1437,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -1502,6 +1527,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -1591,6 +1617,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -1678,6 +1705,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -1753,6 +1781,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -1830,6 +1859,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -1919,6 +1949,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -2008,6 +2039,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -2097,6 +2129,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2173,6 +2206,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2249,6 +2283,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2325,6 +2360,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2401,6 +2437,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2477,6 +2514,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2553,6 +2591,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2629,6 +2668,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2705,6 +2745,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2781,6 +2822,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2857,6 +2899,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -2933,6 +2976,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -3009,6 +3053,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -3083,6 +3128,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd trapezoid
 			(at -0.26 0.44 45)
 			(size 0.2475 0.2475)
@@ -3195,6 +3241,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" smd circle
 			(at 0 0)
 			(size 2.2 2.2)
@@ -3205,7 +3252,7 @@
 			(at 0 0)
 			(size 1.1 1.1)
 			(drill 0.8)
-			(layers "*.Mask" "B.Cu")
+			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(uuid "660ac40a-b3a3-4470-9b26-ffdd6cd18de0")
 		)
@@ -3213,7 +3260,7 @@
 			(at 0 0)
 			(size 1.4 1.4)
 			(drill 0.8)
-			(layers "F.Cu" "F.Mask")
+			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
 			(uuid "a00b5a96-b070-4576-a0e3-9ddf6de1c2c5")
 		)
@@ -3283,6 +3330,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd trapezoid
 			(at -0.26 0.44 135)
 			(size 0.2475 0.2475)
@@ -3395,6 +3443,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -3469,6 +3518,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -3546,6 +3596,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -3635,6 +3686,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -3724,6 +3776,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -3811,6 +3864,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -3888,6 +3942,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -3975,6 +4030,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd trapezoid
 			(at -0.47 0 90)
 			(size 0.35 0.35)
@@ -4080,6 +4136,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -4156,6 +4213,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -4232,6 +4290,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -4321,6 +4380,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -4397,6 +4457,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -4486,6 +4547,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
 			(size 1.4 1.4)
@@ -4562,6 +4624,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06)
 			(size 0.7 0.85)
@@ -4651,6 +4714,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at 0 -0.06 90)
 			(size 0.7 0.85)
@@ -4738,6 +4802,7 @@
 			)
 		)
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd custom
 			(at -0.06 -0.085)
 			(size 0.47 0.52)
@@ -4761,17 +4826,6 @@
 		(embedded_fonts no)
 	)
 	(gr_circle
-		(center 165.77 98.46)
-		(end 165.79 99.110078)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill yes)
-		(layer "Dwgs.User")
-		(uuid "92d69dd7-b6d0-421c-970a-86f04d3e6845")
-	)
-	(gr_circle
 		(center 163.23 101)
 		(end 163.880078 100.98)
 		(stroke
@@ -4782,38 +4836,16 @@
 		(layer "Dwgs.User")
 		(uuid "b254ba44-8ba4-4696-bced-1172e5577f68")
 	)
-	(gr_rect
-		(start 170.54 90.02)
-		(end 180.54 110.02)
+	(gr_circle
+		(center 165.77 98.46)
+		(end 165.79 99.110078)
 		(stroke
-			(width 0.3)
+			(width 0.1)
 			(type solid)
 		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "008fb0c2-3db3-4a5c-b351-b74be45575ae")
-	)
-	(gr_rect
-		(start 160 90)
-		(end 170 110)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "956bbd2a-f08a-4149-8b2b-c3a2e48d9e31")
-	)
-	(gr_rect
-		(start 149.5 90)
-		(end 159.5 110)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "Cmts.User")
-		(uuid "cd61a4b7-bb39-4ecd-9713-88d64680fcdb")
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "92d69dd7-b6d0-421c-970a-86f04d3e6845")
 	)
 	(gr_rect
 		(start 129 90)
@@ -4827,6 +4859,39 @@
 		(uuid "edf78ad4-4e11-46c9-9911-ab74016e308d")
 	)
 	(gr_rect
+		(start 149.5 90)
+		(end 159.5 110)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "cd61a4b7-bb39-4ecd-9713-88d64680fcdb")
+	)
+	(gr_rect
+		(start 160 90)
+		(end 170 110)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "956bbd2a-f08a-4149-8b2b-c3a2e48d9e31")
+	)
+	(gr_rect
+		(start 170.54 90.02)
+		(end 180.54 110.02)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "008fb0c2-3db3-4a5c-b351-b74be45575ae")
+	)
+	(gr_rect
 		(start 180.54 90.02)
 		(end 190.54 110.02)
 		(stroke
@@ -4836,18 +4901,6 @@
 		(fill no)
 		(layer "Cmts.User")
 		(uuid "f755c2bd-4e7f-4ace-a4b0-a5e415b0451a")
-	)
-	(gr_text "Unit Cell\nTwo-Sided"
-		(at 175.75 91.25 0)
-		(layer "Cmts.User")
-		(uuid "083e022a-75b1-422e-8f70-0baa35ed9606")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify top)
-		)
 	)
 	(gr_text "Target Pattern"
 		(at 133.5 93 0)
@@ -4883,6 +4936,18 @@
 				(thickness 0.15)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "Unit Cell\nTwo-Sided"
+		(at 175.75 91.25 0)
+		(layer "Cmts.User")
+		(uuid "083e022a-75b1-422e-8f70-0baa35ed9606")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify top)
 		)
 	)
 	(gr_text "Unit Cell\nOne-Sided"
