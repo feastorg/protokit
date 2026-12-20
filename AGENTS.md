@@ -73,9 +73,10 @@ bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
   schematic. Do not commit those rewrites.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
   older `(tenting none)` and covers the via.
-- Some texts name fonts that are not installed everywhere (protoplus,
-  project-board-olimex-smt). A save on a machine without them replaces their stored
-  outlines (`render_cache`) with the substitute font's. Keep the stored outlines.
+- Text in a font that is not installed everywhere plots in a substitute font, and a save
+  on a machine without it replaces the stored outlines (`render_cache`) with the
+  substitute's. Decorative lettering is drawn as silkscreen polygons instead, as on
+  protoplus and project-board-olimex-smt.
 
 ## Conventions
 
