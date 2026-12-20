@@ -3,7 +3,8 @@
     python3 scripts/build_outputs.py   # into build/outputs/
 
 Every board (.kicad_pcb) in an item folder whose item.yaml does not say
-`release: false` is exported with kicad-cli ($KICAD_CLI overrides the command):
+`release: false`, outside the folders its `unreleased` names, is exported with kicad-cli
+($KICAD_CLI overrides the command):
 gerbers of LAYERS, the same set for every board (all are two-layer), and Excellon drill
 files with plated and unplated holes apart. Copper zones are refilled first, and
 silkscreen is clipped where the mask opens. A board's own plot settings are not used:
@@ -45,8 +46,10 @@ def boards(root: Path) -> list[Path]:
     for d, item in items:
         if not item.get("release", True):
             continue
+        held = set(item.get("unreleased", []))
         for f in sorted(d.rglob("*.kicad_pcb")):
-            if not any(part.startswith(".") for part in f.relative_to(root).parts):
+            if not any(part.startswith(".") for part in f.relative_to(root).parts) \
+                    and f.relative_to(d).parts[0] not in held:
                 found.append(f)
     return found
 

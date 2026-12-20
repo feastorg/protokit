@@ -1,11 +1,11 @@
 name: matrix-protoboard
 kind: board
 summary: "Matrix protoboard with pads between the holes, in a one-sided and a two-sided pad set; 6x28, 10x24, 14x20 and 18x24, with its unit cell"
-source: kicad
+source: pkidl
 origin:
   - author: electroniceel
     url: https://github.com/electroniceel/protoboard
     licence: CC-BY-4.0
 licence: CC-BY-4.0
 status: concept
-release: false
+unreleased: [unitcell]

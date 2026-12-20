@@ -96,6 +96,16 @@ class BuildOutputsTest(unittest.TestCase):
         self.assertFalse((self.root / "build" / "outputs" / "relay-y.zip").exists())
         self.assertTrue((self.root / "build" / "outputs" / "led-x.zip").exists())
 
+    def test_a_folder_an_item_names_unreleased_is_left_out(self):
+        self.widget("led-x", extra="unreleased: [cell]\n")
+        for folder in ("big", "cell"):
+            (self.root / "widgets" / "led-x" / folder).mkdir()
+            (self.root / "widgets" / "led-x" / folder / f"led-x_{folder}.kicad_pcb").write_text("")
+        self.stub()
+        self.build()
+        made = sorted(p.name for p in (self.root / "build" / "outputs").glob("*.zip"))
+        self.assertEqual(made, ["led-x.zip", "led-x_big.zip"])
+
     def test_gerbers_are_one_fixed_layer_set_with_zones_refilled_and_silk_clipped(self):
         self.widget("led-x")
         self.stub()

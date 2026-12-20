@@ -120,7 +120,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -229,20 +229,18 @@
     "equivalence_files": []
   },
   "libraries": {
-    "pinned_footprint_libs": [
-      "Proto-Matrix"
-    ],
+    "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "matrix-protoboard_14x20.kicad_pro",
+    "filename": "matrix-protoboard.kicad_pro",
     "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -271,7 +269,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "outputs-twoside",
+      "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

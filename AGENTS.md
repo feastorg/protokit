@@ -48,8 +48,8 @@ defines `boards`, each board by the size folder it is written to, and
 `<item>.kicad_pro` holds the design rules its boards share. `just generate` writes each
 board and a copy of those rules into its folder; the item's `.gitignore` keeps them out
 of git, and `just kicad` and `just outputs` generate first. Change a generated board by
-changing `board.py`, never the written file. Today the classic protoboards are
-generated.
+changing `board.py`, never the written file. Today the classic and the matrix
+protoboards are generated.
 
 - pkidl is pinned by commit in `pyproject.toml` (`uv.lock`): its API moves between
   commits, so the pin moves on purpose, with the boards regenerated and checked.
@@ -61,8 +61,10 @@ generated.
 - DRC fails only a count that rises, so it would pass a generated board that lost its
   mask openings or moved a label onto copper. `tests/test_classic_protoboard.py` reads
   each written board for what #14 accepted: every grid hole open on both faces, the
-  edge pads, the M2 holes, labels clear of copper and the logo centred. A generated
-  family keeps such a test.
+  edge pads, the M2 holes, labels clear of copper and the logo centred.
+  `tests/test_matrix_protoboard.py` does the same for #21: the pads between the holes,
+  the one-sided set's thin back rings and back plane, and hidden references. A
+  generated family keeps such a test.
 - The boards' solder mask expansion is 0 (pkidl writes it so): openings equal the
   copper, as KiCad advises and fabs expect, who apply their own.
 
@@ -110,7 +112,8 @@ boards with the same file name stops the build. Pushing a CalVer tag on a commit
 main publishes that commit's artifact, the zips as the release's assets and
 MANIFEST.txt as its notes (`release.yml`); it never rebuilds. Running `release.yml` by
 hand is a dry run. An item with `release: false` in its `item.yaml` is left out: today
-the matrix protoboards (#21) and pwr-relay-g2rl-1, which is not laid out.
+pwr-relay-g2rl-1, which is not laid out. `unreleased: [<folder>, ...]` leaves out a
+released item's folders: the matrix protoboard's unit cell.
 
 A tag is `YEAR.MONTH.PATCH` with no leading zeros. PATCH counts the month's releases
 from 0: December 2026's are `2026.12.0`, `2026.12.1`, and January 2027's first is
@@ -119,10 +122,10 @@ zero). `release.yml` refuses any other tag.
 
 ## KiCad
 
-- Boards are in KiCad 10's format, except the five matrix protoboards, which stay in
-  KiCad 9's until their one-sided pad set is redrawn (#21). KiCad 10 makes every
-  thru-hole pad copper on all layers when it loads a board, and a save would lose
-  their one-sided pads.
+- Boards are in KiCad 10's format. KiCad 10 makes every thru-hole pad copper on all
+  layers when it loads a board, so a hole with different copper on each face is one pad
+  with a front/inner/back padstack, as the matrix protoboards' one-sided holes are
+  (`KMLib_Proto:Matrix_TH_0.8mm_ThinBack`), never two stacked pads.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the

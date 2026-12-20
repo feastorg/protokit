@@ -93,6 +93,13 @@ class GenerateTest(unittest.TestCase):
             self.run_main()
         self.assertEqual((d / "9x9" / "fam_9x9.kicad_pcb").read_text(), "old")
 
+    def test_unreleased_naming_a_folder_board_py_does_not_make_stops_the_run(self):
+        d = self.item("fam", '{"1x2": Board("fam_1x2")}')
+        (d / "item.yaml").write_text(ITEM.format(name="fam", source="pkidl") + "unreleased: [1x2, 9x9]\n")
+        with self.assertRaisesRegex(SystemExit, "unreleased names 9x9, which board.py does not make"):
+            self.run_main()
+        self.assertFalse((d / "1x2").exists())
+
     def test_a_rerun_overwrites_its_own_boards(self):
         d = self.item("fam", '{"1x2": Board("fam_1x2")}')
         self.run_main()

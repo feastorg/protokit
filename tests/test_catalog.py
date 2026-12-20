@@ -110,6 +110,29 @@ class CatalogTest(unittest.TestCase):
     def test_release_that_is_not_a_boolean_fails(self):
         self.assert_rejected(OWN + "release: no-thanks\n", "release is 'no-thanks', not true or false")
 
+    def test_unreleased_naming_a_folder_here_passes(self):
+        (self.item / "cell").mkdir()
+        self.assertEqual(self.errors(OWN + "unreleased: [cell]\n"), "")
+
+    def test_unreleased_naming_no_folder_here_fails(self):
+        self.assert_rejected(OWN + "unreleased: [cell]\n", "unreleased names 'cell', which is not a folder here")
+
+    def test_unreleased_that_is_not_a_list_of_names_fails(self):
+        (self.item / "cell").mkdir()
+        for value in ("cell", "[]", "[../x]", "[1]", "[.]", "[..]", "[cell, cell]"):
+            with self.subTest(value=value):
+                self.assert_rejected(OWN + f"unreleased: {value}\n", "unreleased must be a list of the item's folder names")
+
+    def test_unreleased_folders_are_marked_in_the_catalog(self):
+        (self.item / "cell").mkdir()
+        (self.item / "item.yaml").write_text(OWN + "unreleased: [cell]\n")
+        self.assertEqual(self.run_main("--write"), (0, ""))
+        self.assertIn("| concept, not released: cell |", (self.root / "docs" / "catalog.md").read_text())
+
+    def test_unreleased_on_an_item_not_released_fails(self):
+        (self.item / "cell").mkdir()
+        self.assert_rejected(OWN + "release: false\nunreleased: [cell]\n", "not released at all")
+
     def test_unknown_field_fails(self):
         self.assert_rejected(OWN + "colour: red\n", "unknown colour")
 
