@@ -84,13 +84,14 @@
    "error:clearance": 72,
    "error:solder_mask_bridge": 216,
    "unconnected": 0,
+   "warning:lib_footprint_issues": 199,
    "warning:silk_over_copper": 168,
    "warning:silk_overlap": 199,
    "warning:text_height": 24
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_sch:erc": {
    "error:pin_not_connected": 1522,
-   "warning:footprint_link_issues": 1753,
+   "warning:footprint_link_issues": 1755,
    "warning:lib_symbol_issues": 1755,
    "warning:pin_to_pin": 276
   },

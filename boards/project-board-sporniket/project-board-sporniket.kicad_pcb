@@ -90,7 +90,7 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f792")
 		(at 63.28 103.18)
@@ -451,7 +451,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f7b8")
 		(at 65.82 103.18)
@@ -812,7 +812,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f7de")
 		(at 68.36 103.18)
@@ -1173,7 +1173,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f804")
 		(at 70.9 103.18)
@@ -1534,7 +1534,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f82a")
 		(at 73.44 103.18)
@@ -1895,7 +1895,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f850")
 		(at 75.98 103.18)
@@ -2256,7 +2256,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f876")
 		(at 83.6 103.18)
@@ -2617,7 +2617,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f89c")
 		(at 86.14 103.18)
@@ -2978,7 +2978,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f8c2")
 		(at 88.68 103.18)
@@ -3339,7 +3339,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f8e8")
 		(at 91.22 103.18)
@@ -3700,7 +3700,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f90e")
 		(at 93.76 103.18)
@@ -4061,7 +4061,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f934")
 		(at 96.3 103.18)
@@ -4422,7 +4422,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f95a")
 		(at 103.92 103.18)
@@ -4783,7 +4783,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f980")
 		(at 106.46 103.18)
@@ -5144,7 +5144,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f9a6")
 		(at 109 103.18)
@@ -5505,7 +5505,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f9cc")
 		(at 111.54 103.18)
@@ -5866,7 +5866,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323f9f2")
 		(at 114.08 103.18)
@@ -6227,7 +6227,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fa18")
 		(at 116.62 103.18)
@@ -6588,7 +6588,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fa3e")
 		(at 124.24 103.18)
@@ -6949,7 +6949,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fa64")
 		(at 126.78 103.18)
@@ -7310,7 +7310,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fa8a")
 		(at 129.32 103.18)
@@ -7671,7 +7671,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fab0")
 		(at 131.86 103.18)
@@ -8032,7 +8032,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fad6")
 		(at 134.4 103.18)
@@ -8393,7 +8393,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00006323fafc")
 		(at 136.94 103.18)
@@ -9142,7 +9142,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245a26")
 		(at 53.12 103.18)
@@ -9503,7 +9503,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x6"
+	(footprint "KMLib_Proto:Row_TH_1x6_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245a30")
 		(at 96.3 95.56 -90)
@@ -9612,7 +9612,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245a56")
 		(at 144.56 103.18)
@@ -9973,7 +9973,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x6"
+	(footprint "KMLib_Proto:Row_TH_1x6_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245a60")
 		(at 103.92 95.56 90)
@@ -10082,7 +10082,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245a86")
 		(at 55.66 103.18)
@@ -10443,7 +10443,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x6"
+	(footprint "KMLib_Proto:Row_TH_1x6_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245a90")
 		(at 96.3 194.62 -90)
@@ -10552,7 +10552,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x34"
+	(footprint "KMLib_Proto:Row_TH_1x34_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245ab6")
 		(at 147.1 103.18)
@@ -10913,7 +10913,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "protoboard:rows_of_pins_1x6"
+	(footprint "KMLib_Proto:Row_TH_1x6_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-000063245ac0")
 		(at 103.92 194.62 90)
@@ -11516,7 +11516,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "cliparts:logo--cc--cc"
+	(footprint "KMLib_Aesthetic:CreativeCommons_CC_Logo"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000632530bf")
 		(at 60.74 93.655)
@@ -11630,7 +11630,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "cliparts:logo--cc--zero"
+	(footprint "KMLib_Aesthetic:CreativeCommons_Zero_Logo"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-0000632530de")
 		(at 65.82 93.655)

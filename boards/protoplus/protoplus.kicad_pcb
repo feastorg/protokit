@@ -92,7 +92,7 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "0523a216-855b-4f18-a806-56b2b826baf1")
 		(at 157.44 65.92)
@@ -194,7 +194,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "0a0d4c83-a530-46b4-b968-b3bc1dbc0ad9")
 		(at 144.74 71)
@@ -296,7 +296,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "0ab02195-dd8e-46f3-878b-d338ebc60680")
 		(at 149.82 68.46)
@@ -398,7 +398,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "0b4e3ed8-fb10-4a66-8ce9-023e34f30f01")
 		(at 149.82 60.84)
@@ -500,7 +500,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "0cabca6e-1f41-430c-b4c2-490c1582fb3b")
 		(at 144.74 86.24)
@@ -602,7 +602,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "10e379ed-165c-4be2-9b07-f48dae69ef76")
 		(at 157.44 63.38)
@@ -793,7 +793,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "13c34b19-72fc-4799-a24a-d7b898ae2eee")
 		(at 162.52 65.92)
@@ -895,7 +895,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "13f91317-58aa-4b13-8aff-47fbe78aca8c")
 		(at 165.06 86.24)
@@ -997,7 +997,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "161e04ee-4bb3-475a-8a06-721c581e833c")
 		(at 157.44 58.3)
@@ -1099,7 +1099,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "1732018d-1154-4c3d-86da-6dd5432e1d60")
 		(at 162.52 81.16)
@@ -1201,7 +1201,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "18445d32-ab3a-479d-868f-2518561ca1ea")
 		(at 154.9 71)
@@ -1303,7 +1303,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "19c5e51b-406a-4592-a305-20bd51edefb4")
 		(at 157.44 81.16)
@@ -1494,7 +1494,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "1c494a90-e423-49c7-9e73-09b00a70a888")
 		(at 154.895 55.765)
@@ -1596,7 +1596,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "1c676605-0eaf-4560-976c-3954b76293cb")
 		(at 159.975 55.765)
@@ -1698,7 +1698,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "1db42e1d-b150-4c33-b4d4-c1118b8b83a3")
 		(at 147.28 73.54)
@@ -1800,7 +1800,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "1e4332a4-f1b8-411a-9695-5bbdaf4635b3")
 		(at 154.9 65.92)
@@ -1902,7 +1902,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "1ec28282-bc77-440b-9035-8260218a508b")
 		(at 144.74 78.62)
@@ -2004,7 +2004,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "205372b3-c222-4186-8fb8-432bf2fe45e0")
 		(at 154.9 88.78)
@@ -2106,7 +2106,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "270bf4d9-b910-41e6-9d8f-f8d9574a7a93")
 		(at 159.98 60.84)
@@ -2208,7 +2208,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "2ddb9236-a050-48c5-a7ca-4052edf476ec")
 		(at 159.98 86.24)
@@ -2310,7 +2310,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "2e67c203-e5a8-4da7-bb3e-fbe7aebf7598")
 		(at 162.52 63.38)
@@ -2412,7 +2412,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "2f211ab8-16ed-4e4d-8776-a0c151cfd3f8")
 		(at 162.52 60.84)
@@ -2514,7 +2514,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "2f7b47f7-06e7-43ba-bf54-484559f8a3cc")
 		(at 152.36 88.78)
@@ -2616,7 +2616,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "306c79e7-3997-4c7d-8a74-9ff6bf0ef15e")
 		(at 154.9 60.84)
@@ -2718,7 +2718,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "33849ab1-01a4-4917-8103-76c06309a878")
 		(at 165.06 68.46)
@@ -2820,7 +2820,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "38f21678-d986-4cb8-9904-9fa0a31a449b")
 		(at 149.82 58.3)
@@ -2922,7 +2922,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "39b002ca-e770-4854-9d4d-5567987489e0")
 		(at 149.82 76.08)
@@ -3024,7 +3024,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "3a49d58d-061d-4755-a440-cdf7a6f50a47")
 		(at 165.06 71)
@@ -3126,7 +3126,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "3ac93d25-d36c-4633-b71a-1cfd3ee9e590")
 		(at 144.74 76.08)
@@ -3228,7 +3228,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "3f61956c-4cda-4d39-9866-d3c36b2e1fef")
 		(at 157.44 78.62)
@@ -3330,7 +3330,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "3fc212f0-a14d-4a7c-b1e7-8211e1980284")
 		(at 152.36 73.54)
@@ -3432,7 +3432,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "408db3ec-9901-4dac-8488-ff140c89bad3")
 		(at 165.06 78.62)
@@ -3534,7 +3534,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "421c9e37-1a35-4509-95d3-3177de608b29")
 		(at 147.28 83.7)
@@ -3636,7 +3636,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "424e0775-462c-4c21-a221-9e0550cfaa49")
 		(at 159.98 58.3)
@@ -3738,7 +3738,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "4347c79d-914d-4bff-b744-f7a4c9077ea7")
 		(at 147.28 76.08)
@@ -3840,7 +3840,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "464e9d83-56f8-417f-af83-f8c8f6c70bf7")
 		(at 159.98 65.92)
@@ -3942,7 +3942,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "4ad281a2-9310-4cde-9bd5-6622eb0be9ca")
 		(at 149.82 81.16)
@@ -4044,7 +4044,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "4b10e904-6e9e-4d76-8ddd-dbbc423a3307")
 		(at 152.355 55.765)
@@ -4146,7 +4146,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "4b802c90-00bb-4084-a3bd-fad69ec3ace0")
 		(at 152.36 58.3)
@@ -4248,7 +4248,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "4c1f8ff9-6665-4343-a897-3e97b70e2dee")
 		(at 159.98 76.08)
@@ -4350,7 +4350,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "4fcec04f-8ec2-4085-a6f5-4b7599f352ff")
 		(at 144.74 83.7)
@@ -4452,7 +4452,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "50655b64-e98e-4d35-b6b7-486d53966e04")
 		(at 147.28 58.3)
@@ -4554,7 +4554,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "50f80499-2ca9-47b1-84ed-c1dd09dbdc08")
 		(at 147.28 60.84)
@@ -4656,7 +4656,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "53f10038-5843-45ab-83d8-ff596771eba4")
 		(at 165.06 76.08)
@@ -4758,7 +4758,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "55716254-c216-4e54-9a80-97587d811d0c")
 		(at 147.28 81.16)
@@ -4860,7 +4860,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "55b58332-0447-4e69-843c-dff41b75c146")
 		(at 162.52 76.08)
@@ -4962,7 +4962,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kml-custom:OSHW_Logo_4mm"
+	(footprint "KMLib_Aesthetic:OSHW_Logo_4mm"
 		(layer "F.Cu")
 		(uuid "55e53934-c7f4-49e0-852b-a93b8670cc08")
 		(at 157.375 91.575)
@@ -5230,7 +5230,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "59933bbd-c440-4123-bbca-634153749334")
 		(at 154.9 81.16)
@@ -5332,7 +5332,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "5b5af684-e257-4e5e-bb6f-7d4fbf20daa7")
 		(at 144.74 73.54)
@@ -5434,7 +5434,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "5c53eecd-17f8-49ac-af15-ddba10f13448")
 		(at 157.435 55.765)
@@ -5536,7 +5536,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "5e048649-6235-4ecc-8b14-67f05a9c762e")
 		(at 165.06 60.84)
@@ -5638,7 +5638,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6091d55d-466e-4d91-9d08-48c48d94d646")
 		(at 162.52 83.7)
@@ -5740,7 +5740,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6293e300-a06d-496c-adc0-0b205adb54a3")
 		(at 144.74 58.3)
@@ -5842,7 +5842,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "639609d2-2883-4a2e-b45f-f931614acbf3")
 		(at 144.74 60.84)
@@ -5944,7 +5944,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6769a273-be7b-430a-9e97-8897abc7e34c")
 		(at 159.98 88.78)
@@ -6046,7 +6046,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6a4b0beb-6b0e-4bbe-bd05-d84d655d9301")
 		(at 165.06 83.7)
@@ -6148,7 +6148,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6c7ba1b6-dedd-46d4-afac-6125030b5849")
 		(at 159.98 73.54)
@@ -6250,7 +6250,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6d3281b5-1522-421b-ad28-d3b96ff5f740")
 		(at 149.82 65.92)
@@ -6352,7 +6352,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6dbd1b32-049c-4f6a-b6f6-81a385298387")
 		(at 147.28 78.62)
@@ -6543,7 +6543,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "6ff1e6e8-e911-4b7d-af64-8521e03bfa39")
 		(at 149.82 86.24)
@@ -6645,7 +6645,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "70a1e52f-3bf2-45e4-a378-187f428f4670")
 		(at 154.9 83.7)
@@ -6747,7 +6747,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "739faa6e-fe0b-4faf-ac0f-fb4e196a8a0e")
 		(at 147.28 63.38)
@@ -6849,7 +6849,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "7d445223-1559-48a0-a7d6-090fb804cd8c")
 		(at 154.9 63.38)
@@ -6951,7 +6951,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "7db50da1-dcc0-4a45-bcd8-19eb61ed8693")
 		(at 149.82 71)
@@ -7053,7 +7053,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "7e4c520c-4fd8-4ff8-8e20-bc2d91987eb2")
 		(at 149.82 88.78)
@@ -7155,7 +7155,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "7f681b76-372d-4661-9d9f-4ab95f884fb9")
 		(at 144.74 68.46)
@@ -7257,7 +7257,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "8156f6d3-4d75-4b95-ad50-15da10208fc8")
 		(at 154.9 58.3)
@@ -7359,7 +7359,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "8951257d-8086-45cd-a49c-c50ec921849d")
 		(at 157.44 83.7)
@@ -7550,7 +7550,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "89bb3a77-4f3f-458a-971b-d1d7c10d0294")
 		(at 144.74 65.92)
@@ -7652,7 +7652,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "8c606bc2-731f-4b08-8515-19d0ffa32383")
 		(at 165.06 81.16)
@@ -7754,7 +7754,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "9273dff6-4fb5-4651-a5dc-213faa68e896")
 		(at 152.36 83.7)
@@ -7856,7 +7856,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "964e3c4c-67fb-4644-b5ab-b43cb17b9512")
 		(at 147.28 68.46)
@@ -7958,7 +7958,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "96e30a5c-7417-45f0-b977-c42a3cc5a96f")
 		(at 152.36 78.62)
@@ -8060,7 +8060,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "97ce078a-f672-4b96-a542-37f0ed68a42d")
 		(at 149.815 55.765)
@@ -8162,7 +8162,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "9b19ffa6-9d76-4984-a37a-178ed9150b42")
 		(at 149.82 78.62)
@@ -8264,7 +8264,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "9c0e917c-745b-46d0-8e95-6c4471282da2")
 		(at 159.98 81.16)
@@ -8366,7 +8366,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "9c1597f0-4434-4ed3-8ca2-d305abf5048f")
 		(at 159.98 63.38)
@@ -8468,7 +8468,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "9e4a296d-e9a8-43f2-89cf-d35a4fa2f3b6")
 		(at 152.36 81.16)
@@ -8570,7 +8570,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "9f591e59-1d86-4648-a38d-a849b0e765a7")
 		(at 159.98 78.62)
@@ -8672,7 +8672,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "a2e1186d-28eb-4989-80e5-e49159ac304c")
 		(at 165.06 63.38)
@@ -8774,7 +8774,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "a3f62e2e-f07e-4038-9d9e-c48a0cce3d49")
 		(at 157.44 68.46)
@@ -8876,7 +8876,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "aaa8d389-b37c-49ac-b49e-75437029f251")
 		(at 159.98 71)
@@ -8978,7 +8978,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "af940a0b-8f7c-4b60-9129-ce675deb75c3")
 		(at 152.36 68.46)
@@ -9080,7 +9080,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "b3ca6279-25b3-4ea2-bbc5-e48e112cd11c")
 		(at 165.06 58.3)
@@ -9182,7 +9182,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "b3e47526-aad3-43f8-8b99-277a7162f613")
 		(at 157.44 76.08)
@@ -9284,7 +9284,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "b7f51e45-22f4-49aa-b43c-aad042043987")
 		(at 162.52 68.46)
@@ -9386,7 +9386,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "b809e6ff-792a-4f15-8b3a-39d4f4f5e8f7")
 		(at 147.28 71)
@@ -9488,7 +9488,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "b996d815-367f-4f0c-a201-77988120e9d1")
 		(at 159.98 68.46)
@@ -9590,7 +9590,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "bcad1a1e-74f1-459c-8d8a-e99d23f1b089")
 		(at 152.36 86.24)
@@ -9692,7 +9692,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "bcc69e8c-c0ae-4a28-ae17-5a5e6f71555e")
 		(at 144.74 81.16)
@@ -9794,7 +9794,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "be73d159-09a2-4bb3-a540-cf022463b360")
 		(at 154.9 86.24)
@@ -9896,7 +9896,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "bea3b97c-cdfa-4625-866f-f73677f265f9")
 		(at 162.52 86.24)
@@ -9998,7 +9998,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "c31b908d-2355-413b-b7fc-a8c84e3a112d")
 		(at 149.82 63.38)
@@ -10100,7 +10100,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "c811f7d7-9ffa-4cf3-b247-1db2fdee7583")
 		(at 157.44 88.78)
@@ -10202,7 +10202,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "cb19d7a8-3a89-4060-8e7c-887e9976d5b2")
 		(at 154.9 68.46)
@@ -10304,7 +10304,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "cc06ddfe-c341-45d5-b1a1-9aaed2b601bd")
 		(at 149.82 73.54)
@@ -10406,7 +10406,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "cf0f7269-1a3c-4be4-806c-b66cca329472")
 		(at 154.9 78.62)
@@ -10508,7 +10508,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "d5348f08-9f9f-4deb-ae93-12d971e0e942")
 		(at 162.52 78.62)
@@ -10610,7 +10610,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "db64688d-abf8-44e9-abb4-c868e9d1fbbd")
 		(at 162.52 71)
@@ -10712,7 +10712,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "dcfd64cc-94e1-4b5a-a90b-7a1ef8984285")
 		(at 154.9 76.08)
@@ -10814,7 +10814,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "dfd3ba3b-0c05-4bb5-bc06-6307d68b9e18")
 		(at 152.36 65.92)
@@ -10916,7 +10916,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "e3a30907-eaef-424c-9518-c840203fa1a7")
 		(at 149.82 83.7)
@@ -11018,7 +11018,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "e8d97a9b-bd74-446c-ac6c-4e45305666e0")
 		(at 152.36 71)
@@ -11120,7 +11120,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "e9c85177-b907-4c94-b682-37d7d32387dd")
 		(at 152.36 76.08)
@@ -11222,7 +11222,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "ebf1a55d-b33d-45be-9d29-bd57c7988e23")
 		(at 152.36 60.84)
@@ -11324,7 +11324,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "ed0b1724-f033-4c9e-9c5a-577d9069adef")
 		(at 154.9 73.54)
@@ -11426,7 +11426,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "ee9e31f5-49ab-4523-a528-9a8f41e692b4")
 		(at 157.44 71)
@@ -11528,7 +11528,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "eeaf78ed-f59f-4683-a411-c54c975be759")
 		(at 157.44 86.24)
@@ -11630,7 +11630,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f19822e1-61ed-496a-9925-21bf02eced94")
 		(at 159.98 83.7)
@@ -11732,7 +11732,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f235caaa-b71e-400c-8130-56b2da3ef046")
 		(at 165.06 65.92)
@@ -11834,7 +11834,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f3928d4e-b85b-4c51-bf81-b5dcda9c5d26")
 		(at 147.28 86.24)
@@ -11936,7 +11936,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f4ddfe8f-b41b-424f-b1b9-2c06aa6efa4f")
 		(at 157.44 60.84)
@@ -12038,7 +12038,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f4ec40c6-ac1e-47e2-b79f-d515da9d9274")
 		(at 165.06 73.54)
@@ -12140,7 +12140,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f5167976-a95a-4eae-a8a7-7354e89ce8d8")
 		(at 162.52 58.3)
@@ -12242,7 +12242,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f5d39508-4d20-44a9-bbbe-7ec0511f6b16")
 		(at 157.44 73.54)
@@ -12344,7 +12344,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f6e4ea1f-7276-478f-a40e-0a881c6ac8dc")
 		(at 162.52 73.54)
@@ -12446,7 +12446,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f774d1e6-4d55-4704-935a-bbbbfba9c680")
 		(at 147.28 65.92)
@@ -12548,7 +12548,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "f9c19a4d-8bb6-4c41-af1e-a2c9f6414b0c")
 		(at 152.36 63.38)
@@ -12650,7 +12650,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:protoplus_perfdot"
+	(footprint "KMLib_Proto:OrthogonalBus_Node_ProtoPlus"
 		(layer "F.Cu")
 		(uuid "fd4a5b7a-ae99-4750-a9f8-e62e8af0f0bb")
 		(at 144.74 63.38)
