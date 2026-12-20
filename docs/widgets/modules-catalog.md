@@ -21,7 +21,7 @@ This is a comprehensive catalog of all breakout boards and modules available in 
 | `ic-soic20-tssop20-proto`        | `ic`     | Prototyping board for SOIC-20/TSSOP-20 ICs                                                                          |
 | `ic-tsopii44-adapter`            | `ic`     | Generic TSOP-II-44 adapter                                                                                          |
 | `ic-tsopii44-cy7c1021bv33`       | `ic`     | TSOP-II-44 adapter for CY7C1021BV33 SRAM chip                                                                       |
-| `ic-tsopii44-e6.6`               | `ic`     | TSOP-II-44 adapter with 6.6mm body width                                                                            |
+| `ic-tsopii44-e6p6`               | `ic`     | TSOP-II-44 adapter with 6.6mm body width                                                                            |
 | `input-button-led-smd`           | `input`  | SMD button and LED input board                                                                                      |
 | `input-button-rail`              | `input`  | Inline button breakout (likely for chaining/buttons rail)                                                           |
 | `led-0805-1x`                    | `led`    | Single 0805 SMD LED breakout with onboard current-limiting resistor                                                 |
