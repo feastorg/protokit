@@ -716,13 +716,5 @@
 		(net "OUT")
 		(uuid "bf0f9dbb-6e35-4e0f-9cef-9b9ae7c591ae")
 	)
-	(via
-		(at 148.5 105.0)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "")
-		(uuid "0d6a1c6e-5f3a-4b7e-9c2d-1e2f3a4b5c6d")
-	)
 	(embedded_fonts no)
 )
