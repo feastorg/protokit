@@ -8,9 +8,10 @@ gerbers of LAYERS, the same set for every board (all are two-layer), and Excello
 files with plated and unplated holes apart. Copper zones are refilled first, and
 silkscreen is clipped where the mask opens. A board's own plot settings are not used:
 some select copper and silkscreen only. A board missing a required gerber, or whose
-outline gerber draws nothing, is refused, as are two boards with the same file name. Each board's files are zipped as build/outputs/<board>.zip, with fixed
-timestamps so the same files make the same zip, and build/outputs/MANIFEST.txt lists
-each zip and what is in it.
+outline gerber draws nothing, is refused, as are two boards with the same file name.
+Each board's files are zipped as build/outputs/<board>.zip, with fixed timestamps so
+the same files make the same zip, and build/outputs/MANIFEST.txt lists each zip and
+what is in it.
 """
 
 import re

@@ -45,7 +45,9 @@ just catalog   # rebuild docs/catalog.md after editing an item.yaml
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image
 bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
-`checks/kicad-baseline.json`, which records the KiCad version it was measured with.
+`checks/kicad-baseline.json`, which records the KiCad version it was measured with. DRC
+runs on refilled copper zones, as the fab outputs are plotted, not on the fills the
+board stores.
 
 - A violation type the baseline lacks fails it; a count fails once it is more than
   max(2, 2%) above the baseline in each of three runs.
@@ -69,12 +71,16 @@ Fab outputs are never committed. CI builds every released board's gerbers and dr
 files in the same KiCad image (`just outputs`), one zip per board, as the `fab-outputs`
 artifact. Every board gets the same layer set, both copper, paste, silkscreen and mask
 layers and the outline, not its own stored plot settings, which on some boards select
-copper and silkscreen only; a board whose outline draws nothing stops the build. Pushing
-a CalVer tag (`YYYY.MM.PATCH`, for example `2026.12.0`) on a commit of main publishes
-that commit's artifact as the release's assets (`release.yml`); it never rebuilds.
-Running `release.yml` by hand is a dry run. An item with `release: false` in its
-`item.yaml` is left out: today the matrix protoboards (#21), conn-rca, whose outline is
-on the silkscreen (#23), and pwr-relay-g2rl-1, which is not laid out.
+copper and silkscreen only. Zones are refilled before plotting, which also drops the
+floating copper of no-net zones set to remove islands, and silkscreen is clipped where
+the mask opens. A missing gerber or drill file, an outline that draws nothing, or two
+boards with the same file name stops the build. Pushing a CalVer tag (`YYYY.MM.PATCH`,
+for example `2026.12.0`) on a commit of main publishes that commit's artifact, the zips
+as the release's assets and MANIFEST.txt as its notes (`release.yml`); it never
+rebuilds. Running `release.yml` by hand is a dry run. An item with `release: false` in
+its `item.yaml` is left out: today the matrix protoboards (#21), conn-rca, whose outline
+is on the silkscreen (#23), conn-usb-c-cc, whose connector shorts VUSB to GND (#25), and
+pwr-relay-g2rl-1, which is not laid out.
 
 ## KiCad
 

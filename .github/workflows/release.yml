@@ -2,9 +2,10 @@ name: Release
 
 # Pushing a CalVer tag such as 2026.12.0 publishes the fab outputs main's CI built for
 # the tagged commit: one zip of gerbers and drill files per released board as the
-# release's assets, and MANIFEST.txt as its notes. It never rebuilds, so the release is what CI built
-# and checked. The tagged commit must be on main, with a successful CI run whose
-# fab-outputs artifact still exists (artifacts are kept 90 days).
+# release's assets, and MANIFEST.txt as its notes. It never rebuilds, so the release
+# is what CI built and checked (DRC, too, runs on refilled zones). The tagged commit
+# must be on main, with a successful CI run whose fab-outputs artifact still exists
+# (artifacts are kept 90 days).
 #
 # Run by hand, it is a dry run on the commit it is run on, which must be on main: it
 # uploads the same files as an artifact and publishes nothing.
