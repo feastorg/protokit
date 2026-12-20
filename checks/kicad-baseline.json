@@ -121,7 +121,6 @@
    "warning:silk_over_copper": 199,
    "warning:silk_overlap": 44,
    "warning:text_height": 1,
-   "warning:text_thickness": 1,
    "warning:track_dangling": 11
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
