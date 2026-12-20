@@ -4,26 +4,22 @@
   "boards/classic-protoboard/10x24/classic-protoboard_10x24.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:lib_footprint_issues": 37,
-   "warning:silk_over_copper": 80,
-   "warning:text_height": 32
+   "warning:silk_over_copper": 48
   },
   "boards/classic-protoboard/14x20/classic-protoboard_14x20.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:lib_footprint_issues": 53,
-   "warning:silk_over_copper": 189,
-   "warning:text_height": 48
+   "warning:silk_over_copper": 124
   },
   "boards/classic-protoboard/18x24/classic-protoboard_18x24.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:lib_footprint_issues": 69,
-   "warning:silk_over_copper": 179,
-   "warning:text_height": 64
+   "warning:silk_over_copper": 124
   },
   "boards/classic-protoboard/6x28/classic-protoboard_6x28.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 15,
-   "warning:silk_over_copper": 45,
-   "warning:text_height": 16
+   "warning:lib_footprint_issues": 21,
+   "warning:silk_over_copper": 32
   },
   "boards/classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb:drc": {
    "error:solder_mask_bridge": 205,
