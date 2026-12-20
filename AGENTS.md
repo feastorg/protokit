@@ -45,7 +45,9 @@ just catalog   # rebuild docs/catalog.md after editing an item.yaml
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image
 bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
-`checks/kicad-baseline.json`, which records the KiCad version it was measured with.
+`checks/kicad-baseline.json`, which records the KiCad version it was measured with. DRC
+runs on refilled copper zones, as the fab outputs are plotted, not on the fills the
+board stores.
 
 - A violation type the baseline lacks fails it; a count fails once it is more than
   max(2, 2%) above the baseline in each of three runs.
@@ -63,14 +65,31 @@ bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
   committing, too: a guarded DRC count that reaches its ceiling (199, or 499 for
   clearance) stops being guarded once committed.
 
+## Releases
+
+Fab outputs are never committed. CI builds every released board's gerbers and drill
+files in the same KiCad image (`just outputs`), one zip per board, as the `fab-outputs`
+artifact. Every board gets the same layer set, both copper, paste, silkscreen and mask
+layers and the outline, not its own stored plot settings, which on some boards select
+copper and silkscreen only. Zones are refilled before plotting, which also drops the
+floating copper of no-net zones set to remove islands, and silkscreen is clipped where
+the mask opens. A missing gerber or drill file, an outline that draws nothing, or two
+boards with the same file name stops the build. Pushing a CalVer tag (`YYYY.MM.PATCH`,
+for example `2026.12.0`) on a commit of main publishes that commit's artifact, the zips
+as the release's assets and MANIFEST.txt as its notes (`release.yml`); it never
+rebuilds. Running `release.yml` by hand is a dry run. An item with `release: false` in
+its `item.yaml` is left out: today the matrix protoboards (#21), conn-rca, whose outline
+is on the silkscreen (#23), conn-usb-c-cc, whose connector shorts VUSB to GND (#25), and
+pwr-relay-g2rl-1, which is not laid out.
+
 ## KiCad
 
 - Boards are in KiCad 10's format, except the five matrix protoboards, which stay in
-  KiCad 9's until their one-sided pad set is redrawn (#12). KiCad 10 makes every
+  KiCad 9's until their one-sided pad set is redrawn (#21). KiCad 10 makes every
   thru-hole pad copper on all layers when it loads a board, and a save would lose
   their one-sided pads.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
-  schematic. Do not commit those rewrites.
+  schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
   older `(tenting none)` and covers the via.
 - Text in a font that is not installed everywhere plots in a substitute font, and a save

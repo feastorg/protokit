@@ -159,12 +159,11 @@
   "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_pcb:drc": {
    "error:items_not_allowed": 2,
    "error:text_on_edge_cuts": 2,
-   "unconnected": 10,
+   "unconnected": 0,
    "warning:lib_footprint_issues": 3,
    "warning:silk_edge_clearance": 79,
    "warning:silk_over_copper": 36,
-   "warning:silk_overlap": 43,
-   "warning:via_dangling": 7
+   "warning:silk_overlap": 43
   },
   "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_sch:erc": {},
   "widgets/conn-rca/conn-rca.kicad_pcb:drc": {
@@ -226,14 +225,15 @@
    "error:clearance": 14,
    "error:hole_clearance": 8,
    "error:shorting_items": 13,
-   "unconnected": 6,
+   "error:starved_thermal": 3,
+   "unconnected": 0,
    "warning:nonmirrored_text_on_back_layer": 1,
    "warning:silk_edge_clearance": 14,
    "warning:silk_over_copper": 7,
    "warning:silk_overlap": 1,
    "warning:text_height": 2,
    "warning:text_thickness": 2,
-   "warning:track_dangling": 28
+   "warning:track_dangling": 3
   },
   "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {
    "error:power_pin_not_driven": 2,
@@ -248,7 +248,8 @@
    "warning:via_dangling": 2
   },
   "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_pcb:drc": {
-   "unconnected": 2,
+   "error:starved_thermal": 4,
+   "unconnected": 0,
    "warning:silk_edge_clearance": 86,
    "warning:silk_over_copper": 21,
    "warning:silk_overlap": 34
@@ -323,6 +324,7 @@
   },
   "widgets/input-button-led-smd/input-button-led-smd.kicad_sch:erc": {},
   "widgets/input-button-rail/input-button-rail.kicad_pcb:drc": {
+   "error:starved_thermal": 2,
    "unconnected": 0,
    "warning:mirrored_text_on_front_layer": 1,
    "warning:silk_edge_clearance": 7,
@@ -400,12 +402,12 @@
    "error:power_pin_not_driven": 2
   },
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_pcb:drc": {
-   "unconnected": 11,
+   "error:starved_thermal": 4,
+   "unconnected": 0,
    "warning:silk_edge_clearance": 26,
    "warning:silk_overlap": 13,
    "warning:text_height": 10,
-   "warning:text_thickness": 3,
-   "warning:via_dangling": 3
+   "warning:text_thickness": 3
   },
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_sch:erc": {
    "error:pin_not_connected": 2,

@@ -79,7 +79,8 @@ def measure(key: str, path: Path) -> dict[str, int]:
     check = key.rsplit(":", 1)[1]
     with tempfile.TemporaryDirectory() as t:
         report = Path(t) / "report.json"
-        cmd = kicad_cli() + (["pcb", "drc"] if check == "drc" else ["sch", "erc"])
+        # DRC refills the zones first, as the fab outputs are plotted (build_outputs.py).
+        cmd = kicad_cli() + (["pcb", "drc", "--refill-zones"] if check == "drc" else ["sch", "erc"])
         cmd += ["--format", "json", "--severity-all", "-o", str(report), str(path)]
         try:
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=TIMEOUT)
