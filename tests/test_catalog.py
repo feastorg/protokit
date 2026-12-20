@@ -14,7 +14,7 @@ kind: widget
 summary: "An LED"
 source: kicad
 origin: null
-licence: GPL-3.0-or-later
+licence: CERN-OHL-S-2.0
 status: concept
 """
 
@@ -57,6 +57,9 @@ class CatalogTest(unittest.TestCase):
         self.item.mkdir(parents=True)
         (self.item / "led-x.kicad_pro").write_text("{}")
         (self.root / "docs").mkdir()
+        (self.root / "LICENSES").mkdir()
+        for spdx in ("CC0-1.0", "CERN-OHL-S-2.0", "MIT"):
+            (self.root / "LICENSES" / f"{spdx}.txt").write_text(spdx)
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -118,7 +121,7 @@ class CatalogTest(unittest.TestCase):
         self.assert_rejected(OWN.replace('"An LED"', "5"), "summary must be one line")
 
     def test_list_value_gives_a_message(self):
-        self.assert_rejected(OWN.replace("licence: GPL-3.0-or-later", "licence: [MIT]"), "licence ['MIT'] is not one of")
+        self.assert_rejected(OWN.replace("licence: CERN-OHL-S-2.0", "licence: [MIT]"), "licence ['MIT'] has no text in LICENSES/")
 
     def test_list_as_a_key_gives_a_message(self):
         self.assert_rejected(OWN + "[a]: 1\n", "is not a plain value")
@@ -129,8 +132,25 @@ class CatalogTest(unittest.TestCase):
     def test_unknown_status_fails(self):
         self.assert_rejected(OWN.replace("status: concept", "status: done"), "status is 'done'")
 
-    def test_licence_outside_the_list_fails(self):
-        self.assert_rejected(OWN.replace("GPL-3.0-or-later", "GPL"), "licence 'GPL' is not one of")
+    def test_licence_with_no_text_file_fails(self):
+        self.assert_rejected(OWN.replace("CERN-OHL-S-2.0", "GPL"), "licence 'GPL' has no text in LICENSES/")
+
+    def test_licence_without_its_text_fails(self):
+        (self.root / "LICENSES" / "CERN-OHL-S-2.0.txt").unlink()
+        self.assert_rejected(OWN, "licence 'CERN-OHL-S-2.0' has no text in LICENSES/")
+
+    def test_stray_file_in_licenses_fails(self):
+        (self.root / "LICENSES" / "notes.md").write_text("x")
+        self.assert_rejected(OWN, "LICENSES/notes.md: LICENSES/ holds licence texts")
+
+    def test_folder_named_like_a_text_is_not_a_licence(self):
+        (self.root / "LICENSES" / "CERN-OHL-S-2.0.txt").unlink()
+        (self.root / "LICENSES" / "CERN-OHL-S-2.0.txt").mkdir()
+        self.assert_rejected(OWN, "licence 'CERN-OHL-S-2.0' has no text in LICENSES/")
+
+    def test_subfolder_in_licenses_fails(self):
+        (self.root / "LICENSES" / "more").mkdir()
+        self.assert_rejected(OWN, "LICENSES/more: LICENSES/ holds licence texts")
 
     def test_kicad_item_without_a_project_fails(self):
         (self.item / "led-x.kicad_pro").unlink()
@@ -190,7 +210,10 @@ class CatalogTest(unittest.TestCase):
         self.assert_rejected(PORT.format(origin_licence="MIT", licence="CC0-1.0"), "a port keeps the licence")
 
     def test_own_design_without_a_licence_fails(self):
-        self.assert_rejected(OWN.replace("GPL-3.0-or-later", "NOASSERTION"), "an item of our own states its licence")
+        self.assert_rejected(OWN.replace("CERN-OHL-S-2.0", "NOASSERTION"), "an item of our own is CERN-OHL-S-2.0, not NOASSERTION")
+
+    def test_own_design_under_another_licence_fails(self):
+        self.assert_rejected(OWN.replace("CERN-OHL-S-2.0", "MIT"), "an item of our own is CERN-OHL-S-2.0, not MIT")
 
     # Folders and the catalog
 
