@@ -43,7 +43,25 @@ just check     # validate every item.yaml, check docs/catalog.md is current, run
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
 ```
 
-CI runs `just check` on every pull request.
+CI runs `just check` on every pull request, and `just kicad` in the KiCad image
+bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
+`checks/kicad-baseline.json`, which records the KiCad version it was measured with.
+
+- A violation type the baseline lacks fails it; a count fails once it is more than
+  max(2, 2%) above the baseline in each of three runs.
+- KiCad's DRC reports at most 199 violations of a type (499 for clearance), so a DRC
+  type whose baseline count is at that ceiling cannot show new violations. Such types
+  are not guarded, and every run lists them; a guarded count may not reach its
+  ceiling. ERC has no such limit, and every ERC count is guarded.
+- A kicad-cli of another version than the baseline's is refused: counts differ between
+  versions, so a local KiCad usually cannot run `just kicad` against CI's baseline.
+- Every run uploads what it measured as the `kicad-baseline` artifact. Committing that
+  file as `checks/kicad-baseline.json` records a new project, a change that is meant, or
+  a count that fell. Commit it only for a board that changed: KiCad's counts drift by
+  one or two on an unchanged board (protoplus's hole_clearance has read 143 and 144),
+  and a baseline lowered by drift fails later runs. Read the JSON diff before
+  committing, too: a guarded DRC count that reaches its ceiling (199, or 499 for
+  clearance) stops being guarded once committed.
 
 ## KiCad
 

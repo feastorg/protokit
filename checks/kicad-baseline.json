@@ -1,0 +1,451 @@
+{
+ "kicad": "10.0.4",
+ "projects": {
+  "boards/classic-protoboard/10x24/classic-protoboard_10x24.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 37,
+   "warning:silk_over_copper": 80,
+   "warning:text_height": 32
+  },
+  "boards/classic-protoboard/14x20/classic-protoboard_14x20.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 53,
+   "warning:silk_over_copper": 189,
+   "warning:text_height": 48
+  },
+  "boards/classic-protoboard/18x24/classic-protoboard_18x24.kicad_pcb:drc": {
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 69,
+   "warning:silk_over_copper": 179,
+   "warning:text_height": 64
+  },
+  "boards/classic-protoboard/6x28/classic-protoboard_6x28.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 15,
+   "warning:silk_over_copper": 45,
+   "warning:text_height": 16
+  },
+  "boards/classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb:drc": {
+   "error:solder_mask_bridge": 205,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 6,
+   "warning:via_dangling": 199
+  },
+  "boards/matrix-protoboard/10x24/matrix-protoboard_10x24.kicad_pcb:drc": {
+   "error:annular_width": 199,
+   "error:clearance": 501,
+   "error:solder_mask_bridge": 241,
+   "unconnected": 0,
+   "warning:holes_co_located": 199,
+   "warning:isolated_copper": 1,
+   "warning:lib_footprint_issues": 199,
+   "warning:padstack": 199,
+   "warning:text_height": 44
+  },
+  "boards/matrix-protoboard/14x20/matrix-protoboard_14x20.kicad_pcb:drc": {
+   "error:annular_width": 199,
+   "error:clearance": 501,
+   "error:solder_mask_bridge": 234,
+   "unconnected": 0,
+   "warning:holes_co_located": 199,
+   "warning:isolated_copper": 1,
+   "warning:lib_footprint_issues": 199,
+   "warning:padstack": 199,
+   "warning:silk_over_copper": 24,
+   "warning:text_height": 60
+  },
+  "boards/matrix-protoboard/18x24/matrix-protoboard_18x24.kicad_pcb:drc": {
+   "error:annular_width": 199,
+   "error:clearance": 500,
+   "error:solder_mask_bridge": 235,
+   "unconnected": 0,
+   "warning:holes_co_located": 199,
+   "warning:isolated_copper": 1,
+   "warning:lib_footprint_issues": 199,
+   "warning:padstack": 199,
+   "warning:text_height": 76
+  },
+  "boards/matrix-protoboard/6x28/matrix-protoboard_6x28.kicad_pcb:drc": {
+   "error:annular_width": 199,
+   "error:clearance": 502,
+   "error:solder_mask_bridge": 226,
+   "unconnected": 0,
+   "warning:holes_co_located": 168,
+   "warning:isolated_copper": 1,
+   "warning:lib_footprint_issues": 199,
+   "warning:padstack": 199,
+   "warning:silk_over_copper": 14,
+   "warning:text_height": 28
+  },
+  "boards/matrix-protoboard/unitcell/matrix-protoboard-unitcell.kicad_pcb:drc": {
+   "error:annular_width": 2,
+   "error:clearance": 166,
+   "error:invalid_outline": 1,
+   "error:solder_mask_bridge": 205,
+   "unconnected": 0,
+   "warning:holes_co_located": 1,
+   "warning:lib_footprint_issues": 56,
+   "warning:padstack": 34
+  },
+  "boards/project-board-altbier/project-board-altbier.kicad_pcb:drc": {
+   "error:courtyards_overlap": 199,
+   "error:solder_mask_bridge": 208,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 104,
+   "warning:silk_overlap": 1,
+   "warning:text_height": 11
+  },
+  "boards/project-board-grid-smt/project-board-grid-smt.kicad_pcb:drc": {
+   "error:clearance": 72,
+   "error:solder_mask_bridge": 216,
+   "unconnected": 0,
+   "warning:silk_over_copper": 168,
+   "warning:silk_overlap": 199,
+   "warning:text_height": 24
+  },
+  "boards/project-board-grid-smt/project-board-grid-smt.kicad_sch:erc": {
+   "error:pin_not_connected": 1522,
+   "warning:footprint_link_issues": 1753,
+   "warning:lib_symbol_issues": 1755,
+   "warning:pin_to_pin": 276
+  },
+  "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
+   "error:annular_width": 2,
+   "error:clearance": 209,
+   "error:solder_mask_bridge": 202,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 122,
+   "warning:padstack": 2,
+   "warning:silk_edge_clearance": 5,
+   "warning:silk_over_copper": 199,
+   "warning:silk_overlap": 44,
+   "warning:text_height": 1,
+   "warning:text_thickness": 1,
+   "warning:track_dangling": 11
+  },
+  "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:isolated_copper": 199,
+   "warning:lib_footprint_issues": 40
+  },
+  "boards/project-board-sporniket/project-board-sporniket.kicad_sch:erc": {
+   "warning:footprint_link_issues": 38,
+   "warning:lib_symbol_issues": 38,
+   "warning:net_not_bus_member": 136
+  },
+  "boards/protoplus/protoplus.kicad_pcb:drc": {
+   "error:clearance": 500,
+   "error:hole_clearance": 144,
+   "error:solder_mask_bridge": 200,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 123,
+   "warning:text_height": 1
+  },
+  "widgets/conn-audio35-3p/conn-audio35-3p.kicad_pcb:drc": {
+   "error:solder_mask_bridge": 9,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 5,
+   "warning:silk_overlap": 6
+  },
+  "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_pcb:drc": {
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 7,
+   "warning:silk_over_copper": 10,
+   "warning:silk_overlap": 1,
+   "warning:text_thickness": 1
+  },
+  "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_sch:erc": {},
+  "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_pcb:drc": {
+   "error:items_not_allowed": 2,
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 10,
+   "warning:lib_footprint_issues": 3,
+   "warning:silk_edge_clearance": 79,
+   "warning:silk_over_copper": 36,
+   "warning:silk_overlap": 43,
+   "warning:via_dangling": 7
+  },
+  "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_sch:erc": {},
+  "widgets/conn-rca/conn-rca.kicad_pcb:drc": {
+   "error:annular_width": 4,
+   "error:invalid_outline": 1,
+   "error:solder_mask_bridge": 13,
+   "unconnected": 0,
+   "warning:padstack": 4,
+   "warning:silk_overlap": 16
+  },
+  "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_pcb:drc": {
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 10,
+   "warning:silk_overlap": 2,
+   "warning:text_height": 6
+  },
+  "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_sch:erc": {
+   "warning:unconnected_wire_endpoint": 1
+  },
+  "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_pcb:drc": {
+   "error:starved_thermal": 1,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 16,
+   "warning:silk_over_copper": 5,
+   "warning:silk_overlap": 11,
+   "warning:text_height": 8,
+   "warning:text_thickness": 6
+  },
+  "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_sch:erc": {
+   "error:pin_not_connected": 2,
+   "error:power_pin_not_driven": 1
+  },
+  "widgets/conn-usb-b-micro/conn-usb-b-micro.kicad_pcb:drc": {
+   "error:clearance": 4,
+   "error:solder_mask_bridge": 10,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 1,
+   "warning:silk_edge_clearance": 3,
+   "warning:silk_over_copper": 8,
+   "warning:silk_overlap": 4
+  },
+  "widgets/conn-usb-b-mini/conn-usb-b-mini.kicad_pcb:drc": {
+   "error:solder_mask_bridge": 10,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 1,
+   "warning:silk_edge_clearance": 3,
+   "warning:silk_over_copper": 8,
+   "warning:silk_overlap": 4
+  },
+  "widgets/conn-usb-b/conn-usb-b.kicad_pcb:drc": {
+   "error:solder_mask_bridge": 10,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 1,
+   "warning:silk_edge_clearance": 2,
+   "warning:silk_over_copper": 4
+  },
+  "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_pcb:drc": {
+   "error:clearance": 14,
+   "error:hole_clearance": 8,
+   "error:shorting_items": 13,
+   "unconnected": 6,
+   "warning:nonmirrored_text_on_back_layer": 1,
+   "warning:silk_edge_clearance": 14,
+   "warning:silk_over_copper": 7,
+   "warning:silk_overlap": 1,
+   "warning:text_height": 2,
+   "warning:text_thickness": 2,
+   "warning:track_dangling": 28
+  },
+  "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {
+   "error:power_pin_not_driven": 2,
+   "warning:footprint_link_issues": 1,
+   "warning:isolated_pin_label": 2,
+   "warning:multiple_net_names": 2
+  },
+  "widgets/ic-soic16-tssop16-adapter/ic-soic16-tssop16-adapter.kicad_pcb:drc": {
+   "unconnected": 1,
+   "warning:isolated_copper": 2,
+   "warning:silk_edge_clearance": 56,
+   "warning:via_dangling": 2
+  },
+  "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_pcb:drc": {
+   "unconnected": 2,
+   "warning:silk_edge_clearance": 86,
+   "warning:silk_over_copper": 21,
+   "warning:silk_overlap": 34
+  },
+  "widgets/ic-soic16-tssop16-proto/ic-soic16-tssop16-proto.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 56,
+   "warning:silk_overlap": 1
+  },
+  "widgets/ic-soic20-tssop20-adapter/ic-soic20-tssop20-adapter.kicad_pcb:drc": {
+   "unconnected": 2,
+   "warning:isolated_copper": 2,
+   "warning:silk_edge_clearance": 68,
+   "warning:silk_overlap": 4,
+   "warning:via_dangling": 2
+  },
+  "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_pcb:drc": {
+   "unconnected": 1,
+   "warning:isolated_copper": 2,
+   "warning:silk_edge_clearance": 68,
+   "warning:silk_over_copper": 22,
+   "warning:silk_overlap": 10,
+   "warning:via_dangling": 1
+  },
+  "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
+   "error:starved_thermal": 5,
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 86,
+   "warning:silk_over_copper": 2,
+   "warning:silk_overlap": 163,
+   "warning:text_height": 6,
+   "warning:text_thickness": 4
+  },
+  "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_sch:erc": {
+   "error:power_pin_not_driven": 2,
+   "warning:ground_pin_not_ground": 2
+  },
+  "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_pcb:drc": {
+   "error:starved_thermal": 5,
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 86,
+   "warning:silk_over_copper": 2,
+   "warning:silk_overlap": 163,
+   "warning:text_height": 6,
+   "warning:text_thickness": 4
+  },
+  "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_sch:erc": {
+   "error:power_pin_not_driven": 2,
+   "warning:ground_pin_not_ground": 2
+  },
+  "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_pcb:drc": {
+   "error:starved_thermal": 5,
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 86,
+   "warning:silk_over_copper": 2,
+   "warning:silk_overlap": 163,
+   "warning:text_height": 6,
+   "warning:text_thickness": 4
+  },
+  "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_sch:erc": {
+   "error:power_pin_not_driven": 2,
+   "warning:ground_pin_not_ground": 2
+  },
+  "widgets/input-button-led-smd/input-button-led-smd.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:silk_over_copper": 9,
+   "warning:silk_overlap": 1,
+   "warning:text_height": 3
+  },
+  "widgets/input-button-led-smd/input-button-led-smd.kicad_sch:erc": {},
+  "widgets/input-button-rail/input-button-rail.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:mirrored_text_on_front_layer": 1,
+   "warning:silk_edge_clearance": 7,
+   "warning:silk_over_copper": 9,
+   "warning:silk_overlap": 4,
+   "warning:text_height": 4
+  },
+  "widgets/input-button-rail/input-button-rail.kicad_sch:erc": {},
+  "widgets/led-0805-1x/led-0805-1x.kicad_pcb:drc": {
+   "unconnected": 0
+  },
+  "widgets/led-0805-1x/led-0805-1x.kicad_sch:erc": {},
+  "widgets/led-0805-5x/led-0805-5x.kicad_pcb:drc": {
+   "error:invalid_outline": 1,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 20,
+   "warning:mirrored_text_on_front_layer": 10,
+   "warning:silk_edge_clearance": 5,
+   "warning:silk_over_copper": 20,
+   "warning:silk_overlap": 10
+  },
+  "widgets/led-0805-5x/led-0805-5x.kicad_sch:erc": {},
+  "widgets/led-ws2812b/led-ws2812b.kicad_pcb:drc": {
+   "error:starved_thermal": 1,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 18,
+   "warning:silk_over_copper": 1,
+   "warning:silk_overlap": 27,
+   "warning:text_height": 1,
+   "warning:text_thickness": 3,
+   "warning:track_dangling": 3
+  },
+  "widgets/led-ws2812b/led-ws2812b.kicad_sch:erc": {
+   "error:power_pin_not_driven": 2,
+   "warning:footprint_link_issues": 2
+  },
+  "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_pcb:drc": {
+   "error:starved_thermal": 2,
+   "unconnected": 0,
+   "warning:lib_footprint_issues": 9,
+   "warning:silk_edge_clearance": 35,
+   "warning:silk_over_copper": 20,
+   "warning:silk_overlap": 15,
+   "warning:text_height": 1,
+   "warning:text_thickness": 1
+  },
+  "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_sch:erc": {
+   "error:pin_not_connected": 2
+  },
+  "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_pcb:drc": {
+   "error:starved_thermal": 2,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 37,
+   "warning:silk_over_copper": 6,
+   "warning:silk_overlap": 21,
+   "warning:text_height": 6,
+   "warning:text_thickness": 1
+  },
+  "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_sch:erc": {
+   "error:pin_not_connected": 2,
+   "error:power_pin_not_driven": 2,
+   "warning:isolated_pin_label": 1
+  },
+  "widgets/prog-attiny-isp/prog-attiny-isp.kicad_pcb:drc": {
+   "error:starved_thermal": 1,
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 21,
+   "warning:silk_over_copper": 2,
+   "warning:silk_overlap": 4,
+   "warning:text_height": 2,
+   "warning:text_thickness": 1
+  },
+  "widgets/prog-attiny-isp/prog-attiny-isp.kicad_sch:erc": {
+   "error:pin_not_connected": 2,
+   "error:power_pin_not_driven": 2
+  },
+  "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_pcb:drc": {
+   "unconnected": 11,
+   "warning:silk_edge_clearance": 26,
+   "warning:silk_overlap": 13,
+   "warning:text_height": 10,
+   "warning:text_thickness": 3,
+   "warning:via_dangling": 3
+  },
+  "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_sch:erc": {
+   "error:pin_not_connected": 2,
+   "error:power_pin_not_driven": 3
+  },
+  "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_pcb:drc": {
+   "error:text_on_edge_cuts": 2,
+   "unconnected": 0,
+   "warning:mirrored_text_on_front_layer": 2,
+   "warning:silk_edge_clearance": 19,
+   "warning:silk_over_copper": 4,
+   "warning:silk_overlap": 1,
+   "warning:text_thickness": 1
+  },
+  "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_sch:erc": {
+   "error:power_pin_not_driven": 2
+  },
+  "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_pcb:drc": {
+   "error:invalid_outline": 1,
+   "unconnected": 0
+  },
+  "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_sch:erc": {
+   "error:pin_not_connected": 9,
+   "warning:footprint_link_issues": 2,
+   "warning:lib_symbol_issues": 2
+  },
+  "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:mirrored_text_on_front_layer": 1,
+   "warning:silk_edge_clearance": 9,
+   "warning:silk_over_copper": 1,
+   "warning:silk_overlap": 1,
+   "warning:text_height": 5,
+   "warning:text_thickness": 1
+  },
+  "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_sch:erc": {
+   "error:pin_not_connected": 2,
+   "error:pin_to_pin": 1,
+   "error:power_pin_not_driven": 3
+  }
+ }
+}
