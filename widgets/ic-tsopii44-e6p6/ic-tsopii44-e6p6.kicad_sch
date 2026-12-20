@@ -3760,7 +3760,7 @@
 			(uuid "ebab3d54-7f75-4eee-a905-66ac782bfd42")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "LEFT_OUTER0")
 					(unit 1)
@@ -3838,7 +3838,7 @@
 			(uuid "8fca27ee-3d5e-42c3-bc9f-a8ecc4875327")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "#GND1")
 					(unit 1)
@@ -4045,7 +4045,7 @@
 			(uuid "5cf4e668-c9b7-458b-8b4f-c2bc79885a57")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "TSOP-II-44")
 					(unit 1)
@@ -4127,7 +4127,7 @@
 			(uuid "834728b6-dc97-4b37-9630-9930d1b4080f")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "C2")
 					(unit 1)
@@ -4236,7 +4236,7 @@
 			(uuid "93067015-81b8-4c29-b888-6c10a492712b")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "RIGHT_INNER0")
 					(unit 1)
@@ -4345,7 +4345,7 @@
 			(uuid "f11a0513-04a8-46fe-8dd0-ce3d93009315")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "RIGHT_OUTER0")
 					(unit 1)
@@ -4423,7 +4423,7 @@
 			(uuid "e65a73f7-4107-4335-ba69-7cc37bc94462")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "#SUPPLY1")
 					(unit 1)
@@ -4501,7 +4501,7 @@
 			(uuid "3ce2217a-0519-47db-80aa-c7378b2fc431")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "#GND2")
 					(unit 1)
@@ -4583,7 +4583,7 @@
 			(uuid "0de7ce2f-23ef-4957-88d2-23257fb05cba")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "C1")
 					(unit 1)
@@ -4692,7 +4692,7 @@
 			(uuid "772ff311-606f-4ab3-8beb-eec9ffc45f17")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "LEFT_INNER0")
 					(unit 1)
@@ -4770,7 +4770,7 @@
 			(uuid "5d62bfaf-d103-4b7f-986c-f2938c14404f")
 		)
 		(instances
-			(project "ic-tsopii44-e6.6"
+			(project "ic-tsopii44-e6p6"
 				(path "/9c292622-3433-40e7-b7e2-ec60f160ac16"
 					(reference "#SUPPLY2")
 					(unit 1)
