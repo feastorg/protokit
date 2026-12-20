@@ -57,6 +57,9 @@ class CatalogTest(unittest.TestCase):
         self.item.mkdir(parents=True)
         (self.item / "led-x.kicad_pro").write_text("{}")
         (self.root / "docs").mkdir()
+        (self.root / "LICENSES").mkdir()
+        for spdx in ("CC0-1.0", "GPL-3.0-or-later", "MIT"):
+            (self.root / "LICENSES" / f"{spdx}.txt").write_text(spdx)
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -118,7 +121,7 @@ class CatalogTest(unittest.TestCase):
         self.assert_rejected(OWN.replace('"An LED"', "5"), "summary must be one line")
 
     def test_list_value_gives_a_message(self):
-        self.assert_rejected(OWN.replace("licence: GPL-3.0-or-later", "licence: [MIT]"), "licence ['MIT'] is not one of")
+        self.assert_rejected(OWN.replace("licence: GPL-3.0-or-later", "licence: [MIT]"), "licence ['MIT'] has no text in LICENSES/")
 
     def test_list_as_a_key_gives_a_message(self):
         self.assert_rejected(OWN + "[a]: 1\n", "is not a plain value")
@@ -130,7 +133,11 @@ class CatalogTest(unittest.TestCase):
         self.assert_rejected(OWN.replace("status: concept", "status: done"), "status is 'done'")
 
     def test_licence_outside_the_list_fails(self):
-        self.assert_rejected(OWN.replace("GPL-3.0-or-later", "GPL"), "licence 'GPL' is not one of")
+        self.assert_rejected(OWN.replace("GPL-3.0-or-later", "GPL"), "licence 'GPL' has no text in LICENSES/")
+
+    def test_licence_without_its_text_fails(self):
+        (self.root / "LICENSES" / "GPL-3.0-or-later.txt").unlink()
+        self.assert_rejected(OWN, "licence 'GPL-3.0-or-later' has no text in LICENSES/")
 
     def test_kicad_item_without_a_project_fails(self):
         (self.item / "led-x.kicad_pro").unlink()

@@ -29,7 +29,9 @@ Each item folder holds an `item.yaml`; `scripts/catalog.py` documents its fields
 `just check` enforces them. A port of someone else's design lists the designs it derives
 from in `origin`, the original first, and keeps the licence of the design it was ported
 from. `NOASSERTION` marks a licence nobody has stated: such an item is kept with
-attribution and is not relicensed.
+attribution and is not relicensed. Our own designs are CERN-OHL-S-2.0, and the code is
+GPL-3.0-or-later (`LICENSING.md`). Every licence an item names has its text in
+`LICENSES/<SPDX id>.txt`; adding a licence means adding its text there.
 
 The paths are final. A new size of a family is a new folder inside the family's folder;
 nothing moves.
