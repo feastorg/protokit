@@ -85,7 +85,7 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "02fdab7f-bdda-4cfb-b1a1-7483151fe79f")
 		(at 126.82 55.59322)
@@ -268,7 +268,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOT-23-6"
+	(footprint "KMLib_Proto:SOT-23-6_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "05a56d19-be59-4926-8833-33b121b356a6")
 		(at 218.3 61.30822 90)
@@ -470,7 +470,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOT89-3"
+	(footprint "KMLib_Proto:SOT89-3_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "0cf552d5-1e31-4f00-bcc5-9eeae296a65c")
 		(at 212.43474 83.53322 -90)
@@ -662,7 +662,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "0f53a596-8efc-45da-b1d9-a1b704c92146")
 		(at 187.03474 75.91322)
@@ -1343,7 +1343,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "1fd77b03-251e-46d9-be25-08104bf756dd")
 		(at 164.17474 40.35322)
@@ -1526,7 +1526,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "217d97c1-7bae-4110-b1c4-e1a11d67c7d1")
 		(at 160.54 108.88 90)
@@ -1692,7 +1692,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "26f7048b-e654-4de8-a692-157e652f64e9")
 		(at 112.28 108.88 90)
@@ -1858,7 +1858,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Tactile_Button"
+	(footprint "KMLib_Proto:Tactile_Button_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "2a193ed6-2b20-41ac-b213-22efb0ba9d5b")
 		(at 114.83 75.91322)
@@ -2339,7 +2339,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOT-23-6"
+	(footprint "KMLib_Proto:SOT-23-6_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "2b5a0096-33a3-4fae-8cc9-aa66217aa78a")
 		(at 210.52974 61.30822 90)
@@ -2541,7 +2541,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "2c535b35-e8b3-41f5-9393-80992eddfba6")
 		(at 220.06 101.4 90)
@@ -2718,7 +2718,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_x2_LED_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "2e666db3-0db0-4b4e-81db-8cff56d55528")
 		(at 114.83 60.67322)
@@ -2985,7 +2985,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "310692e9-6db3-469a-98a9-06a3ac17ec58")
 		(at 135.14 108.88 90)
@@ -3151,7 +3151,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_conn_2x5_JTAG"
+	(footprint "KMLib_Proto:JTAG_Connector_2x5"
 		(layer "F.Cu")
 		(uuid "35752631-4e62-4905-bd07-e9fa8fb00037")
 		(at 224.53 83.62 90)
@@ -4326,7 +4326,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "3c1adb44-9b3a-4b50-bc16-d41f63f6839d")
 		(at 166.29474 129.2)
@@ -4907,7 +4907,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "3d2c625e-4fbe-4419-83a1-1cb42bb18cc4")
 		(at 127.52 108.88 90)
@@ -5073,7 +5073,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "405012dd-3f8c-4fd1-a9e9-7eba0221c2cb")
 		(at 143.85474 40.35322)
@@ -5256,7 +5256,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "41d03027-0960-4529-aa5e-2fd9aed4d672")
 		(at 197.19474 86.07322)
@@ -5439,7 +5439,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Tactile_Button"
+	(footprint "KMLib_Proto:Tactile_Button_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "435d30c9-9f03-460d-b090-f41de0e68916")
 		(at 114.83 83.53322)
@@ -5600,7 +5600,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "452fa18b-aa42-4e05-9117-d363fffbe4fa")
 		(at 132.9 129.6325)
@@ -6284,7 +6284,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "487a07df-9349-404f-accb-eefafc34be22")
 		(at 187.03474 65.75322)
@@ -6467,7 +6467,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "49da3e79-c870-4588-8ef6-a54452e1d699")
 		(at 191.69474 126.66)
@@ -6577,7 +6577,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "4ff9763f-12b3-4fb4-9daa-c5b864ae4e20")
 		(at 140.22 108.88 90)
@@ -6743,7 +6743,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "5260829f-90a6-40ce-a9f0-d5a8900fd4b8")
 		(at 126.82 86.07322)
@@ -6926,7 +6926,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "52dcee88-6421-428d-8dc5-49a9620d079d")
 		(at 191.69474 129.2)
@@ -7036,7 +7036,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Conn_TFC-WPAPR-08"
+	(footprint "KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "5309b8da-a352-4cea-9a55-a252242bc125")
 		(at 115.9852 35.10444 90)
@@ -7330,7 +7330,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_1206_Pads_x2_LED_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "561eec3c-e641-47c4-bbf5-f03762d6ca05")
 		(at 194.65474 45.43322)
@@ -7597,7 +7597,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_x2_LED_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "573a67f2-d9fd-4d0b-bbef-1a2ed321f2bf")
 		(at 114.83 55.59322)
@@ -7864,7 +7864,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "5a992075-516f-4020-b276-cf9dbb6f4ea8")
 		(at 154.01474 40.35322)
@@ -8047,7 +8047,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "5b6b4827-1923-4541-b351-18c345724767")
 		(at 187.03474 86.07322)
@@ -8550,7 +8550,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_conn_2x5_UEXT-M"
+	(footprint "KMLib_Proto:UEXT-M_Connector_2x5"
 		(layer "F.Cu")
 		(uuid "5d10af78-9589-402d-b0ab-f7172ed28a30")
 		(at 189.42 38.095)
@@ -8885,7 +8885,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "5ed10735-6101-4d50-a048-3b3e3c175a9d")
 		(at 191.69474 91.1)
@@ -8995,7 +8995,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "60c1908b-1905-45ed-9439-759bc22e5cb9")
 		(at 220.05474 50.51322)
@@ -9178,7 +9178,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "62ff9a46-0d48-4dd4-99e9-ab70b1abf0f0")
 		(at 197.19474 65.75322)
@@ -9361,7 +9361,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "68ad5dcb-a727-4daa-9ee3-586a72e18b9c")
 		(at 191.69474 101.26)
@@ -9791,7 +9791,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "6ba3ad92-7147-47af-be64-1dc8984f43eb")
 		(at 142.76 108.88 90)
@@ -9957,7 +9957,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "6f5e1767-eb9e-4598-a94e-e42563bee989")
 		(at 191.69474 124.12)
@@ -10067,7 +10067,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "71df5735-5b2b-4c2e-897c-1fa5fc75ec12")
 		(at 166.29474 108.88)
@@ -10250,7 +10250,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "71dffc2c-63b7-41bd-8ea4-ead36561f3fb")
 		(at 191.69474 96.18)
@@ -10360,7 +10360,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "72cf5b07-af16-4eba-a214-76ce58e1e6fa")
 		(at 209.28 108.88)
@@ -10543,7 +10543,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_1206_Pads_x2_LED_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "77c578c3-9dfb-4c44-ac63-183a463dff86")
 		(at 114.83 58.13322)
@@ -10810,7 +10810,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "77f1305b-9595-4a47-a589-1f209c353054")
 		(at 152.92 108.88 90)
@@ -10976,7 +10976,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "77ffa29b-dc95-45a5-988d-13182731ea7d")
 		(at 197.19474 75.91322)
@@ -11159,7 +11159,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "79a5787d-bbdc-4bc7-9955-1ad3d992f339")
 		(at 147.84 108.88 90)
@@ -11325,7 +11325,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "79eadecf-9e2d-4765-b001-738fc4fbf0c5")
 		(at 220.04875 119 90)
@@ -11502,7 +11502,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "7a81432e-6120-4d13-8aca-746c19b72ae6")
 		(at 191.69474 116.5)
@@ -11612,7 +11612,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "7cef46cd-fc44-4e90-9450-45eba3daff28")
 		(at 126.82 65.75322)
@@ -11795,7 +11795,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "7d992ccb-1cf1-4798-af4f-7b6129764074")
 		(at 137.68 108.88 90)
@@ -11961,7 +11961,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_1206_Pads_x2_LED_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "7ee7bcfc-ed88-4894-a56d-d92e22bf9f0b")
 		(at 114.83 63.21322)
@@ -12228,7 +12228,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "8237afe2-5bd6-4959-8a4e-641f6e48b778")
 		(at 191.69474 113.96)
@@ -12338,7 +12338,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "83911c8d-e89c-4d7c-844f-e1dcd51a7345")
 		(at 119.9 108.88 90)
@@ -12504,7 +12504,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "83aecf14-949d-4d05-9512-3ff6aa3bb072")
 		(at 191.69474 103.8)
@@ -12614,7 +12614,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOT-23-6"
+	(footprint "KMLib_Proto:SOT-23-6_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "862e0c0c-bba1-471d-ad46-af461e49d88a")
 		(at 225.9 61.30822 90)
@@ -12816,7 +12816,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_TQFP_upto100_0.50"
+	(footprint "KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "8687a8e9-1417-4111-b653-202a5bfaaae8")
 		(at 161.63474 65.75322)
@@ -14970,7 +14970,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "88aaa9e8-0c60-4234-b249-864d595f925f")
 		(at 166.29474 98.72)
@@ -15153,7 +15153,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "88b12f6e-b870-40fb-b418-4c2a30c8ca26")
 		(at 209.28 129.2)
@@ -15336,7 +15336,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "8a7a2217-b6f5-46f9-b867-9ceaaaceaecd")
 		(at 174.33474 40.35322)
@@ -15519,7 +15519,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_0805_Pads_Compact"
+	(footprint "KMLib_Proto:0805_Compact_TH_SquarePad"
 		(layer "F.Cu")
 		(uuid "8c40d209-e641-41d3-84c2-21f3c6c074af")
 		(at 128.61474 41.62322 -90)
@@ -15614,7 +15614,7 @@
 			)
 		)
 	)
-	(footprint "Proto:USB_Mini-B-NOSILK"
+	(footprint "KMLib_Proto:Mini-B_USB_NOSILK"
 		(layer "F.Cu")
 		(uuid "8d470b66-da36-418b-ba4c-3a430a1dde54")
 		(at 212.43474 34.00322 -90)
@@ -15738,7 +15738,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "8e16abe4-98e8-4013-93a9-a323193d8650")
 		(at 125.9 129.6325)
@@ -15915,7 +15915,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "92df3f83-d586-48c2-af9c-10b6d9cbc408")
 		(at 117.36 108.88 90)
@@ -16081,7 +16081,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOT-23-6"
+	(footprint "KMLib_Proto:SOT-23-6_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "94d53b5f-7621-4531-b6a8-be04577627cf")
 		(at 133.985 34.1)
@@ -16372,7 +16372,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOT89-3"
+	(footprint "KMLib_Proto:SOT89-3_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "95017fee-33a2-437a-83bd-ffb9c51cb1d9")
 		(at 225.13 38.01 -90)
@@ -16564,7 +16564,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "954eb27a-77d3-4754-9e46-6b28a6c3c150")
 		(at 158 108.88 90)
@@ -16730,7 +16730,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "959594d4-8ae1-4c48-9c2c-b948cfefd24f")
 		(at 117 129.6325)
@@ -16907,7 +16907,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "9662d153-6c9a-4291-a9eb-d6573fcf524c")
 		(at 124.98 108.88 90)
@@ -17073,7 +17073,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "9804882b-e5a7-41f6-a353-9ff99c1c8ee5")
 		(at 126.82 75.91322)
@@ -17256,7 +17256,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Tactile_Button"
+	(footprint "KMLib_Proto:Tactile_Button_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "99cd0255-a78e-4be7-9850-ce0772a91c99")
 		(at 114.83 68.29322)
@@ -17417,7 +17417,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "9c1d6784-5b60-4ce1-a4b4-fe599b3b5712")
 		(at 220.06 110.3 90)
@@ -17594,7 +17594,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_Compact"
+	(footprint "KMLib_Proto:0805_Compact_TH_SquarePad"
 		(layer "F.Cu")
 		(uuid "a2242a38-be64-47ee-848f-6e23d09f5508")
 		(at 131.15474 41.62322 90)
@@ -17689,7 +17689,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "a3019a7f-b633-43e4-a1d4-a6adcefcd102")
 		(at 159.2 129.6325)
@@ -17866,7 +17866,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "a346efe0-f961-45e9-ad87-617367c714ff")
 		(at 163.08 108.88 90)
@@ -18032,7 +18032,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "a39d1038-0c5d-4b9a-b61d-54ca4a571f35")
 		(at 209.28 98.72)
@@ -18613,7 +18613,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "aa52b55c-3354-4ad7-88ee-5181889683bc")
 		(at 114.82 108.88 90)
@@ -18779,7 +18779,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "ad98bbba-a0c8-48c6-9002-e3753b83eb47")
 		(at 220.04875 127.9 90)
@@ -18956,7 +18956,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "af3923e6-f29b-417f-ad07-ad1706dabfa0")
 		(at 191.69474 121.58)
@@ -19386,7 +19386,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOT89-3"
+	(footprint "KMLib_Proto:SOT89-3_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "b0bb6c3d-f5fa-455d-8a91-a510e43205b4")
 		(at 212.43474 73.37322 -90)
@@ -19578,7 +19578,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "bd233521-3d88-48ab-b145-e02e170878e5")
 		(at 150.5 129.6325)
@@ -19755,7 +19755,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "c171169b-2978-4af9-9a23-2d3c8297a0c5")
 		(at 191.69474 98.72)
@@ -19865,7 +19865,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "c62e3768-8243-4b12-b634-10255c941158")
 		(at 191.69474 119.04)
@@ -19975,7 +19975,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "c96b88a5-f85c-4320-9102-165fb7a60404")
 		(at 141.6 129.6325)
@@ -20152,7 +20152,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "ca99280c-f5be-44f8-bac3-e3d1353ebb6a")
 		(at 191.69474 108.88)
@@ -20262,7 +20262,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "ce04070d-1501-4022-9f67-56ede9581533")
 		(at 130.06 108.88 90)
@@ -21068,7 +21068,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_5x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_5x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "d72cddf6-73e8-4421-bff5-81950fc1800f")
 		(at 207.35474 42.89322 -90)
@@ -21283,7 +21283,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "d76314e1-d0f0-449b-9dcd-e6bd6c2b8a5e")
 		(at 109.74 108.88 90)
@@ -21449,7 +21449,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "d9ec2250-fda8-4fbb-a24f-0e7e489df915")
 		(at 220.06 92.7 90)
@@ -21715,7 +21715,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "db1696e4-c354-4da0-a9ae-61f5160de684")
 		(at 191.69474 93.64)
@@ -21825,7 +21825,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x2_2.54mm"
 		(layer "F.Cu")
 		(uuid "df37e40a-45e0-495c-8293-1ac3c829b812")
 		(at 110 129.6325)
@@ -22002,7 +22002,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "e00a4648-325d-48f2-b3e7-f40c6cc197fd")
 		(at 122.44 108.88 90)
@@ -22168,7 +22168,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_0805_Pads_Compact"
+	(footprint "KMLib_Proto:0805_Compact_TH_SquarePad"
 		(layer "F.Cu")
 		(uuid "e06267fd-7ad4-4f79-a883-6bf8b9b67fc9")
 		(at 136.23474 41.62322 90)
@@ -22263,7 +22263,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "e0c5243d-aa34-4d18-afc0-4492b99163ce")
 		(at 209.28 119.04)
@@ -22446,7 +22446,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "e63796b7-d840-4ac6-bb22-36e99d4315ae")
 		(at 155.46 108.88 90)
@@ -22612,7 +22612,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "e6ee1718-25bf-433c-b8df-608d324ce220")
 		(at 107.2 108.88 90)
@@ -22778,7 +22778,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "e8d8a023-acfa-444f-b1b4-7b23f74dda08")
 		(at 132.6 108.88 90)
@@ -22944,7 +22944,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "e9e654ee-a984-4585-989f-978191f621d9")
 		(at 150.38 108.88 90)
@@ -23110,7 +23110,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "ebe3d1ae-b54a-4308-8932-31e0e6874cde")
 		(at 191.69474 106.34)
@@ -23220,7 +23220,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_1206_Pads_x2_LED_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "ed624759-31d2-4377-a59f-4abe91bc7e50")
 		(at 114.83 53.05322)
@@ -23487,7 +23487,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "ed7f6a64-314e-401d-9259-fda4fa35a752")
 		(at 187.03474 55.59322)
@@ -23670,7 +23670,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SOIC_1.27mm"
+	(footprint "KMLib_Proto:SOIC_1.27mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "f34d1e5f-76d4-49c9-972b-bdd6c79edd86")
 		(at 191.69474 111.42)
@@ -23780,7 +23780,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_0805_Pads_Compact"
+	(footprint "KMLib_Proto:0805_Compact_TH_SquarePad"
 		(layer "F.Cu")
 		(uuid "f6af81e9-5e36-4889-b5d8-63fa4e5e4d96")
 		(at 133.69474 41.62322 90)
@@ -23875,7 +23875,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "f8aaa210-974e-49e7-8f06-d4be89872e76")
 		(at 197.19474 55.59322)
@@ -24058,7 +24058,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_Grid_4x4_2.54mm_Square"
+	(footprint "KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm"
 		(layer "F.Cu")
 		(uuid "fdd18a66-c9c7-47d7-9579-6e194850b38b")
 		(at 166.29474 119.04)
@@ -24241,7 +24241,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_SSOP_0.65"
+	(footprint "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "fedfd9c4-722e-46ee-895c-1b0ce002bb73")
 		(at 145.3 108.88 90)
@@ -24407,7 +24407,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:OLIMEX_LOGO_TB"
+	(footprint "KMLib_Aesthetic:OLIMEX_LOGO"
 		(layer "B.Cu")
 		(uuid "0629bf1e-32cf-4a81-bb64-ae65d0d3d5df")
 		(at 191.582519 127.563235 180)
@@ -25154,7 +25154,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:LOGO_OSHW_600"
+	(footprint "KMLib_Aesthetic:OSHW_Logo_Olimex"
 		(layer "B.Cu")
 		(uuid "13556578-d7dc-4bb6-a854-ad29b03a8c33")
 		(at 191.77474 113.35 180)
@@ -26074,7 +26074,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_LQFP_upto64_0.8mm"
+	(footprint "KMLib_Proto:LQFP_0.8mm_32-64"
 		(layer "B.Cu")
 		(uuid "1c9318be-cb28-45bd-aec7-a0ba291ff71a")
 		(at 161.63474 65.75322)
@@ -26757,7 +26757,7 @@
 			)
 		)
 	)
-	(footprint "kml-custom:FAST-Logo-Large"
+	(footprint "KMLib_Aesthetic:FAST-Logo-Large"
 		(layer "B.Cu")
 		(uuid "846eed4c-d6ec-406e-bd25-733602eb48f5")
 		(at 191.70974 96.05 180)

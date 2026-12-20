@@ -38071,7 +38071,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 127 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -38245,7 +38245,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 139.7 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -38419,7 +38419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 152.4 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -38593,7 +38593,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 165.1 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -38767,7 +38767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 177.8 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -38941,7 +38941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -39115,7 +39115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 241.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -39289,7 +39289,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x6"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x6_2.54mm"
 			(at 241.3 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -39379,7 +39379,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 127 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -39553,7 +39553,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 139.7 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -39727,7 +39727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 152.4 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -39901,7 +39901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 165.1 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -40075,7 +40075,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 177.8 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -40249,7 +40249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 190.5 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -40423,7 +40423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -40597,7 +40597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 53.34 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -40771,7 +40771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 66.04 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -40945,7 +40945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -41119,7 +41119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 91.44 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -41293,7 +41293,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 104.14 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -41467,7 +41467,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 40.64 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -41641,7 +41641,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 53.34 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -41815,7 +41815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 66.04 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -41989,7 +41989,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 78.74 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -42163,7 +42163,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 91.44 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -42337,7 +42337,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 104.14 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -42511,7 +42511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 266.7 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -42685,7 +42685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x6"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x6_2.54mm"
 			(at 266.7 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -42853,7 +42853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 304.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -43027,7 +43027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x6"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x6_2.54mm"
 			(at 304.8 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -43117,7 +43117,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x34"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x34_2.54mm"
 			(at 330.2 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -43291,7 +43291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "protoboard:rows_of_pins_1x6"
+		(property "Footprint" "KMLib_Proto:Row_TH_1x6_2.54mm"
 			(at 330.2 139.7 0)
 			(hide yes)
 			(show_name no)

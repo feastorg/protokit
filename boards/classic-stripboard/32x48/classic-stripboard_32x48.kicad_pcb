@@ -83,7 +83,7 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(footprint "Mounting_Holes:MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005d5a5988")
 		(at 201 139.87 -90)
@@ -170,7 +170,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mounting_Holes:MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005d5a599b")
 		(at 201 49.87 -90)
@@ -257,7 +257,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mounting_Holes:MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005d5a59c6")
 		(at 76 139.87 -90)
@@ -344,7 +344,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Mounting_Holes:MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005d5a59cd")
 		(at 76 49.87 -90)
@@ -431,7 +431,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kml-custom:FAST-Logo-Small"
+	(footprint "KMLib_Aesthetic:FAST-Logo-Small"
 		(layer "F.Cu")
 		(uuid "8766cb5d-60df-4c97-9b08-314d5989467b")
 		(at 199.786485 94.911137)
@@ -1207,7 +1207,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kml-custom:OSHW_Logo_6mm"
+	(footprint "KMLib_Aesthetic:OSHW_Logo_6mm"
 		(layer "F.Cu")
 		(uuid "f3bead6e-413b-4085-9810-ea6ba7754782")
 		(at 200.218234 95.275)

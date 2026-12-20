@@ -126,6 +126,9 @@ zero). `release.yml` refuses any other tag.
   layers when it loads a board, so a hole with different copper on each face is one pad
   with a front/inner/back padstack, as the matrix protoboards' one-sided holes are
   (`KMLib_Proto:Matrix_TH_0.8mm_ThinBack`), never two stacked pads.
+- A prototyping footprint or logo links to KiCad-Master-Lib's `KMLib_Proto` or
+  `KMLib_Aesthetic` (the `lib/` submodule); add one it lacks there first. KiCad's own
+  stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the

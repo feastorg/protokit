@@ -84,7 +84,7 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f379b7d")
 		(at 139.8 55.3)
@@ -413,7 +413,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f379f80")
 		(at 139.8 57.84)
@@ -720,7 +720,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f379fc6")
 		(at 139.8 62.92)
@@ -1027,7 +1027,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f379fec")
 		(at 139.8 60.38)
@@ -1334,7 +1334,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a173")
 		(at 139.8 70.54)
@@ -1641,7 +1641,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a191")
 		(at 139.8 73.08)
@@ -1948,7 +1948,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a1af")
 		(at 139.8 68)
@@ -2255,7 +2255,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a1db")
 		(at 139.8 65.46)
@@ -2562,7 +2562,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a2a8")
 		(at 139.8 80.7)
@@ -2869,7 +2869,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a2c6")
 		(at 139.8 83.24)
@@ -3176,7 +3176,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a2e4")
 		(at 139.8 78.16)
@@ -3483,7 +3483,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a302")
 		(at 139.8 88.32)
@@ -3790,7 +3790,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a320")
 		(at 139.8 90.86)
@@ -4097,7 +4097,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a33e")
 		(at 139.8 93.4)
@@ -4404,7 +4404,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a35c")
 		(at 139.8 85.78)
@@ -4711,7 +4711,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a388")
 		(at 139.8 75.62)
@@ -5018,7 +5018,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a4ec")
 		(at 139.8 101.02)
@@ -5325,7 +5325,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a50a")
 		(at 139.8 103.56)
@@ -5632,7 +5632,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a528")
 		(at 139.8 98.48)
@@ -5939,7 +5939,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a55d")
 		(at 139.8 108.64)
@@ -6246,7 +6246,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a57b")
 		(at 139.8 111.18)
@@ -6553,7 +6553,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a599")
 		(at 139.8 113.72)
@@ -6860,7 +6860,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a5b7")
 		(at 139.8 106.1)
@@ -7167,7 +7167,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_A_Pins_2_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37a6e3")
 		(at 139.8 95.94)
@@ -8152,7 +8152,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37ec29")
 		(at 163.99 55.3)
@@ -8412,7 +8412,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37ed90")
 		(at 163.99 57.84)
@@ -8672,7 +8672,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37ee46")
 		(at 163.99 60.38)
@@ -8932,7 +8932,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37ee5d")
 		(at 163.99 62.92)
@@ -9192,7 +9192,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37eece")
 		(at 164 75.62)
@@ -9452,7 +9452,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37eee5")
 		(at 164 78.16)
@@ -9712,7 +9712,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37eefc")
 		(at 164 83.24)
@@ -9972,7 +9972,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37ef13")
 		(at 164 80.7)
@@ -10232,7 +10232,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f085")
 		(at 164 85.78)
@@ -10492,7 +10492,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f09c")
 		(at 164.01 98.48)
@@ -10752,7 +10752,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f0b3")
 		(at 164.01 95.94)
@@ -11012,7 +11012,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f0ca")
 		(at 164 88.32)
@@ -11272,7 +11272,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f0e1")
 		(at 164 93.4)
@@ -11532,7 +11532,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f0f8")
 		(at 164.01 103.56)
@@ -11792,7 +11792,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f10f")
 		(at 164 90.86)
@@ -12052,7 +12052,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f126")
 		(at 164.01 101.02)
@@ -12312,7 +12312,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f151")
 		(at 164.01 108.64)
@@ -12572,7 +12572,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f168")
 		(at 164.01 111.18)
@@ -12832,7 +12832,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f17f")
 		(at 164.01 106.1)
@@ -13092,7 +13092,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f196")
 		(at 164.01 113.72)
@@ -13352,7 +13352,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f374")
 		(at 164 121.34)
@@ -13612,7 +13612,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f3a2")
 		(at 164 118.8)
@@ -13872,7 +13872,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f37f3b9")
 		(at 164 116.26)
@@ -14132,7 +14132,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380528")
 		(at 118.25 55.33)
@@ -14392,7 +14392,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38053f")
 		(at 118.26 68.03)
@@ -14652,7 +14652,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380556")
 		(at 118.26 65.49)
@@ -14912,7 +14912,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38056d")
 		(at 118.25 57.87)
@@ -15172,7 +15172,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380584")
 		(at 118.25 62.95)
@@ -15432,7 +15432,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38059b")
 		(at 118.26 73.11)
@@ -15692,7 +15692,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3805b2")
 		(at 118.25 60.41)
@@ -15952,7 +15952,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3805c9")
 		(at 118.26 70.57)
@@ -16212,7 +16212,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3805f7")
 		(at 118.26 118.83)
@@ -16472,7 +16472,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380625")
 		(at 118.27 113.75)
@@ -16732,7 +16732,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38063c")
 		(at 118.26 121.37)
@@ -16992,7 +16992,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380653")
 		(at 118.26 116.29)
@@ -17252,7 +17252,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38066a")
 		(at 118.27 106.13)
@@ -17512,7 +17512,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380698")
 		(at 118.26 78.19)
@@ -17772,7 +17772,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3806af")
 		(at 118.27 108.67)
@@ -18032,7 +18032,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3806c6")
 		(at 118.26 80.73)
@@ -18292,7 +18292,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3806dd")
 		(at 118.26 75.65)
@@ -18552,7 +18552,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3806f4")
 		(at 118.27 95.97)
@@ -18812,7 +18812,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38070b")
 		(at 118.27 98.51)
@@ -19072,7 +19072,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380722")
 		(at 118.26 88.35)
@@ -19332,7 +19332,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380739")
 		(at 118.26 85.81)
@@ -19592,7 +19592,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380750")
 		(at 118.26 93.43)
@@ -19852,7 +19852,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380767")
 		(at 118.27 103.59)
@@ -20112,7 +20112,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38077e")
 		(at 118.26 83.27)
@@ -20372,7 +20372,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f380795")
 		(at 118.26 90.89)
@@ -20632,7 +20632,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3807ac")
 		(at 118.27 101.05)
@@ -20892,7 +20892,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3807c3")
 		(at 118.27 111.21)
@@ -21152,7 +21152,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_C_Pins_2x30_P2.54mm"
+	(footprint "KMLib_Proto:Header_TH_2x30_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f382db1")
 		(at 108.46 55.32)
@@ -21865,7 +21865,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_C_Pins_2x30_P2.54mm"
+	(footprint "KMLib_Proto:Header_TH_2x30_2.54mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f383ab0")
 		(at 171.24 55.32)
@@ -22822,7 +22822,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_USB_Micro-B_Jing"
+	(footprint "KMLib_Proto:Micro-B_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f387450")
 		(at 141.12 128.54)
@@ -23183,7 +23183,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_1.42x1.75mm_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f387bf8")
 		(at 118.31 123.9)
@@ -23411,7 +23411,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_1.15x1.40mm_HandSolder"
+	(footprint "KMLib_Proto:0805_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f387cc7")
 		(at 164 128.96)
@@ -23639,7 +23639,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_1.42x1.75mm_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3889ec")
 		(at 118.31 126.43)
@@ -23867,7 +23867,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_1.42x1.75mm_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f388a28")
 		(at 118.31 128.97)
@@ -24095,7 +24095,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0603_Pads_1.05x0.95mm_HandSolder"
+	(footprint "KMLib_Proto:0603_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f388ba6")
 		(at 153.84 121.33)
@@ -24323,7 +24323,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_1.15x1.40mm_HandSolder"
+	(footprint "KMLib_Proto:0805_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f388cd5")
 		(at 164 126.42)
@@ -24551,7 +24551,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_1.15x1.40mm_HandSolder"
+	(footprint "KMLib_Proto:0805_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f388d11")
 		(at 164 123.88)
@@ -24779,7 +24779,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0603_Pads_1.05x0.95mm_HandSolder"
+	(footprint "KMLib_Proto:0603_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f3895f4")
 		(at 153.84 118.79)
@@ -25007,7 +25007,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0603_Pads_1.05x0.95mm_HandSolder"
+	(footprint "KMLib_Proto:0603_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38af3e")
 		(at 128.41 118.84)
@@ -25235,7 +25235,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0603_Pads_1.05x0.95mm_HandSolder"
+	(footprint "KMLib_Proto:0603_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38af7a")
 		(at 128.41 121.38)
@@ -25463,7 +25463,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0603_Pads_1.05x0.95mm_HandSolder"
+	(footprint "KMLib_Proto:0603_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b06f")
 		(at 128.41 116.3)
@@ -25691,7 +25691,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0603_Pads_1.05x0.95mm_HandSolder"
+	(footprint "KMLib_Proto:0603_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b0d9")
 		(at 153.84 116.25)
@@ -25919,7 +25919,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_1.42x1.75mm_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b3c3")
 		(at 128.47 123.9)
@@ -26147,7 +26147,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_1.42x1.75mm_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b3d7")
 		(at 128.47 128.97)
@@ -26375,7 +26375,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_1206_Pads_1.42x1.75mm_HandSolder"
+	(footprint "KMLib_Proto:1206_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b3eb")
 		(at 128.47 126.43)
@@ -26603,7 +26603,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_1.15x1.40mm_HandSolder"
+	(footprint "KMLib_Proto:0805_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b64b")
 		(at 153.84 128.97)
@@ -26831,7 +26831,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_1.15x1.40mm_HandSolder"
+	(footprint "KMLib_Proto:0805_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b65f")
 		(at 153.84 126.43)
@@ -27059,7 +27059,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_0805_Pads_1.15x1.40mm_HandSolder"
+	(footprint "KMLib_Proto:0805_HandSolder_TH_AnnularPad"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f38b673")
 		(at 153.84 123.89)
@@ -27287,7 +27287,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "0b14fe4d-ce26-4c41-96d9-5ce2a209bf3a")
 		(at 164 73.08)
@@ -27547,7 +27547,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "10822228-7f4e-4dca-8943-874c2ccdfa47")
 		(at 164 68)
@@ -27807,7 +27807,7 @@
 			)
 		)
 	)
-	(footprint "kml-custom:FAST-Logo-Medium"
+	(footprint "KMLib_Aesthetic:FAST-Logo-Medium"
 		(layer "F.Cu")
 		(uuid "584d93c0-b810-4530-8bae-aa15f28d43a1")
 		(at 140.58143 76.713407 90)
@@ -28578,7 +28578,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "96c511a0-b547-4c3e-a66f-e964b9b163a2")
 		(at 164 65.46)
@@ -28838,7 +28838,7 @@
 			)
 		)
 	)
-	(footprint "Proto:Proto_B_Pins_P2.54mm"
+	(footprint "KMLib_Proto:Bus_TH_1x4_2Groups_2.54mm"
 		(layer "F.Cu")
 		(uuid "b61283f7-bdd6-420a-83e8-5bc7d1480c0c")
 		(at 164 70.54)
@@ -29098,7 +29098,7 @@
 			)
 		)
 	)
-	(footprint "kml-custom:OSHW_Logo_8mm"
+	(footprint "KMLib_Aesthetic:OSHW_Logo_8mm"
 		(layer "B.Cu")
 		(uuid "8bf3b0dd-6196-4127-adca-951dc17f9285")
 		(at 141.25 103.95 -90)
