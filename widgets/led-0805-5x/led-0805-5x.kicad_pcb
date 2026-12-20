@@ -4024,16 +4024,6 @@
 		(layer "Edge.Cuts")
 		(uuid "2ab1cb56-e370-4ca7-8cb1-289adaac2f46")
 	)
-	(gr_line
-		(start 154.6861 110.0961)
-		(end 154.6861 110.08366)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "8e18d20d-6815-46f5-8d1b-dc5331aaa434")
-	)
 	(segment
 		(start 147.13485 99.9236)
 		(end 149.2036 99.9236)
