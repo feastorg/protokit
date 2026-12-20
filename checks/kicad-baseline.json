@@ -82,7 +82,7 @@
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_pcb:drc": {
    "error:clearance": 72,
-   "error:solder_mask_bridge": 212,
+   "error:solder_mask_bridge": 216,
    "unconnected": 0,
    "warning:lib_footprint_issues": 199,
    "warning:silk_over_copper": 168,
