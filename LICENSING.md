@@ -37,8 +37,9 @@ Items whose licence is `NOASSERTION` derive from designs whose authors state no 
 
 For purposes of this project, "Contribution" means any work of authorship, including modifications or additions to existing work, that is intentionally submitted for inclusion. Unless you explicitly state otherwise, a Contribution you submit is licensed as follows, without any additional terms or conditions:
 
-- a change to a port with a stated licence: under that port's licence;
-- any other hardware design or documentation, including a new item and a change to a `NOASSERTION` item, as far as the change is your own work: under CERN-OHL-S-2.0;
+- a new port of a design with a stated licence, or a change to one: under that design's licence;
+- documentation: under the licences the Documentation section above gives it;
+- any other hardware design, including a new item of our own and a change to a `NOASSERTION` item, as far as the change is your own work: under CERN-OHL-S-2.0;
 - code: under GPL-3.0-or-later.
 
 By submitting a Contribution, you represent that you have the right to license it under these terms.
