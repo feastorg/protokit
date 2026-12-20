@@ -21,8 +21,13 @@ widgets/<item>/     a breadboard module, named [type]-[footprint]-[variant or fe
                     (docs/widgets/naming-convention.md)
 docs/               documentation, published by GitHub Pages (built from the repo
                     root); docs/catalog.md is generated
-scripts/catalog.py  validates every item.yaml and builds docs/catalog.md
-tests/              its tests
+lib/KiCad-Master-Lib
+                    a submodule, pinned by commit: the footprints the pkidl board
+                    files read
+scripts/            catalog.py validates every item.yaml and builds docs/catalog.md;
+                    generate.py writes the pkidl items' boards; kicad_check.py and
+                    build_outputs.py run ERC/DRC and build the fab outputs
+tests/              their tests
 ```
 
 Each item folder holds an `item.yaml`; `scripts/catalog.py` documents its fields and
@@ -36,11 +41,30 @@ GPL-3.0-or-later (`LICENSING.md`). Every licence an item names has its text in
 The paths are final. A new size of a family is a new folder inside the family's folder;
 nothing moves.
 
+## Generated items
+
+An item whose `item.yaml` says `source: pkidl` is generated, not drawn: its `board.py`
+defines `boards`, each board by the size folder it is written to, and
+`<item>.kicad_pro` holds the design rules its boards share. `just generate` writes each
+board and a copy of those rules into its folder; the item's `.gitignore` keeps them out
+of git, and `just kicad` and `just outputs` generate first. Change a generated board by
+changing `board.py`, never the written file. Today the classic protoboards are
+generated.
+
+- pkidl is pinned by commit in `pyproject.toml` (`uv.lock`): its API moves between
+  commits, so the pin moves on purpose, with the boards regenerated and checked.
+- KiCad-Master-Lib is a submodule at `lib/KiCad-Master-Lib`, pinned by commit until it
+  tags its releases. Clone with `git clone --recurse-submodules`, or run
+  `git submodule update --init` in a clone.
+- A size folder holding a board that `board.py` no longer makes stops `just generate`:
+  remove the folder by hand.
+
 ## Commands
 
 ```sh
 just check     # validate every item.yaml, check docs/catalog.md is current, run the tests
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
+just generate  # write the generated items' boards (needs uv and the lib/ submodule)
 ```
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image

@@ -8,7 +8,7 @@ protokit is a catalog: each item (a folder under `boards/` or `widgets/`) carrie
 
 Copyright © 2025–2026 feastorg and its contributors
 
-- **Hardware** — the designs we drew ourselves (`origin: null` in their `item.yaml`): schematics, PCB layouts, BOMs, manufacturing outputs and other hardware design files are licensed under the CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0).
+- **Hardware** — the designs we drew ourselves (`origin: null` in their `item.yaml`): schematics, PCB layouts, BOMs, manufacturing outputs and other hardware design files, including the `board.py` that generates an item's boards, are licensed under the CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0).
   - See: [LICENSES/CERN-OHL-S-2.0.txt](LICENSES/CERN-OHL-S-2.0.txt)
   - SPDX-License-Identifier: CERN-OHL-S-2.0
 - **Software** — the scripts, tests, build files and CI workflows are licensed under the GNU General Public License version 3.0 or, at your option, any later version (GPL-3.0-or-later).

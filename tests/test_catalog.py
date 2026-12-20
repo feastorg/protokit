@@ -173,6 +173,17 @@ class CatalogTest(unittest.TestCase):
         (self.item / "led-x.kicad_pro").unlink()
         self.assert_rejected(OWN, "holds no .kicad_pro")
 
+    def test_pkidl_item_with_its_board_file_and_rules_passes(self):
+        (self.item / "board.py").write_text("")
+        self.assertEqual(self.errors(OWN.replace("source: kicad", "source: pkidl")), "")
+
+    def test_pkidl_item_without_its_board_file_or_rules_fails(self):
+        pkidl = OWN.replace("source: kicad", "source: pkidl")
+        self.assert_rejected(pkidl, "source is pkidl, and the folder holds no board.py")
+        (self.item / "board.py").write_text("")
+        (self.item / "led-x.kicad_pro").rename(self.item / "other.kicad_pro")
+        self.assert_rejected(pkidl, "source is pkidl, and the folder holds no led-x.kicad_pro")
+
     # Origins
 
     def test_origin_that_is_not_a_list_fails(self):

@@ -35,12 +35,20 @@ jobs:
     timeout-minutes: 30
     container: ghcr.io/inti-cmnb/kicad10_auto:1.9.0-5_k10.0.4_d13.2@sha256:46b44e62b483aba94085ba53f3efd15f9b2625c191ac2f6931ba34058bec1bfb
     steps:
+      # KiCad-Master-Lib, whose footprints the pkidl board files read.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: true
 
       - name: Install tools
         run: |
           apt-get update
           apt-get install -y --no-install-recommends just python3-yaml
+
+      # pkidl, pinned in pyproject.toml, writes the boards whose item.yaml says source: pkidl.
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
 
       - name: Versions
         run: |
@@ -68,12 +76,20 @@ jobs:
     timeout-minutes: 30
     container: ghcr.io/inti-cmnb/kicad10_auto:1.9.0-5_k10.0.4_d13.2@sha256:46b44e62b483aba94085ba53f3efd15f9b2625c191ac2f6931ba34058bec1bfb
     steps:
+      # KiCad-Master-Lib, whose footprints the pkidl board files read.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: true
 
       - name: Install tools
         run: |
           apt-get update
           apt-get install -y --no-install-recommends just python3-yaml
+
+      # pkidl, pinned in pyproject.toml, writes the boards whose item.yaml says source: pkidl.
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
 
       - name: Build
         run: just outputs
