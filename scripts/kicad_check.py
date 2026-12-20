@@ -157,7 +157,8 @@ def main(argv: list[str], root: Path = Path("."), run_one=measure, version=kicad
         found_problems, measured = check_project(key, baseline[key], lambda f=f, key=key: run_one(key, f))
         problems += found_problems
         new[key] = highest(measured)
-        for k in sorted(set(baseline[key]) | set(new[key])):
+        ceiling = set(unguarded(baseline[key]))
+        for k in sorted((set(baseline[key]) | set(new[key])) - ceiling):
             base, now = baseline[key].get(k, 0), new[key].get(k, 0)
             if now != base:
                 notes.append(f"{key}: {k} {base} -> {now}" + (" (below the baseline)" if now < base else ""))

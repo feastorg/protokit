@@ -134,6 +134,7 @@ class KicadCheckTest(unittest.TestCase):
         runner = Runner({PCB: [{"error:annular_width": 260}], SCH: [{}]})
         self.assertEqual(self.run_main(runner), (0, ""))
         self.assertIn(f"{PCB}: error:annular_width is at KiCad's report ceiling (199) and is not guarded", self.out)
+        self.assertNotIn("annular_width 199 -> 260", self.out)
 
     def test_a_type_just_under_the_ceiling_is_guarded(self):
         self.baseline({PCB: {"error:annular_width": 198}, SCH: {}})
