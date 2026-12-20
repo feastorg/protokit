@@ -536,40 +536,40 @@
 		(start 50 50)
 		(end 50 79)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "Edge.Cuts")
 		(uuid "6a6dd2fb-fff4-4c12-854f-dafedc8e4281")
 	)
 	(gr_line
 		(start 50 79)
 		(end 67 79)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "Edge.Cuts")
 		(uuid "5cebee7a-e09f-46dc-8d9f-46448c91ec09")
 	)
 	(gr_line
 		(start 67 50)
 		(end 50 50)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "Edge.Cuts")
 		(uuid "a7c1fe23-e05b-46a5-b744-be6c326c1b1f")
 	)
 	(gr_line
 		(start 67 79)
 		(end 67 50)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "Edge.Cuts")
 		(uuid "bbad37c8-a9c8-4938-b443-1e0ad17919d3")
 	)
 	(gr_text "RIGHT"

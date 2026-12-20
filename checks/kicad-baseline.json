@@ -161,11 +161,11 @@
   "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_sch:erc": {},
   "widgets/conn-rca/conn-rca.kicad_pcb:drc": {
    "error:annular_width": 4,
-   "error:invalid_outline": 1,
    "error:solder_mask_bridge": 13,
    "unconnected": 0,
    "warning:padstack": 4,
-   "warning:silk_overlap": 16
+   "warning:silk_edge_clearance": 4,
+   "warning:silk_overlap": 12
   },
   "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_pcb:drc": {
    "unconnected": 0,
