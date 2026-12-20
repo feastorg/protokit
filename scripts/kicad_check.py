@@ -10,10 +10,10 @@ the KiCad version it was measured with and the counts each project is allowed:
 
 - A violation type the baseline lacks fails at any count.
 - A count fails once it is more than max(2, 2%) above the baseline in each of three runs.
-- KiCad reports at most about 199 violations of a type (about 500 for clearance), and
-  overshoots that ceiling by a varying few from run to run. A type whose baseline count
-  is at the ceiling cannot show new violations, so it is not guarded: every run lists
-  such types as unguarded.
+- KiCad's DRC reports at most 199 violations of a type (499 for clearance), and
+  overshoots that ceiling by a varying few from run to run; ERC has no such limit. A DRC
+  type whose baseline count is at the ceiling cannot show new violations, so it is not
+  guarded: every run lists such types. A guarded count may not reach its ceiling.
 - KiCad's counts depend on its version, so a kicad-cli of another version than the
   baseline's is refused.
 
@@ -41,7 +41,10 @@ from catalog import item_dirs  # noqa: E402
 BASELINE = Path("checks") / "kicad-baseline.json"
 NEW_BASELINE = Path("build") / "kicad-baseline.new.json"
 RUNS = 3
-CEILING = 199  # KiCad's per-type report limit; clearance's is higher, and counts overshoot
+# KiCad's DRC reports at most this many violations of a type, and overshoots it by a few.
+# ERC has no such limit.
+CEILING = 199
+CEILINGS = {"error:clearance": 499}
 TIMEOUT = 600  # seconds for one kicad-cli run
 
 
@@ -99,34 +102,43 @@ def highest(runs: list[dict[str, int]]) -> dict[str, int]:
     return {k: max(r.get(k, 0) for r in runs) for k in keys}
 
 
-def allowed(base: int) -> int:
-    """The highest count a type with *base* in the baseline may reach: a type the baseline
-    lacks may not appear at all."""
-    return base + max(2, math.ceil(base * 0.02)) if base else 0
+def ceiling(key: str, k: str) -> int | None:
+    """KiCad's report limit for violation type *k* in project *key*: DRC types only."""
+    if not key.endswith(":drc") or k == "unconnected":
+        return None
+    return CEILINGS.get(k, CEILING)
 
 
-def unguarded(baseline: dict[str, int]) -> list[str]:
+def allowed(base: int, cap: int | None = None) -> int:
+    """The highest count a type with *base* in the baseline may reach, below its ceiling
+    *cap* if it has one: a type the baseline lacks may not appear at all."""
+    limit = base + max(2, math.ceil(base * 0.02)) if base else 0
+    return min(limit, cap - 1) if cap else limit
+
+
+def unguarded(key: str, baseline: dict[str, int]) -> list[str]:
     """The types whose baseline count is at KiCad's report ceiling."""
-    return sorted(k for k, n in baseline.items() if n >= CEILING)
+    return sorted(k for k, n in baseline.items() if ceiling(key, k) and n >= ceiling(key, k))
 
 
-def over(baseline: dict[str, int], counts: dict[str, int]) -> dict[str, tuple[int, int]]:
+def over(key: str, baseline: dict[str, int], counts: dict[str, int]) -> dict[str, tuple[int, int]]:
     """Each guarded count above what the baseline allows, as (baseline, count)."""
+    ceilinged = set(unguarded(key, baseline))
     return {k: (baseline.get(k, 0), n) for k, n in counts.items()
-            if baseline.get(k, 0) < CEILING and n > allowed(baseline.get(k, 0))}
+            if k not in ceilinged and n > allowed(baseline.get(k, 0), ceiling(key, k))}
 
 
 def check_project(key, baseline, run, runs=RUNS):
     """(problems, measured runs) for one project: what stays over the baseline in *runs* runs."""
     first = run()
-    found = over(baseline, first)
+    found = over(key, baseline, first)
     measured = [first]
     while found and len(measured) < runs:
         measured.append(run())
-        found = {k: v for k, v in found.items() if over(baseline, measured[-1]).get(k)}
+        found = {k: v for k, v in found.items() if over(key, baseline, measured[-1]).get(k)}
     lowest = {k: min(m.get(k, 0) for m in measured) for k in found}
     problems = [f"{key}: {k} is {lowest[k]} in every one of {len(measured)} runs, the baseline has "
-                f"{found[k][0]} and allows {allowed(found[k][0])}" for k in sorted(found)]
+                f"{found[k][0]} and allows {allowed(found[k][0], ceiling(key, k))}" for k in sorted(found)]
     return problems, measured
 
 
@@ -157,13 +169,18 @@ def main(argv: list[str], root: Path = Path("."), run_one=measure, version=kicad
         found_problems, measured = check_project(key, baseline[key], lambda f=f, key=key: run_one(key, f))
         problems += found_problems
         new[key] = highest(measured)
-        ceiling = set(unguarded(baseline[key]))
-        for k in sorted((set(baseline[key]) | set(new[key])) - ceiling):
+        ceilinged = unguarded(key, baseline[key])
+        for k in sorted((set(baseline[key]) | set(new[key])) - set(ceilinged)):
             base, now = baseline[key].get(k, 0), new[key].get(k, 0)
             if now != base:
                 notes.append(f"{key}: {k} {base} -> {now}" + (" (below the baseline)" if now < base else ""))
-        for k in unguarded(baseline[key]):
-            notes.append(f"{key}: {k} is at KiCad's report ceiling ({baseline[key][k]}) and is not guarded")
+        for k in ceilinged:
+            now = new[key].get(k, 0)
+            if now < ceiling(key, k):
+                notes.append(f"{key}: {k} was at KiCad's report ceiling ({baseline[key][k]}) and is now "
+                             f"{now}, below it: commit the artifact to guard it")
+            else:
+                notes.append(f"{key}: {k} is at KiCad's report ceiling ({baseline[key][k]}) and is not guarded")
 
     text = json.dumps({"kicad": kicad, "projects": dict(sorted(new.items()))}, indent=1, sort_keys=True) + "\n"
     (root / NEW_BASELINE).parent.mkdir(parents=True, exist_ok=True)

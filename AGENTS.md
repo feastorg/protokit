@@ -49,9 +49,10 @@ bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
 
 - A violation type the baseline lacks fails it; a count fails once it is more than
   max(2, 2%) above the baseline in each of three runs.
-- KiCad reports at most about 199 violations of a type (about 500 for clearance), so a
+- KiCad's DRC reports at most 199 violations of a type (499 for clearance), so a DRC
   type whose baseline count is at that ceiling cannot show new violations. Such types
-  are not guarded, and every run lists them.
+  are not guarded, and every run lists them; a guarded count may not reach its
+  ceiling. ERC has no such limit, and every ERC count is guarded.
 - A kicad-cli of another version than the baseline's is refused: counts differ between
   versions, so a local KiCad usually cannot run `just kicad` against CI's baseline.
 - Every run uploads what it measured as the `kicad-baseline` artifact. Committing that

@@ -136,6 +136,37 @@ class KicadCheckTest(unittest.TestCase):
         self.assertIn(f"{PCB}: error:annular_width is at KiCad's report ceiling (199) and is not guarded", self.out)
         self.assertNotIn("annular_width 199 -> 260", self.out)
 
+    def test_erc_counts_have_no_ceiling(self):
+        self.baseline({PCB: {}, SCH: {"error:pin_not_connected": 1522}})
+        runner = Runner({PCB: [{}], SCH: [{"error:pin_not_connected": 2500}]})
+        code, err = self.run_main(runner)
+        self.assertEqual(code, 1)
+        self.assertIn("error:pin_not_connected is 2500 in every one of 3 runs, the baseline has 1522", err)
+
+    def test_clearance_is_guarded_below_its_own_ceiling(self):
+        self.baseline({PCB: {"error:clearance": 209}, SCH: {}})
+        runner = Runner({PCB: [{"error:clearance": 459}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner)[0], 1)
+
+    def test_clearance_at_its_ceiling_is_not_guarded(self):
+        self.baseline({PCB: {"error:clearance": 500}, SCH: {}})
+        runner = Runner({PCB: [{"error:clearance": 530}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner), (0, ""))
+        self.assertIn("error:clearance is at KiCad's report ceiling (500) and is not guarded", self.out)
+
+    def test_a_guarded_count_reaching_the_ceiling_fails(self):
+        self.baseline({PCB: {"error:annular_width": 197}, SCH: {}})
+        runner = Runner({PCB: [{"error:annular_width": 199}], SCH: [{}]})
+        code, err = self.run_main(runner)
+        self.assertEqual(code, 1)
+        self.assertIn("the baseline has 197 and allows 198", err)
+
+    def test_a_ceiling_type_that_falls_below_the_ceiling_is_listed(self):
+        self.baseline({PCB: {"error:annular_width": 199}, SCH: {}})
+        runner = Runner({PCB: [{"error:annular_width": 50}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner), (0, ""))
+        self.assertIn("error:annular_width was at KiCad's report ceiling (199) and is now 50, below it", self.out)
+
     def test_a_type_just_under_the_ceiling_is_guarded(self):
         self.baseline({PCB: {"error:annular_width": 198}, SCH: {}})
         runner = Runner({PCB: [{"error:annular_width": 260}], SCH: [{}]})
