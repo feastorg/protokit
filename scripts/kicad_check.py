@@ -5,20 +5,23 @@
 
 Every board (.kicad_pcb) in an item folder gets a DRC, and every schematic (.kicad_sch)
 an ERC, with kicad-cli; $KICAD_CLI overrides the command. Each run is counted by
-severity and violation type. checks/kicad-baseline.json holds the counts the
-projects are allowed. A type the baseline lacks fails at any count; a count above the
-baseline fails once it is more than max(2, 2%) above it, the margin KiCad's own
-run-to-run variation needs.
+severity and violation type, and compared with checks/kicad-baseline.json, which holds
+the KiCad version it was measured with and the counts each project is allowed:
 
-KiCad's counts vary a little between runs of the same file, on another machine more than
-on one (matrix 18x24's clearance: 500, then 501 three times), and depend on KiCad's
-version: the baseline belongs to the version CI runs. So the baseline records the highest
-count of three runs, a count must clear the margin to fail, and it must do so in all
-three runs.
+- A violation type the baseline lacks fails at any count.
+- A count fails once it is more than max(2, 2%) above the baseline in each of three runs.
+- KiCad reports at most about 199 violations of a type (about 500 for clearance), and
+  overshoots that ceiling by a varying few from run to run. A type whose baseline count
+  is at the ceiling cannot show new violations, so it is not guarded: every run lists
+  such types as unguarded.
+- KiCad's counts depend on its version, so a kicad-cli of another version than the
+  baseline's is refused.
 
-A project the baseline lacks is measured and fails the check. Every run writes
-build/kicad-baseline.new.json, the baseline with what it measured added; committing
-that file from CI's artifact is how a new project gets its baseline.
+A project the baseline lacks is measured three times and fails the check. Every run
+writes build/kicad-baseline.new.json: the baseline as this run measured it, each project
+at the highest count of its runs here. Committing that file from CI's artifact records a
+new project, or a change that is meant; a count that fell below its baseline is listed,
+so the baseline can be tightened the same way.
 """
 
 import argparse
@@ -38,6 +41,8 @@ from catalog import item_dirs  # noqa: E402
 BASELINE = Path("checks") / "kicad-baseline.json"
 NEW_BASELINE = Path("build") / "kicad-baseline.new.json"
 RUNS = 3
+CEILING = 199  # KiCad's per-type report limit; clearance's is higher, and counts overshoot
+TIMEOUT = 600  # seconds for one kicad-cli run
 
 
 def projects(root: Path) -> dict[str, Path]:
@@ -59,6 +64,13 @@ def kicad_cli() -> list[str]:
     return shlex.split(os.environ.get("KICAD_CLI", "kicad-cli"))
 
 
+def kicad_version() -> str:
+    r = subprocess.run(kicad_cli() + ["version"], capture_output=True, text=True, timeout=TIMEOUT)
+    if r.returncode != 0:
+        raise RuntimeError(f"kicad-cli version failed ({r.returncode}): {r.stderr.strip()[-500:]}")
+    return r.stdout.strip()
+
+
 def measure(key: str, path: Path) -> dict[str, int]:
     """One ERC or DRC run of *path*: its violations counted by "severity:type"."""
     check = key.rsplit(":", 1)[1]
@@ -66,7 +78,10 @@ def measure(key: str, path: Path) -> dict[str, int]:
         report = Path(t) / "report.json"
         cmd = kicad_cli() + (["pcb", "drc"] if check == "drc" else ["sch", "erc"])
         cmd += ["--format", "json", "--severity-all", "-o", str(report), str(path)]
-        r = subprocess.run(cmd, capture_output=True, text=True)
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=TIMEOUT)
+        except subprocess.TimeoutExpired:
+            raise RuntimeError(f"{key}: kicad-cli took more than {TIMEOUT} s") from None
         if r.returncode != 0 or not report.is_file():
             raise RuntimeError(f"{key}: kicad-cli failed ({r.returncode}): {r.stderr.strip()[-500:]}")
         data = json.loads(report.read_text())
@@ -90,13 +105,19 @@ def allowed(base: int) -> int:
     return base + max(2, math.ceil(base * 0.02)) if base else 0
 
 
+def unguarded(baseline: dict[str, int]) -> list[str]:
+    """The types whose baseline count is at KiCad's report ceiling."""
+    return sorted(k for k, n in baseline.items() if n >= CEILING)
+
+
 def over(baseline: dict[str, int], counts: dict[str, int]) -> dict[str, tuple[int, int]]:
-    """Each count above what the baseline allows, as (baseline, count)."""
-    return {k: (baseline.get(k, 0), n) for k, n in counts.items() if n > allowed(baseline.get(k, 0))}
+    """Each guarded count above what the baseline allows, as (baseline, count)."""
+    return {k: (baseline.get(k, 0), n) for k, n in counts.items()
+            if baseline.get(k, 0) < CEILING and n > allowed(baseline.get(k, 0))}
 
 
 def check_project(key, baseline, run, runs=RUNS):
-    """(problems, measured) for one project: what stays over the baseline in *runs* runs."""
+    """(problems, measured runs) for one project: what stays over the baseline in *runs* runs."""
     first = run()
     found = over(baseline, first)
     measured = [first]
@@ -104,39 +125,56 @@ def check_project(key, baseline, run, runs=RUNS):
         measured.append(run())
         found = {k: v for k, v in found.items() if over(baseline, measured[-1]).get(k)}
     lowest = {k: min(m.get(k, 0) for m in measured) for k in found}
-    return [f"{key}: {k} is {lowest[k]} in every one of {len(measured)} runs, the baseline has "
-            f"{found[k][0]} and allows {allowed(found[k][0])}" for k in sorted(found)]
+    problems = [f"{key}: {k} is {lowest[k]} in every one of {len(measured)} runs, the baseline has "
+                f"{found[k][0]} and allows {allowed(found[k][0])}" for k in sorted(found)]
+    return problems, measured
 
 
-def main(argv: list[str], root: Path = Path("."), run_one=measure) -> int:
+def main(argv: list[str], root: Path = Path("."), run_one=measure, version=kicad_version) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--write", action="store_true", help="record the baseline from scratch")
     args = p.parse_args(argv)
     found = projects(root)
     path = root / BASELINE
-    baseline = {} if args.write or not path.is_file() else json.loads(path.read_text())
-    new, problems = dict(baseline), []
+    stored = {} if args.write or not path.is_file() else json.loads(path.read_text())
+    baseline = stored.get("projects", {})
+    kicad = version()
+    if stored and stored.get("kicad") != kicad:
+        print(f"{BASELINE} was measured with KiCad {stored.get('kicad')}, and kicad-cli is {kicad}: "
+              f"counts differ between versions, so record the baseline with that version",
+              file=sys.stderr)
+        return 1
 
+    new, problems, notes = {}, [], []
     for key in sorted(set(baseline) - set(found)):
         problems.append(f"{key}: in the baseline, but no such project")
-        new.pop(key)
     for key, f in found.items():
         if key not in baseline:
             new[key] = highest([run_one(key, f) for _ in range(RUNS)])
             if not args.write:
                 problems.append(f"{key}: not in the baseline; measured into {NEW_BASELINE}")
             continue
-        problems += check_project(key, baseline[key], lambda f=f, key=key: run_one(key, f))
+        found_problems, measured = check_project(key, baseline[key], lambda f=f, key=key: run_one(key, f))
+        problems += found_problems
+        new[key] = highest(measured)
+        for k in sorted(set(baseline[key]) | set(new[key])):
+            base, now = baseline[key].get(k, 0), new[key].get(k, 0)
+            if now != base:
+                notes.append(f"{key}: {k} {base} -> {now}" + (" (below the baseline)" if now < base else ""))
+        for k in unguarded(baseline[key]):
+            notes.append(f"{key}: {k} is at KiCad's report ceiling ({baseline[key][k]}) and is not guarded")
 
-    text = json.dumps(dict(sorted(new.items())), indent=1, sort_keys=True) + "\n"
+    text = json.dumps({"kicad": kicad, "projects": dict(sorted(new.items()))}, indent=1, sort_keys=True) + "\n"
     (root / NEW_BASELINE).parent.mkdir(parents=True, exist_ok=True)
     (root / NEW_BASELINE).write_text(text)
     if args.write:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text)
+    for line in notes:
+        print(line)
     for line in problems:
         print(line, file=sys.stderr)
-    print(f"{len(found)} projects checked, {len(problems)} problems")
+    print(f"{len(found)} projects checked with KiCad {kicad}, {len(problems)} problems")
     return 1 if problems else 0
 
 

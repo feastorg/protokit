@@ -45,12 +45,18 @@ just catalog   # rebuild docs/catalog.md after editing an item.yaml
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image
 bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
-`checks/kicad-baseline.json`. A new violation type fails it; a count fails once it is
-more than max(2, 2%) above the baseline in three runs, since KiCad's counts drift a
-little between runs. The baseline belongs to CI's KiCad version, so record it there: CI
-uploads what it measured as the `kicad-baseline` artifact, and committing that file as
-`checks/kicad-baseline.json` records a new project or a change that is meant. A local
-KiCad of another version counts differently.
+`checks/kicad-baseline.json`, which records the KiCad version it was measured with.
+
+- A violation type the baseline lacks fails it; a count fails once it is more than
+  max(2, 2%) above the baseline in each of three runs.
+- KiCad reports at most about 199 violations of a type (about 500 for clearance), so a
+  type whose baseline count is at that ceiling cannot show new violations. Such types
+  are not guarded, and every run lists them.
+- A kicad-cli of another version than the baseline's is refused: counts differ between
+  versions, so a local KiCad usually cannot run `just kicad` against CI's baseline.
+- Every run uploads what it measured as the `kicad-baseline` artifact. Committing that
+  file as `checks/kicad-baseline.json` records a new project, a change that is meant, or
+  a count that fell.
 
 ## KiCad
 

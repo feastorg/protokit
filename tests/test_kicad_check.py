@@ -11,6 +11,7 @@ import kicad_check  # noqa: E402
 
 PCB = "widgets/led-x/led-x.kicad_pcb:drc"
 SCH = "widgets/led-x/led-x.kicad_sch:erc"
+VERSION = "10.0.4"
 
 
 class Runner:
@@ -38,18 +39,21 @@ class KicadCheckTest(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def baseline(self, data):
+    def baseline(self, projects, kicad=VERSION):
         (self.root / "checks").mkdir(exist_ok=True)
-        (self.root / "checks" / "kicad-baseline.json").write_text(json.dumps(data))
+        (self.root / "checks" / "kicad-baseline.json").write_text(json.dumps({"kicad": kicad, "projects": projects}))
 
-    def run_main(self, runner, *args):
-        err = io.StringIO()
-        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
-            code = kicad_check.main(list(args), root=self.root, run_one=runner)
+    def run_main(self, runner, *args, version=VERSION):
+        out, err = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(out):
+            code = kicad_check.main(list(args), root=self.root, run_one=runner, version=lambda: version)
+        self.out = out.getvalue()
         return code, err.getvalue()
 
     def new_baseline(self):
         return json.loads((self.root / "build" / "kicad-baseline.new.json").read_text())
+
+    # Projects
 
     def test_projects_are_every_board_and_schematic(self):
         self.assertEqual(sorted(kicad_check.projects(self.root)), [PCB, SCH])
@@ -60,12 +64,34 @@ class KicadCheckTest(unittest.TestCase):
         (hidden / "old.kicad_pcb").write_text("")
         self.assertEqual(sorted(kicad_check.projects(self.root)), [PCB, SCH])
 
-    def test_write_records_the_highest_of_three_runs(self):
+    # Recording
+
+    def test_write_records_the_highest_of_three_runs_and_the_version(self):
         runner = Runner({PCB: [{"error:clearance": 3}, {"error:clearance": 5}, {"error:clearance": 4}],
                          SCH: [{"warning:pin": 1}]})
         self.assertEqual(self.run_main(runner, "--write"), (0, ""))
         written = json.loads((self.root / "checks" / "kicad-baseline.json").read_text())
-        self.assertEqual(written[PCB], {"error:clearance": 5})
+        self.assertEqual(written["kicad"], VERSION)
+        self.assertEqual(written["projects"][PCB], {"error:clearance": 5})
+
+    def test_the_artifact_records_what_an_existing_project_measured(self):
+        self.baseline({PCB: {"error:clearance": 5}, SCH: {}})
+        runner = Runner({PCB: [{"error:clearance": 3}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner), (0, ""))
+        self.assertEqual(self.new_baseline()["projects"][PCB], {"error:clearance": 3})
+        self.assertIn(f"{PCB}: error:clearance 5 -> 3 (below the baseline)", self.out)
+
+    # Versions
+
+    def test_a_baseline_of_another_kicad_version_is_refused(self):
+        self.baseline({PCB: {}, SCH: {}}, kicad="10.0.8")
+        runner = Runner({PCB: [{}], SCH: [{}]})
+        code, err = self.run_main(runner)
+        self.assertEqual(code, 1)
+        self.assertIn("measured with KiCad 10.0.8, and kicad-cli is 10.0.4", err)
+        self.assertEqual(runner.calls, [])
+
+    # Counts
 
     def test_within_the_baseline_passes(self):
         self.baseline({PCB: {"error:clearance": 5}, SCH: {"warning:pin": 1}})
@@ -79,35 +105,42 @@ class KicadCheckTest(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("error:shorting_items is 1 in every one of 3 runs, the baseline has 0 and allows 0", err)
 
-    def test_a_count_above_the_baseline_in_every_run_fails(self):
+    def test_a_count_above_the_margin_in_every_run_fails(self):
         self.baseline({PCB: {"error:clearance": 5}, SCH: {}})
         runner = Runner({PCB: [{"error:clearance": 9}, {"error:clearance": 8}, {"error:clearance": 10}], SCH: [{}]})
         code, err = self.run_main(runner)
         self.assertEqual(code, 1)
         self.assertIn("error:clearance is 8 in every one of 3 runs, the baseline has 5 and allows 7", err)
 
-    def test_a_count_above_the_baseline_once_passes(self):
+    def test_a_count_above_the_margin_once_passes(self):
         self.baseline({PCB: {"error:clearance": 5}, SCH: {}})
         runner = Runner({PCB: [{"error:clearance": 8}, {"error:clearance": 5}], SCH: [{}]})
         self.assertEqual(self.run_main(runner), (0, ""))
         self.assertEqual(runner.calls.count(PCB), 2)
 
     def test_a_count_within_the_margin_passes(self):
-        self.baseline({PCB: {"error:clearance": 500}, SCH: {}})
-        runner = Runner({PCB: [{"error:clearance": 510}], SCH: [{}]})
+        self.baseline({PCB: {"error:clearance": 150}, SCH: {}})
+        runner = Runner({PCB: [{"error:clearance": 153}], SCH: [{}]})
         self.assertEqual(self.run_main(runner), (0, ""))
         self.assertEqual(runner.calls.count(PCB), 1)
 
-    def test_the_margin_is_two_percent_on_a_large_count(self):
-        self.baseline({PCB: {"error:clearance": 500}, SCH: {}})
-        runner = Runner({PCB: [{"error:clearance": 511}], SCH: [{}]})
-        code, err = self.run_main(runner)
-        self.assertEqual(code, 1)
-        self.assertIn("the baseline has 500 and allows 510", err)
-
-    def test_the_margin_is_at_least_two(self):
+    def test_the_margin_is_two_percent_rounded_up_and_at_least_two(self):
+        self.assertEqual(kicad_check.allowed(151), 155)
         self.assertEqual(kicad_check.allowed(1), 3)
         self.assertEqual(kicad_check.allowed(0), 0)
+
+    def test_a_type_at_the_report_ceiling_is_not_guarded_and_is_listed(self):
+        self.baseline({PCB: {"error:annular_width": 199}, SCH: {}})
+        runner = Runner({PCB: [{"error:annular_width": 260}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner), (0, ""))
+        self.assertIn(f"{PCB}: error:annular_width is at KiCad's report ceiling (199) and is not guarded", self.out)
+
+    def test_a_type_just_under_the_ceiling_is_guarded(self):
+        self.baseline({PCB: {"error:annular_width": 198}, SCH: {}})
+        runner = Runner({PCB: [{"error:annular_width": 260}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner)[0], 1)
+
+    # Projects in and out of the baseline
 
     def test_a_project_missing_from_the_baseline_fails_and_is_measured(self):
         self.baseline({PCB: {}})
@@ -115,7 +148,7 @@ class KicadCheckTest(unittest.TestCase):
         code, err = self.run_main(runner)
         self.assertEqual(code, 1)
         self.assertIn(f"{SCH}: not in the baseline", err)
-        self.assertEqual(self.new_baseline()[SCH], {"warning:pin": 3})
+        self.assertEqual(self.new_baseline()["projects"][SCH], {"warning:pin": 3})
 
     def test_a_baseline_entry_with_no_project_fails(self):
         self.baseline({PCB: {}, SCH: {}, "widgets/gone/gone.kicad_pcb:drc": {}})
@@ -123,12 +156,17 @@ class KicadCheckTest(unittest.TestCase):
         code, err = self.run_main(runner)
         self.assertEqual(code, 1)
         self.assertIn("widgets/gone/gone.kicad_pcb:drc: in the baseline, but no such project", err)
-        self.assertNotIn("widgets/gone/gone.kicad_pcb:drc", self.new_baseline())
+        self.assertNotIn("widgets/gone/gone.kicad_pcb:drc", self.new_baseline()["projects"])
 
 
 STUB = """\
-import json, sys
+import json, sys, time
 args = sys.argv[1:]
+open({log!r}, "a").write(json.dumps(args) + "\\n")
+if args == ["version"]:
+    print("10.0.4")
+    sys.exit(0)
+time.sleep({sleep})
 out = args[args.index("-o") + 1]
 report = {report!r}
 if report is not None:
@@ -138,24 +176,30 @@ sys.exit({code})
 
 
 class MeasureTest(unittest.TestCase):
-    """measure() against a stand-in kicad-cli named by $KICAD_CLI."""
+    """measure() and kicad_version() against a stand-in kicad-cli named by $KICAD_CLI."""
 
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.dir = Path(self.tmp.name)
+        self.log = self.dir / "argv.log"
         self.saved = kicad_check.os.environ.get("KICAD_CLI")
+        self.saved_timeout = kicad_check.TIMEOUT
 
     def tearDown(self):
         if self.saved is None:
             kicad_check.os.environ.pop("KICAD_CLI", None)
         else:
             kicad_check.os.environ["KICAD_CLI"] = self.saved
+        kicad_check.TIMEOUT = self.saved_timeout
         self.tmp.cleanup()
 
-    def stub(self, report, code=0):
+    def stub(self, report, code=0, sleep=0):
         script = self.dir / "kicad_cli_stub.py"
-        script.write_text(STUB.format(report=report, code=code))
+        script.write_text(STUB.format(report=report, code=code, sleep=sleep, log=str(self.log)))
         kicad_check.os.environ["KICAD_CLI"] = f"{sys.executable} {script}"
+
+    def argv(self):
+        return [json.loads(line) for line in self.log.read_text().splitlines()]
 
     def test_drc_counts_violations_and_unconnected(self):
         self.stub({"violations": [{"severity": "error", "type": "clearance"}] * 2
@@ -164,16 +208,36 @@ class MeasureTest(unittest.TestCase):
         counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
         self.assertEqual(counts, {"error:clearance": 2, "unconnected": 3, "warning:silk_overlap": 1})
 
-    def test_erc_counts_violations_on_every_sheet(self):
+    def test_drc_runs_pcb_drc_with_every_severity(self):
+        self.stub({"violations": []})
+        kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+        args = self.argv()[0]
+        self.assertEqual(args[:2], ["pcb", "drc"])
+        self.assertIn("--severity-all", args)
+        self.assertEqual(args[-1], str(self.dir / "b.kicad_pcb"))
+
+    def test_erc_runs_sch_erc_and_counts_every_sheet(self):
         self.stub({"sheets": [{"violations": [{"severity": "warning", "type": "pin_not_driven"}]},
                               {"violations": [{"severity": "warning", "type": "pin_not_driven"}]}]})
         counts = kicad_check.measure("s.kicad_sch:erc", self.dir / "s.kicad_sch")
         self.assertEqual(counts, {"warning:pin_not_driven": 2})
+        self.assertEqual(self.argv()[0][:2], ["sch", "erc"])
+        self.assertIn("--severity-all", self.argv()[0])
 
     def test_kicad_cli_failing_is_an_error(self):
         self.stub(None, code=2)
         with self.assertRaisesRegex(RuntimeError, "kicad-cli failed"):
             kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+
+    def test_kicad_cli_hanging_is_an_error(self):
+        self.stub({"violations": []}, sleep=5)
+        kicad_check.TIMEOUT = 1
+        with self.assertRaisesRegex(RuntimeError, "took more than 1 s"):
+            kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+
+    def test_version_is_what_kicad_cli_prints(self):
+        self.stub(None)
+        self.assertEqual(kicad_check.kicad_version(), "10.0.4")
 
 
 if __name__ == "__main__":
