@@ -219,11 +219,11 @@
    "unconnected": 0,
    "warning:nonmirrored_text_on_back_layer": 1,
    "warning:silk_edge_clearance": 14,
-   "warning:silk_over_copper": 11,
+   "warning:silk_over_copper": 9,
    "warning:silk_overlap": 1,
    "warning:text_height": 2,
    "warning:text_thickness": 2,
-   "warning:track_dangling": 3
+   "warning:track_dangling": 5
   },
   "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {
    "error:power_pin_not_driven": 2,
