@@ -50,4 +50,4 @@ SB_<R>x<C>_<P>_[<O1><SL1>,...]_R<x>
 
 **SB_32x48_254_4H48_192V5_96V2_4H48**
 
-![The 32 x 48 stripboard in KiCad](../assets/images/strip_example4.jpg)
+![Grant-Giesbrecht's stripboard in KiCad, which classic-stripboard ports](../assets/images/strip_example4.jpg)

@@ -18,7 +18,7 @@ Copyright © 2025–2026 feastorg and its contributors
 
 ## Ports of other designs
 
-A port keeps the licence of the design it was ported from, recorded in its `item.yaml` and in the catalog, which credits each upstream author. Where the upstream ships a `LICENSE` file with its copyright notice, that file stays in the item's folder. The licence texts are in `LICENSES/`:
+A port keeps the licence of the design it was ported from, recorded in its `item.yaml` and in the catalog, which credits each upstream author. Ports here are modified from their upstream designs (for example resized, renamed or upgraded to a newer KiCad), and the catalog's origin names the design each one derives from. Where the upstream ships a `LICENSE` file with its copyright notice, that file stays in the item's folder. The licence texts are in `LICENSES/`:
 
 | Licence | Text |
 | --- | --- |
@@ -37,7 +37,7 @@ Items whose licence is `NOASSERTION` derive from designs whose authors state no 
 
 For purposes of this project, "Contribution" means any work of authorship, including modifications or additions to existing work, that is intentionally submitted for inclusion. Unless you explicitly state otherwise, a Contribution you submit is licensed as follows, without any additional terms or conditions:
 
-- a change to a port: under that port's licence;
+- a change to a port with a stated licence: under that port's licence;
 - any other hardware design or documentation, including a new item and a change to a `NOASSERTION` item, as far as the change is your own work: under CERN-OHL-S-2.0;
 - code: under GPL-3.0-or-later.
 
