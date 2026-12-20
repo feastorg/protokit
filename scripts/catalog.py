@@ -19,7 +19,8 @@ An item is a folder directly under boards/ or widgets/. Its item.yaml says:
 A licence is an SPDX id whose text is LICENSES/<id>.txt. NOASSERTION, SPDX's term, marks a licence
 nobody has stated. An item derived from a design under NOASSERTION is NOASSERTION too:
 it cannot be licensed here. Otherwise a port keeps the licence of the design it was
-ported from, the last in its origin. An item of our own states its licence.
+ported from, the last in its origin. An item of our own is CERN-OHL-S-2.0. LICENSES/
+holds licence texts and nothing else.
 """
 
 import argparse
@@ -33,6 +34,7 @@ KINDS = {"boards": "board", "widgets": "widget"}
 SOURCES = {"kicad", "pkidl"}
 STATUSES = {"concept", "prototype", "released", "deprecated"}
 LICENSES = Path("LICENSES")
+OWN_LICENCE = "CERN-OHL-S-2.0"  # our own hardware designs (LICENSING.md)
 KEYS = {"name", "kind", "summary", "source", "origin", "licence", "status"}
 ORIGIN_KEYS = {"author", "url", "licence"}
 AUTHOR = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._-]*$")
@@ -119,8 +121,8 @@ def check_item(d: Path, data: object, known: set[str]) -> list[str]:
     errors += origin_errors
     if "origin" in data and "licence" in data and not origin_errors:
         origin = data["origin"]
-        if origin is None and licence == "NOASSERTION":
-            errors.append(f"{where}: an item of our own states its licence; NOASSERTION is for designs from elsewhere")
+        if origin is None and licence != OWN_LICENCE:
+            errors.append(f"{where}: an item of our own is {OWN_LICENCE}, not {licence}")
         if origin and any(o["licence"] == "NOASSERTION" for o in origin) and licence != "NOASSERTION":
             errors.append(f"{where}: derives from a design whose licence is NOASSERTION, so it cannot be {licence}")
         elif origin and licence != origin[-1]["licence"]:
@@ -133,7 +135,11 @@ def check_item(d: Path, data: object, known: set[str]) -> list[str]:
 
 def load(root: Path) -> tuple[list[tuple[Path, dict]], list[str]]:
     items, errors = [], []
-    known = {f.stem for f in (root / LICENSES).glob("*.txt")} | {"NOASSERTION"}
+    entries = sorted((root / LICENSES).iterdir()) if (root / LICENSES).is_dir() else []
+    known = {f.stem for f in entries if f.is_file() and f.suffix == ".txt"} | {"NOASSERTION"}
+    for f in entries:
+        if not (f.is_file() and f.suffix == ".txt"):
+            errors.append(f"{LICENSES}/{f.name}: LICENSES/ holds licence texts, <SPDX id>.txt, and nothing else")
     for d in item_dirs(root):
         f = d / "item.yaml"
         if not f.is_file():
