@@ -1,0 +1,73 @@
+name: Release
+
+# Pushing a CalVer tag such as 2026.12.0 publishes, as that release's assets, the fab
+# outputs main's CI built for the tagged commit: one zip of gerbers and drill files per
+# released board, and MANIFEST.txt. It never rebuilds, so the release is what CI built
+# and checked. The tagged commit must be on main, with a successful CI run whose
+# fab-outputs artifact still exists (artifacts are kept 90 days).
+#
+# Run by hand, it is a dry run on main's latest commit: it uploads the same files as an
+# artifact and publishes nothing.
+
+on:
+  push:
+    tags: ["[0-9][0-9][0-9][0-9].[0-9]+.[0-9]+"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # All of main, to check that the tagged commit is on it.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Find main's CI build of this commit
+        id: find
+        run: |
+          sha=$(git rev-parse HEAD)
+          if ! git merge-base --is-ancestor "$sha" origin/main; then
+            echo "::error::$sha is not on main"
+            exit 1
+          fi
+          run_id=$(gh run list --workflow CI --branch main --commit "$sha" --status success \
+            --json databaseId --jq '.[0].databaseId')
+          if [ -z "$run_id" ]; then
+            echo "::error::no successful CI run on main for $sha"
+            exit 1
+          fi
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+
+      # With github-token, the action downloads from that run, not this one.
+      - name: Download its fab outputs
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: fab-outputs
+          path: _release
+          run-id: ${{ steps.find.outputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Upload (dry run)
+        if: github.event_name != 'push'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-dry-run
+          path: _release
+          if-no-files-found: error
+
+      - name: Publish the release
+        if: github.event_name == 'push'
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" --verify-tag --title "$TAG" \
+            --notes-file _release/MANIFEST.txt _release/*.zip

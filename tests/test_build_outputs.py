@@ -1,0 +1,132 @@
+import contextlib
+import io
+import json
+import sys
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import build_outputs  # noqa: E402
+import kicad_check  # noqa: E402
+
+ITEM = """\
+name: {name}
+kind: widget
+summary: "A widget"
+source: kicad
+origin: null
+licence: CERN-OHL-S-2.0
+status: concept
+{extra}"""
+
+# A stand-in kicad-cli: it records its arguments and writes a gerber or drill file into -o.
+STUB = """\
+import json, sys
+from pathlib import Path
+args = sys.argv[1:]
+open({log!r}, "a").write(json.dumps(args) + "\\n")
+if {fail!r} in args:
+    sys.exit(3)
+out = Path(args[args.index("-o") + 1])
+stem = Path(args[-1]).stem
+if args[:3] == ["pcb", "export", "gerbers"] and {gerbers!r}:
+    (out / f"{{stem}}-F_Cu.gbr").write_text("G04 front*")
+    (out / f"{{stem}}-Edge_Cuts.gbr").write_text("G04 edge*")
+if args[:3] == ["pcb", "export", "drill"]:
+    (out / f"{{stem}}-PTH.drl").write_text("M48")
+"""
+
+
+class BuildOutputsTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / "LICENSES").mkdir()
+        (self.root / "LICENSES" / "CERN-OHL-S-2.0.txt").write_text("x")
+        self.log = self.root / "argv.log"
+        self.saved = kicad_check.os.environ.get("KICAD_CLI")
+
+    def tearDown(self):
+        if self.saved is None:
+            kicad_check.os.environ.pop("KICAD_CLI", None)
+        else:
+            kicad_check.os.environ["KICAD_CLI"] = self.saved
+        self.tmp.cleanup()
+
+    def widget(self, name, extra=""):
+        d = self.root / "widgets" / name
+        d.mkdir(parents=True)
+        (d / f"{name}.kicad_pro").write_text("{}")
+        (d / f"{name}.kicad_pcb").write_text("")
+        (d / "item.yaml").write_text(ITEM.format(name=name, extra=extra))
+
+    def stub(self, gerbers=True, fail="never"):
+        script = self.root / "kicad_cli_stub.py"
+        script.write_text(STUB.format(log=str(self.log), gerbers=gerbers, fail=fail))
+        kicad_check.os.environ["KICAD_CLI"] = f"{sys.executable} {script}"
+
+    def build(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return build_outputs.main(self.root)
+
+    def zip_names(self, name):
+        with zipfile.ZipFile(self.root / "build" / "outputs" / f"{name}.zip") as z:
+            return sorted(z.namelist())
+
+    def test_each_released_board_gets_a_zip_of_its_gerbers_and_drill_files(self):
+        self.widget("led-x")
+        self.stub()
+        self.assertEqual(self.build(), 0)
+        self.assertEqual(self.zip_names("led-x"), ["led-x-Edge_Cuts.gbr", "led-x-F_Cu.gbr", "led-x-PTH.drl"])
+        self.assertIn("led-x.zip  (widgets/led-x/led-x.kicad_pcb)",
+                      (self.root / "build" / "outputs" / "MANIFEST.txt").read_text())
+
+    def test_an_item_with_release_false_is_left_out(self):
+        self.widget("led-x")
+        self.widget("relay-y", extra="release: false\n")
+        self.stub()
+        self.build()
+        self.assertFalse((self.root / "build" / "outputs" / "relay-y.zip").exists())
+        self.assertTrue((self.root / "build" / "outputs" / "led-x.zip").exists())
+
+    def test_gerbers_use_the_board_plot_settings_and_drills_split_plated_holes(self):
+        self.widget("led-x")
+        self.stub()
+        self.build()
+        calls = [json.loads(line) for line in self.log.read_text().splitlines()]
+        gerbers = next(c for c in calls if c[:3] == ["pcb", "export", "gerbers"])
+        drill = next(c for c in calls if c[:3] == ["pcb", "export", "drill"])
+        self.assertIn("--board-plot-params", gerbers)
+        self.assertIn("--excellon-separate-th", drill)
+
+    def test_the_same_files_make_the_same_zip(self):
+        self.widget("led-x")
+        self.stub()
+        self.build()
+        first = (self.root / "build" / "outputs" / "led-x.zip").read_bytes()
+        self.build()
+        self.assertEqual((self.root / "build" / "outputs" / "led-x.zip").read_bytes(), first)
+
+    def test_a_board_with_no_gerbers_is_an_error(self):
+        self.widget("led-x")
+        self.stub(gerbers=False)
+        with self.assertRaisesRegex(RuntimeError, "wrote no gerbers or no drill files"):
+            self.build()
+
+    def test_kicad_cli_failing_is_an_error(self):
+        self.widget("led-x")
+        self.stub(fail="drill")
+        with self.assertRaisesRegex(RuntimeError, "led-x.kicad_pcb: drill: kicad-cli failed"):
+            self.build()
+
+    def test_item_yaml_errors_stop_the_build(self):
+        self.widget("led-x", extra="release: maybe\n")
+        self.stub()
+        with self.assertRaisesRegex(SystemExit, "item.yaml errors"):
+            self.build()
+
+
+if __name__ == "__main__":
+    unittest.main()

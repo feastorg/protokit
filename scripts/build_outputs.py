@@ -1,0 +1,89 @@
+"""Build every released item's fab outputs: gerbers and drill files, one zip per board.
+
+    python3 scripts/build_outputs.py   # into build/outputs/
+
+Every board (.kicad_pcb) in an item folder whose item.yaml does not say
+`release: false` is exported with kicad-cli ($KICAD_CLI overrides the command):
+gerbers with the board's own plot settings (--board-plot-params), and Excellon drill
+files with plated and unplated holes apart. Each board's files are zipped as
+build/outputs/<board>.zip, with fixed timestamps so the same files make the same zip,
+and build/outputs/MANIFEST.txt lists each zip and what is in it.
+"""
+
+import shutil
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from catalog import load  # noqa: E402
+from kicad_check import TIMEOUT, kicad_cli  # noqa: E402
+
+OUTPUTS = Path("build") / "outputs"
+STAMP = (1980, 1, 1, 0, 0, 0)  # zip's earliest date: the same files make the same zip
+
+
+def boards(root: Path) -> list[Path]:
+    """Every board in a released item's folder."""
+    items, errors = load(root)
+    if errors:
+        raise SystemExit("item.yaml errors; run `just check`:\n" + "\n".join(errors))
+    found = []
+    for d, item in items:
+        if not item.get("release", True):
+            continue
+        for f in sorted(d.rglob("*.kicad_pcb")):
+            if not any(part.startswith(".") for part in f.relative_to(root).parts):
+                found.append(f)
+    return found
+
+
+def run(args: list[str], what: str) -> None:
+    try:
+        r = subprocess.run(kicad_cli() + args, capture_output=True, text=True, timeout=TIMEOUT)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError(f"{what}: kicad-cli took more than {TIMEOUT} s") from None
+    if r.returncode != 0:
+        raise RuntimeError(f"{what}: kicad-cli failed ({r.returncode}): {r.stderr.strip()[-500:]}")
+
+
+def export(board: Path, out: Path) -> list[Path]:
+    """The board's gerbers and drill files, written into *out*."""
+    run(["pcb", "export", "gerbers", "--board-plot-params", "-o", f"{out}/", str(board)], f"{board.name}: gerbers")
+    run(["pcb", "export", "drill", "--excellon-separate-th", "-o", f"{out}/", str(board)], f"{board.name}: drill")
+    files = sorted(p for p in out.iterdir() if p.is_file())
+    if not any(p.suffix == ".drl" for p in files) or not any(p.suffix != ".drl" for p in files):
+        raise RuntimeError(f"{board.name}: kicad-cli wrote no gerbers or no drill files: {[p.name for p in files]}")
+    return files
+
+
+def write_zip(path: Path, files: list[Path]) -> None:
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for f in files:
+            info = zipfile.ZipInfo(f.name, STAMP)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            z.writestr(info, f.read_bytes())
+
+
+def main(root: Path = Path(".")) -> int:
+    out = root / OUTPUTS
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    manifest = []
+    for board in boards(root):
+        with tempfile.TemporaryDirectory() as t:
+            files = export(board, Path(t))
+            write_zip(out / f"{board.stem}.zip", files)
+        manifest.append(f"{board.stem}.zip  ({board.relative_to(root).as_posix()})")
+        manifest += [f"  {f.name}" for f in files]
+    (out / "MANIFEST.txt").write_text("\n".join(manifest) + "\n")
+    print(f"{sum(1 for line in manifest if not line.startswith(' '))} boards built into {OUTPUTS}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

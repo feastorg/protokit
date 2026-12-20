@@ -93,6 +93,14 @@ class CatalogTest(unittest.TestCase):
     def test_missing_field_fails(self):
         self.assert_rejected(OWN.replace("status: concept\n", ""), "missing status")
 
+    def test_release_false_passes_and_is_marked_in_the_catalog(self):
+        (self.item / "item.yaml").write_text(OWN + "release: false\n")
+        self.assertEqual(self.run_main("--write"), (0, ""))
+        self.assertIn("| concept, not released |", (self.root / "docs" / "catalog.md").read_text())
+
+    def test_release_that_is_not_a_boolean_fails(self):
+        self.assert_rejected(OWN + "release: no-thanks\n", "release is 'no-thanks', not true or false")
+
     def test_unknown_field_fails(self):
         self.assert_rejected(OWN + "colour: red\n", "unknown colour")
 

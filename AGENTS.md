@@ -63,14 +63,24 @@ bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
   committing, too: a guarded DRC count that reaches its ceiling (199, or 499 for
   clearance) stops being guarded once committed.
 
+## Releases
+
+Fab outputs are never committed. CI builds every released board's gerbers (with the
+board's own plot settings) and drill files in the same KiCad image (`just outputs`), one
+zip per board, as the `fab-outputs` artifact. Pushing a CalVer tag (`YYYY.MM.PATCH`, for
+example `2026.12.0`) on a commit of main publishes that commit's artifact as the
+release's assets (`release.yml`); it never rebuilds. Running `release.yml` by hand is a
+dry run. An item with `release: false` in its `item.yaml` is left out: today the matrix
+protoboards (#21) and pwr-relay-g2rl-1, which is not laid out.
+
 ## KiCad
 
 - Boards are in KiCad 10's format, except the five matrix protoboards, which stay in
-  KiCad 9's until their one-sided pad set is redrawn (#12). KiCad 10 makes every
+  KiCad 9's until their one-sided pad set is redrawn (#21). KiCad 10 makes every
   thru-hole pad copper on all layers when it loads a board, and a save would lose
   their one-sided pads.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
-  schematic. Do not commit those rewrites.
+  schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
   older `(tenting none)` and covers the via.
 - Some texts name fonts that are not installed everywhere (protoplus,
