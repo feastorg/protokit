@@ -27,9 +27,9 @@ tests/              its tests
 
 Each item folder holds an `item.yaml`; `scripts/catalog.py` documents its fields and
 `just check` enforces them. A port of someone else's design lists the designs it derives
-from in `origin`, the original first, and keeps the upstream licence; where upstream
-ships a `LICENSE` file, it stays beside the item. `NOASSERTION` marks a licence nobody
-has stated: such an item is kept with attribution and is not relicensed.
+from in `origin`, the original first, and keeps the licence of the design it was ported
+from. `NOASSERTION` marks a licence nobody has stated: such an item is kept with
+attribution and is not relicensed.
 
 The paths are final. A new size of a family is a new folder inside the family's folder;
 nothing moves.

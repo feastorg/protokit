@@ -3,6 +3,9 @@ kind: widget
 summary: "MCP16252 boost converter breakout, 3.3 V or 5 V by jumper"
 source: kicad
 origin:
+  - author: sufzoli
+    url: https://github.com/sufzoli
+    licence: NOASSERTION
   - author: stefan-lochbrunner
     url: https://github.com/stefan-lochbrunner/breadboard-widgets
     licence: NOASSERTION

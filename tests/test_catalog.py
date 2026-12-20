@@ -32,6 +32,23 @@ status: concept
 """
 
 
+CHAIN = """\
+name: led-x
+kind: widget
+summary: "An LED"
+source: kicad
+origin:
+  - author: first
+    url: https://github.com/first/leds
+    licence: {first}
+  - author: second
+    url: https://github.com/second/leds
+    licence: {second}
+licence: {licence}
+status: concept
+"""
+
+
 class CatalogTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -89,7 +106,22 @@ class CatalogTest(unittest.TestCase):
         self.assert_rejected(OWN.replace('"An LED"', '"An LED | red"'), "summary must be one line")
 
     def test_summary_over_two_lines_fails(self):
-        self.assert_rejected(OWN.replace('"An LED"', '"An LED\\r\\nred"'), "summary must be one line")
+        self.assert_rejected(OWN.replace('"An LED"', '"An LED\\nred"'), "summary must be one line")
+
+    def test_summary_with_a_carriage_return_fails(self):
+        self.assert_rejected(OWN.replace('"An LED"', '"An LED\\rred"'), "summary must be one line")
+
+    def test_empty_summary_fails(self):
+        self.assert_rejected(OWN.replace('"An LED"', '"  "'), "summary must be one line")
+
+    def test_summary_that_is_not_text_fails(self):
+        self.assert_rejected(OWN.replace('"An LED"', "5"), "summary must be one line")
+
+    def test_list_value_gives_a_message(self):
+        self.assert_rejected(OWN.replace("licence: GPL-3.0-or-later", "licence: [MIT]"), "licence ['MIT'] is not one of")
+
+    def test_list_as_a_key_gives_a_message(self):
+        self.assert_rejected(OWN + "[a]: 1\n", "is not a plain value")
 
     def test_unknown_source_fails(self):
         self.assert_rejected(OWN.replace("source: kicad", "source: eagle"), "source is 'eagle'")
@@ -113,6 +145,21 @@ class CatalogTest(unittest.TestCase):
         text = PORT.format(origin_licence="MIT", licence="MIT").replace("    licence: MIT", "    note: x")
         self.assert_rejected(text, "origin 1 must have exactly")
 
+    def test_empty_origin_list_fails(self):
+        self.assert_rejected(OWN.replace("origin: null", "origin: []"), "origin must be null or a list")
+
+    def test_origin_entry_with_an_extra_key_fails(self):
+        text = PORT.format(origin_licence="MIT", licence="MIT").replace("    licence: MIT", "    licence: MIT\n    note: x")
+        self.assert_rejected(text, "origin 1 must have exactly")
+
+    def test_origin_author_that_is_not_text_fails(self):
+        text = PORT.format(origin_licence="MIT", licence="MIT").replace("author: someone", "author: 42")
+        self.assert_rejected(text, "author 42 is not a plain name")
+
+    def test_origin_url_with_brackets_fails(self):
+        text = PORT.format(origin_licence="MIT", licence="MIT").replace("someone/leds", "someone/(leds)")
+        self.assert_rejected(text, "is not a plain https URL")
+
     def test_origin_author_with_markdown_fails(self):
         text = PORT.format(origin_licence="MIT", licence="MIT").replace("author: someone", "author: a](https://x)")
         self.assert_rejected(text, "is not a plain name")
@@ -128,6 +175,19 @@ class CatalogTest(unittest.TestCase):
 
     def test_relicensing_an_unlicensed_design_fails(self):
         self.assert_rejected(PORT.format(origin_licence="NOASSERTION", licence="MIT"), "cannot be MIT")
+
+    def test_chain_keeps_the_last_designs_licence(self):
+        self.assertEqual(self.errors(CHAIN.format(first="CC0-1.0", second="MIT", licence="MIT")), "")
+
+    def test_chain_through_an_unlicensed_port_cannot_take_the_original_licence(self):
+        text = CHAIN.format(first="CC0-1.0", second="NOASSERTION", licence="CC0-1.0")
+        self.assert_rejected(text, "cannot be CC0-1.0")
+
+    def test_chain_from_an_unlicensed_original_cannot_be_relicensed(self):
+        self.assert_rejected(CHAIN.format(first="NOASSERTION", second="MIT", licence="MIT"), "cannot be MIT")
+
+    def test_port_relicensed_fails(self):
+        self.assert_rejected(PORT.format(origin_licence="MIT", licence="CC0-1.0"), "a port keeps the licence")
 
     def test_own_design_without_a_licence_fails(self):
         self.assert_rejected(OWN.replace("GPL-3.0-or-later", "NOASSERTION"), "an item of our own states its licence")

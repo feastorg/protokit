@@ -18,7 +18,8 @@ An item is a folder directly under boards/ or widgets/. Its item.yaml says:
 
 A licence is one of LICENCES, by SPDX id. NOASSERTION, SPDX's term, marks a licence
 nobody has stated. An item derived from a design under NOASSERTION is NOASSERTION too:
-it cannot be licensed here. An item of our own states its licence.
+it cannot be licensed here. Otherwise a port keeps the licence of the design it was
+ported from, the last in its origin. An item of our own states its licence.
 """
 
 import argparse
@@ -48,6 +49,8 @@ def _unique_mapping(loader: yaml.SafeLoader, node: yaml.MappingNode) -> dict:
     seen = set()
     for key_node, _ in node.value:
         key = loader.construct_object(key_node)
+        if not isinstance(key, (str, int, float, bool)):
+            raise yaml.constructor.ConstructorError(None, None, f"key {key!r} is not a plain value", key_node.start_mark)
         if key in seen:
             raise yaml.constructor.ConstructorError(None, None, f"duplicate key {key!r}", key_node.start_mark)
         seen.add(key)
@@ -83,7 +86,7 @@ def check_origin(where: str, origin: object) -> list[str]:
             errors.append(f"{at}: author {o['author']!r} is not a plain name")
         if not (isinstance(o["url"], str) and URL.match(o["url"])):
             errors.append(f"{at}: url {o['url']!r} is not a plain https URL")
-        if o["licence"] not in LICENCES:
+        if not isinstance(o["licence"], str) or o["licence"] not in LICENCES:
             errors.append(f"{at}: licence {o['licence']!r} is not one of {', '.join(sorted(LICENCES))}")
     return errors
 
@@ -105,12 +108,12 @@ def check_item(d: Path, data: object) -> list[str]:
     summary = data.get("summary")
     if "summary" in data and (not isinstance(summary, str) or not summary.strip() or re.search(r"[\r\n|]", summary)):
         errors.append(f"{where}: summary must be one line of text, with no '|'")
-    if "source" in data and data["source"] not in SOURCES:
+    if "source" in data and not (isinstance(data["source"], str) and data["source"] in SOURCES):
         errors.append(f"{where}: source is {data['source']!r}, not one of {', '.join(sorted(SOURCES))}")
-    if "status" in data and data["status"] not in STATUSES:
+    if "status" in data and not (isinstance(data["status"], str) and data["status"] in STATUSES):
         errors.append(f"{where}: status is {data['status']!r}, not one of {', '.join(sorted(STATUSES))}")
     licence = data.get("licence")
-    if "licence" in data and licence not in LICENCES:
+    if "licence" in data and not (isinstance(licence, str) and licence in LICENCES):
         errors.append(f"{where}: licence {licence!r} is not one of {', '.join(sorted(LICENCES))}")
     origin_errors = check_origin(where, data.get("origin"))
     errors += origin_errors
@@ -120,6 +123,9 @@ def check_item(d: Path, data: object) -> list[str]:
             errors.append(f"{where}: an item of our own states its licence; NOASSERTION is for designs from elsewhere")
         if origin and any(o["licence"] == "NOASSERTION" for o in origin) and licence != "NOASSERTION":
             errors.append(f"{where}: derives from a design whose licence is NOASSERTION, so it cannot be {licence}")
+        elif origin and licence != origin[-1]["licence"]:
+            errors.append(f"{where}: a port keeps the licence of the design it was ported from, "
+                          f"{origin[-1]['licence']}, not {licence}")
     if data.get("source") == "kicad" and not any(d.rglob("*.kicad_pro")):
         errors.append(f"{where}: source is kicad, and the folder holds no .kicad_pro")
     return errors
