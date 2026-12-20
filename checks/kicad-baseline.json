@@ -14,7 +14,6 @@
    "warning:text_height": 48
   },
   "boards/classic-protoboard/18x24/classic-protoboard_18x24.kicad_pcb:drc": {
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:lib_footprint_issues": 69,
    "warning:silk_over_copper": 179,
@@ -149,7 +148,6 @@
    "warning:silk_overlap": 6
   },
   "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_pcb:drc": {
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:silk_edge_clearance": 7,
    "warning:silk_over_copper": 10,
@@ -159,7 +157,6 @@
   "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_sch:erc": {},
   "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_pcb:drc": {
    "error:items_not_allowed": 2,
-   "error:text_on_edge_cuts": 2,
    "unconnected": 10,
    "warning:lib_footprint_issues": 3,
    "warning:silk_edge_clearance": 79,
@@ -177,7 +174,6 @@
    "warning:silk_overlap": 16
   },
   "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_pcb:drc": {
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:silk_edge_clearance": 10,
    "warning:silk_overlap": 2,
@@ -276,7 +272,6 @@
   },
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
    "error:starved_thermal": 5,
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:silk_edge_clearance": 86,
    "warning:silk_over_copper": 2,
@@ -290,7 +285,6 @@
   },
   "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_pcb:drc": {
    "error:starved_thermal": 5,
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:silk_edge_clearance": 86,
    "warning:silk_over_copper": 2,
@@ -304,7 +298,6 @@
   },
   "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_pcb:drc": {
    "error:starved_thermal": 5,
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:silk_edge_clearance": 86,
    "warning:silk_over_copper": 2,
@@ -337,11 +330,10 @@
   },
   "widgets/led-0805-1x/led-0805-1x.kicad_sch:erc": {},
   "widgets/led-0805-5x/led-0805-5x.kicad_pcb:drc": {
-   "error:invalid_outline": 1,
    "unconnected": 0,
    "warning:lib_footprint_issues": 20,
    "warning:mirrored_text_on_front_layer": 10,
-   "warning:silk_edge_clearance": 5,
+   "warning:silk_edge_clearance": 4,
    "warning:silk_over_copper": 20,
    "warning:silk_overlap": 10
   },
@@ -413,7 +405,6 @@
    "error:power_pin_not_driven": 3
   },
   "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_pcb:drc": {
-   "error:text_on_edge_cuts": 2,
    "unconnected": 0,
    "warning:mirrored_text_on_front_layer": 2,
    "warning:silk_edge_clearance": 19,
