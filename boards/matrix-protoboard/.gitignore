@@ -1,0 +1,10 @@
+# Each board's folder is written by `just generate` from board.py, and not committed.
+/6x28-twoside/
+/6x28-oneside/
+/10x24-twoside/
+/10x24-oneside/
+/14x20-twoside/
+/14x20-oneside/
+/18x24-twoside/
+/18x24-oneside/
+/unitcell/

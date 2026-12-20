@@ -235,14 +235,14 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "matrix-protoboard_14x20.kicad_pro",
+    "filename": "matrix-protoboard.kicad_pro",
     "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,

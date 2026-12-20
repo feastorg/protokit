@@ -39,7 +39,7 @@ For purposes of this project, "Contribution" means any work of authorship, inclu
 
 - a new port of a design with a stated licence, or a change to one: under that design's licence;
 - documentation: under the licences the Documentation section above gives it;
-- any other hardware design, including a new item of our own, a change to an item's `board.py`, and a change to a `NOASSERTION` item, as far as the change is your own work: under CERN-OHL-S-2.0;
+- any other hardware design, including a new item of our own, a change to the `board.py` of an item of our own, and a change to a `NOASSERTION` item, as far as the change is your own work: under CERN-OHL-S-2.0;
 - other code: under GPL-3.0-or-later.
 
 By submitting a Contribution, you represent that you have the right to license it under these terms.
