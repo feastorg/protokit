@@ -1,0 +1,10 @@
+name: ic-tsopii44-cy7c1021bv33
+kind: widget
+summary: "TSOP-II-44 adapter for the CY7C1021BV33 SRAM"
+source: kicad
+origin:
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
+licence: NOASSERTION
+status: concept

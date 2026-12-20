@@ -1,0 +1,64 @@
+# AGENTS.md
+
+Instructions for agents working in this repository.
+
+## What protokit is
+
+A catalog of KiCad designs for prototyping: boards to build circuits on (`boards/`) and
+breadboard modules (`widgets/`). It is a catalog, not a Grain: its items are reference
+designs and starting points, released together, with no `grain.yaml` each.
+
+An item that is ordered and bench-tested as a product graduates to its own repository,
+as a Grain with `grain.yaml` at its root. Its `item.yaml` becomes that `grain.yaml`, and
+the catalog keeps a pointer to the new repository or drops the item.
+
+## Layout
+
+```
+boards/<item>/      a board; a family keeps one folder per size inside
+                    (boards/classic-protoboard/10x24/)
+widgets/<item>/     a breadboard module, named [type]-[footprint]-[variant or feature]
+                    (docs/widgets/naming-convention.md)
+docs/               documentation, published by GitHub Pages (built from the repo
+                    root); docs/catalog.md is generated
+scripts/catalog.py  validates every item.yaml and builds docs/catalog.md
+tests/              its tests
+```
+
+Each item folder holds an `item.yaml`; `scripts/catalog.py` documents its fields and
+`just check` enforces them. A port of someone else's design lists the designs it derives
+from in `origin`, the original first, and keeps the licence of the design it was ported
+from. `NOASSERTION` marks a licence nobody has stated: such an item is kept with
+attribution and is not relicensed.
+
+The paths are final. A new size of a family is a new folder inside the family's folder;
+nothing moves.
+
+## Commands
+
+```sh
+just check     # validate every item.yaml, check docs/catalog.md is current, run the tests
+just catalog   # rebuild docs/catalog.md after editing an item.yaml
+```
+
+CI runs `just check` on every pull request.
+
+## KiCad
+
+- Boards are in KiCad 10's format, except the five matrix protoboards, which stay in
+  KiCad 9's until their one-sided pad set is redrawn (#12). KiCad 10 makes every
+  thru-hole pad copper on all layers when it loads a board, and a save would lose
+  their one-sided pads.
+- `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
+  schematic. Do not commit those rewrites.
+- An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
+  older `(tenting none)` and covers the via.
+- Some texts name fonts that are not installed everywhere (protoplus,
+  project-board-olimex-smt). A save on a machine without them replaces their stored
+  outlines (`render_cache`) with the substitute font's. Keep the stored outlines.
+
+## Conventions
+
+- Conventional Commits: `type(scope): description`.
+- One change per pull request. Merges are squashed with the pull request's body as the
+  commit message, so the body is the record: write it for a reader of `git log`.

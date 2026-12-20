@@ -1,0 +1,10 @@
+name: input-button-rail
+kind: widget
+summary: "Push button with a pull resistor that plugs into a breadboard's power rails"
+source: kicad
+origin:
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
+licence: NOASSERTION
+status: concept

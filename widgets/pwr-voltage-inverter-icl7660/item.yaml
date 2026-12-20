@@ -1,0 +1,13 @@
+name: pwr-voltage-inverter-icl7660
+kind: widget
+summary: "ICL7660 charge-pump breakout that makes a negative supply"
+source: kicad
+origin:
+  - author: sufzoli
+    url: https://github.com/sufzoli/suf-electronics-USB-INV-PM
+    licence: CC0-1.0
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
+licence: NOASSERTION
+status: concept

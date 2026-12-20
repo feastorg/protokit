@@ -1,0 +1,10 @@
+name: led-0805-1x
+kind: widget
+summary: "Single 0805 LED breakout with its current-limiting resistor"
+source: kicad
+origin:
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
+licence: NOASSERTION
+status: concept

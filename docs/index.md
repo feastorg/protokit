@@ -11,21 +11,22 @@ ProtoKit is an open-source collection of protoboards, stripboards, expansion boa
 
 All symbols and footprints are available in the [KiCad-Master-Lib](https://github.com/feastorg/KiCad-Master-Lib) repository. However, we always aim to use the native KiCad libraries whenever possible.
 
+## Catalog
+
+[The catalog](catalog.md) lists every board and widget with its origin, licence and status.
+
 ## References & Acknowledgements
 
-Boards:
-
-- [github.com/mikespook/KiCAD-prototype-boards](https://github.com/mikespook/KiCAD-prototype-boards)
-
-The widgets also build on the work of several excellent open hardware projects and contributors:
+Several boards and most widgets are ports of other people's designs; the catalog names
+the origin of each.
 
 - **Breadboard Widgets** by Stefan Lochbrunner  
-  Main design reference and inspiration
+  Most of the widgets are ported from his designs.
   - GitHub: [stefan-lochbrunner/breadboard-widgets](https://github.com/stefan-lochbrunner/breadboard-widgets)
   - Hackaday: [Breadboard Widgets Project](https://hackaday.io/project/6332-breadboard-widgets)
 
 - **SUF Electronics Breadboard Modules** by sufzoli  
-  Back-referenced from breadboard-widgets
+  The audio jack and USB-B widgets come from these, some through breadboard-widgets.
   - GitHub: [sufzoli/suf-electronics-breadboard](https://github.com/sufzoli/suf-electronics-breadboard)
 
 - **SUF Electronics Voltage Inverter**  

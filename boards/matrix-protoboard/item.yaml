@@ -1,0 +1,7 @@
+name: matrix-protoboard
+kind: board
+summary: "Matrix protoboard with pads between the holes, in a one-sided and a two-sided pad set; 6x28, 10x24, 14x20 and 18x24, with its unit cell"
+source: kicad
+origin: null
+licence: GPL-3.0-or-later
+status: concept
