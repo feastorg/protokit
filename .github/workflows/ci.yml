@@ -12,18 +12,26 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      # KiCad-Master-Lib, whose footprints the classic protoboards' tests read.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: true
 
       - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends just python3-yaml
+          sudo apt-get install -y --no-install-recommends just
+
+      # The checks and tests run in uv's environment (pyproject.toml), with pkidl and PyYAML.
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
 
       - name: Versions
         run: |
           just --version
-          python3 --version
-          python3 -c "import yaml; print('PyYAML', yaml.__version__)"
+          uv --version
+          uv run --locked python -c "import yaml; print('PyYAML', yaml.__version__)"
 
       - name: Check
         run: just check

@@ -6,6 +6,7 @@ The edge pad and the logo are KiCad-Master-Lib footprints, read from its submodu
 lib/KiCad-Master-Lib. `just generate` writes each size into its folder here.
 """
 
+import re
 from pathlib import Path
 from string import ascii_uppercase
 
@@ -15,16 +16,20 @@ from pkidl.footprint import Placement, place
 KMLIB = Path(__file__).resolve().parents[2] / "lib" / "KiCad-Master-Lib" / "kmlib-local" / "footprints"
 EDGE_PAD = ("KMLib_Proto:Oblong_EdgePad_SMD_3.0x1.5mm",
             KMLIB / "KMLib_Proto.pretty" / "Oblong_EdgePad_SMD_3.0x1.5mm.kicad_mod")
-# A plain M2 hole, drawn here as KiCad's MountingHole_2.2mm_M2 is, with its reference
-# hidden. Its library is protokit's own: under KiCad's name, DRC would compare it with
-# KiCad's footprint and report the hidden reference as a difference.
+# KiCad's MountingHole_2.2mm_M2, with its reference hidden. Its library is protokit's
+# own: under KiCad's name, DRC would compare it with KiCad's footprint and report the
+# hidden reference as a difference.
 HOLE = ("protokit:MountingHole_2.2mm_M2", """\
 (footprint "MountingHole_2.2mm_M2" (layer "F.Cu")
+  (descr "Mounting Hole 2.2mm, no annular, M2")
+  (tags "mounting hole 2.2mm no annular m2")
   (property "Reference" "REF**" (at 0 -3.2 0) (layer "F.SilkS") (hide yes)
     (effects (font (size 1 1) (thickness 0.15))))
   (property "Value" "MountingHole_2.2mm_M2" (at 0 3.2 0) (layer "F.Fab") (hide yes)
     (effects (font (size 1 1) (thickness 0.15))))
   (attr exclude_from_pos_files exclude_from_bom)
+  (fp_circle (center 0 0) (end 2.2 0) (stroke (width 0.15) (type solid)) (fill no) (layer "Cmts.User"))
+  (fp_circle (center 0 0) (end 2.45 0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
   (pad "" np_thru_hole circle (at 0 0) (size 2.2 2.2) (drill 2.2) (layers "*.Cu" "*.Mask")))
 """)
 
@@ -35,6 +40,16 @@ EDGE_PAD_IN = 2.0  # an edge pad's centre, in from its edge
 EDGE_PAD_HALF = 3.048 / 2  # half the edge pad's length, across the edge
 LETTERS_IN = 1.53  # the column letters' centres, in from the top and bottom edges
 NUMBER_SIZE = 0.8  # the row numbers' height: the boards' smallest text
+
+
+def artwork_centre(footprint: Path) -> tuple[float, float]:
+    """The centre of a logo footprint's silkscreen artwork, from its origin: the logo is
+    placed so that its artwork, not its origin, is at the board's centre."""
+    pts = [(float(x), float(y)) for poly in re.findall(r'\(fp_poly(.*?)\(layer "F\.SilkS"\)',
+                                                       footprint.read_text(), re.S)
+           for x, y in re.findall(r"\(xy ([-\d.]+) ([-\d.]+)\)", poly)]
+    xs, ys = [x for x, _ in pts], [y for _, y in pts]
+    return (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
 
 
 def protoboard(name: str, rows: int, cols: int, width: float, height: float,
@@ -67,7 +82,8 @@ def protoboard(name: str, rows: int, cols: int, width: float, height: float,
                 fp(EDGE_PAD, f"EP{n}", x, y, back=back)
 
     logo_path = KMLIB / "KMLib_Aesthetic.pretty" / f"{logo}.kicad_mod"
-    fp((f"KMLib_Aesthetic:{logo}", logo_path), "LOGO1", width / 2, height / 2)
+    cx, cy = artwork_centre(logo_path)
+    fp((f"KMLib_Aesthetic:{logo}", logo_path), "LOGO1", width / 2 - cx, height / 2 - cy)
 
     # A row number sits midway between the edge pad and the grid's outer hole.
     number_in = (EDGE_PAD_IN + EDGE_PAD_HALF + xs[0] - HOLE_PAD / 2) / 2

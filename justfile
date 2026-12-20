@@ -6,10 +6,10 @@ set dotenv-load := false
 default:
     @just --list
 
-# Validate every item.yaml, check docs/catalog.md is current, run the tests (CI-equivalent)
+# Validate every item.yaml, check docs/catalog.md is current, run the tests (CI-equivalent; needs uv and the lib/ submodule)
 check:
-    python3 scripts/catalog.py --check
-    python3 -m unittest discover -s tests
+    uv run --locked python scripts/catalog.py --check
+    uv run --locked python -m unittest discover -s tests
 
 # Rebuild docs/catalog.md from the item.yaml files
 catalog:
@@ -17,7 +17,7 @@ catalog:
 
 # Write the board files of the items generated with pkidl (needs uv and the lib/ submodule)
 generate:
-    uv run --frozen python scripts/generate.py
+    uv run --locked python scripts/generate.py
 
 # ERC and DRC every item against checks/kicad-baseline.json (needs kicad-cli; CI runs it in the pinned KiCad image)
 kicad: generate

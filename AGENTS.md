@@ -58,11 +58,19 @@ generated.
   `git submodule update --init` in a clone.
 - A size folder holding a board that `board.py` no longer makes stops `just generate`:
   remove the folder by hand.
+- DRC fails only a count that rises, so it would pass a generated board that lost its
+  mask openings or moved a label onto copper. `tests/test_classic_protoboard.py` reads
+  each written board for what #14 accepted: every grid hole open on both faces, the
+  edge pads, the M2 holes, labels clear of copper and the logo centred. A generated
+  family keeps such a test.
+- The boards' solder mask expansion is 0 (pkidl writes it so): openings equal the
+  copper, as KiCad advises and fabs expect, who apply their own.
 
 ## Commands
 
 ```sh
 just check     # validate every item.yaml, check docs/catalog.md is current, run the tests
+               # (in uv's environment, with the lib/ submodule)
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
 just generate  # write the generated items' boards (needs uv and the lib/ submodule)
 ```
