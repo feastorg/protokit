@@ -1207,7 +1207,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Aesthetic:OSHW_Logo_6mm"
+	(footprint "protokit:OSHW_Logo_6mm_BackCopper"
 		(layer "F.Cu")
 		(uuid "f3bead6e-413b-4085-9810-ea6ba7754782")
 		(at 200.218234 95.275)

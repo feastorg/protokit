@@ -22,8 +22,8 @@ widgets/<item>/     a breadboard module, named [type]-[footprint]-[variant or fe
 docs/               documentation, published by GitHub Pages (built from the repo
                     root); docs/catalog.md is generated
 lib/KiCad-Master-Lib
-                    a submodule, pinned by commit: the footprints the pkidl board
-                    files read
+                    a submodule, pinned by commit: the footprints the boards link
+                    to and the pkidl board files read
 scripts/            catalog.py validates every item.yaml and builds docs/catalog.md;
                     generate.py writes the pkidl items' boards; kicad_check.py and
                     build_outputs.py run ERC/DRC and build the fab outputs
@@ -126,9 +126,13 @@ zero). `release.yml` refuses any other tag.
   layers when it loads a board, so a hole with different copper on each face is one pad
   with a front/inner/back padstack, as the matrix protoboards' one-sided holes are
   (`KMLib_Proto:Matrix_TH_0.8mm_ThinBack`), never two stacked pads.
-- A prototyping footprint or logo links to KiCad-Master-Lib's `KMLib_Proto` or
-  `KMLib_Aesthetic` (the `lib/` submodule); add one it lacks there first. KiCad's own
+- On a board under `boards/`, a prototyping footprint or logo links to
+  KiCad-Master-Lib's `KMLib_Proto` or `KMLib_Aesthetic` (the `lib/` submodule), and its
+  `attr` matches the library's; add one the library lacks there first. A footprint only
+  one board has and the library should not carry takes a `protokit:` lib id, as the
+  classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
+  The widgets still carry the libraries they were imported with (#2).
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
