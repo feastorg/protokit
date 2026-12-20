@@ -135,6 +135,10 @@ def check_item(d: Path, data: object, known: set[str]) -> list[str]:
                           f"{origin[-1]['licence']}, not {licence}")
     if data.get("source") == "kicad" and not any(d.rglob("*.kicad_pro")):
         errors.append(f"{where}: source is kicad, and the folder holds no .kicad_pro")
+    if data.get("source") == "pkidl":
+        for need in ("board.py", f"{data.get('name')}.kicad_pro"):
+            if not (d / need).is_file():
+                errors.append(f"{where}: source is pkidl, and the folder holds no {need}")
     return errors
 
 

@@ -37,6 +37,9 @@ fp-info-cache
 # Build dir
 build/
 
+# uv's environment for scripts/generate.py
+.venv/
+
 # Fab outputs are built in CI and published with each release (release.yml), and
 # .kicad_prl holds each user's local view settings: neither is committed.
 outputs/

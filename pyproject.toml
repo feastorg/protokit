@@ -1,0 +1,14 @@
+[project]
+name = "protokit"
+version = "0.0.0"
+description = "Board files of the items protokit generates with pkidl"
+requires-python = ">=3.13"
+license = "GPL-3.0-or-later"
+dependencies = ["pkidl", "pyyaml"]
+
+[tool.uv]
+package = false
+
+# pkidl is unreleased and its API moves between commits: pinned to one, moved on purpose.
+[tool.uv.sources]
+pkidl = { git = "https://github.com/feastorg/pkidl", rev = "e7be582ec28f94f19e83f51b784bccef90141955" }
