@@ -30,6 +30,10 @@ def generate(root: Path) -> list[Path]:
         boards = runpy.run_path(str(d / "board.py")).get("boards")
         if not isinstance(boards, dict) or not boards:
             raise SystemExit(f"{d / 'board.py'}: defines no `boards`, each board by its folder")
+        unknown = sorted(set(item.get("unreleased", [])) - boards.keys())
+        if unknown:
+            raise SystemExit(f"{d / 'item.yaml'}: unreleased names {', '.join(unknown)}, "
+                             "which board.py does not make")
         stale = sorted(p.relative_to(root).as_posix() for p in d.glob("*/*.kicad_pcb")
                        if p.parent.name not in boards
                        or p.name != f"{boards[p.parent.name].name}.kicad_pcb")

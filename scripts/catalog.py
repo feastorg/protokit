@@ -17,6 +17,7 @@ An item is a folder directly under boards/ or widgets/. Its item.yaml says:
     status: concept | prototype | released | deprecated
     release: false                  # optional: leave the item out of the fab-output
                                     # release; true when absent
+    unreleased: [<folder>, ...]     # optional: a released item's folders to leave out
 
 A licence is an SPDX id whose text is LICENSES/<id>.txt. NOASSERTION, SPDX's term, marks a licence
 nobody has stated. An item derived from a design under NOASSERTION is NOASSERTION too:
@@ -38,7 +39,7 @@ STATUSES = {"concept", "prototype", "released", "deprecated"}
 LICENSES = Path("LICENSES")
 OWN_LICENCE = "CERN-OHL-S-2.0"  # our own hardware designs (LICENSING.md)
 KEYS = {"name", "kind", "summary", "source", "origin", "licence", "status"}
-OPTIONAL_KEYS = {"release"}
+OPTIONAL_KEYS = {"release", "unreleased"}
 ORIGIN_KEYS = {"author", "url", "licence"}
 AUTHOR = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._-]*$")
 URL = re.compile(r"^https://[^\s()\[\]|<>]+$")
@@ -104,6 +105,14 @@ def check_item(d: Path, data: object, known: set[str]) -> list[str]:
     missing, extra = KEYS - data.keys(), data.keys() - KEYS - OPTIONAL_KEYS
     if "release" in data and not isinstance(data["release"], bool):
         errors.append(f"{where}: release is {data['release']!r}, not true or false")
+    if "unreleased" in data:
+        held = data["unreleased"]
+        if not (isinstance(held, list) and held and all(isinstance(f, str) and re.fullmatch(r"[\w.-]+", f) for f in held)):
+            errors.append(f"{where}: unreleased must be a list of the item's folder names")
+        elif data.get("release", True) is False:
+            errors.append(f"{where}: unreleased names folders of an item that is not released at all")
+        elif data.get("source") != "pkidl":  # a generated item's folders exist once it is generated
+            errors += [f"{where}: unreleased names {f!r}, which is not a folder here" for f in held if not (d / f).is_dir()]
     if missing:
         errors.append(f"{where}: missing {', '.join(sorted(missing))}")
     if extra:
