@@ -106,13 +106,18 @@ layers and the outline, not its own stored plot settings, which on some boards s
 copper and silkscreen only. Zones are refilled before plotting, which also drops the
 floating copper of no-net zones set to remove islands, and silkscreen is clipped where
 the mask opens. A missing gerber or drill file, an outline that draws nothing, or two
-boards with the same file name stops the build. Pushing a CalVer tag (`YYYY.MM.PATCH`,
-for example `2026.12.0`) on a commit of main publishes that commit's artifact, the zips
-as the release's assets and MANIFEST.txt as its notes (`release.yml`); it never
-rebuilds. Running `release.yml` by hand is a dry run. An item with `release: false` in
-its `item.yaml` is left out: today the matrix protoboards (#21), conn-rca, whose outline
-is on the silkscreen (#23), conn-usb-c-cc, whose connector shorts VUSB to GND (#25), and
-pwr-relay-g2rl-1, which is not laid out.
+boards with the same file name stops the build. Pushing a CalVer tag on a commit of
+main publishes that commit's artifact, the zips as the release's assets and
+MANIFEST.txt as its notes (`release.yml`); it never rebuilds. Running `release.yml` by
+hand is a dry run. An item with `release: false` in its `item.yaml` is left out: today
+the matrix protoboards (#21), conn-rca, whose outline is on the silkscreen (#23),
+conn-usb-c-cc, whose connector shorts VUSB to GND (#25), and pwr-relay-g2rl-1, which is
+not laid out.
+
+A tag is `YEAR.MONTH.PATCH` with no leading zeros. PATCH counts the month's releases
+from 0: December 2026's are `2026.12.0`, `2026.12.1`, and January 2027's first is
+`2027.1.0`, never `2027.01.0` (semantic-versioning tools reject or rewrite a leading
+zero). `release.yml` refuses any other tag.
 
 ## KiCad
 

@@ -32,6 +32,19 @@ jobs:
         with:
           fetch-depth: 0
 
+      # The trigger's glob also matches a month or patch with a leading zero (2027.01.0).
+      # In the C locale [0-9] is the ASCII digits only.
+      - name: Check the tag
+        if: github.event_name == 'push'
+        env:
+          TAG: ${{ github.ref_name }}
+          LC_ALL: C
+        run: |
+          if ! [[ "$TAG" =~ ^[0-9]{4}\.(1[0-2]|[1-9])\.(0|[1-9][0-9]*)$ ]]; then
+            echo "::error::$TAG is not YYYY.M.PATCH with no leading zeros, such as 2027.1.0"
+            exit 1
+          fi
+
       - name: Find main's CI build of this commit
         id: find
         run: |
