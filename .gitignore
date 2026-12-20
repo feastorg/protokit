@@ -37,6 +37,12 @@ fp-info-cache
 # Build dir
 build/
 
+# Fab outputs are built in CI and published with each release (release.yml), and
+# .kicad_prl holds each user's local view settings: neither is committed.
+outputs/
+outputs-*/
+*.kicad_prl
+
 # Export and local libs
 export/
 libs.local/

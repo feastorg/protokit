@@ -240,12 +240,14 @@ class MeasureTest(unittest.TestCase):
         counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
         self.assertEqual(counts, {"error:clearance": 2, "unconnected": 3, "warning:silk_overlap": 1})
 
-    def test_drc_runs_pcb_drc_with_every_severity(self):
+    def test_drc_runs_pcb_drc_with_every_severity_on_refilled_zones(self):
         self.stub({"violations": []})
         kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
         args = self.argv()[0]
         self.assertEqual(args[:2], ["pcb", "drc"])
         self.assertIn("--severity-all", args)
+        self.assertIn("--refill-zones", args)
+        self.assertNotIn("--save-board", args)
         self.assertEqual(args[-1], str(self.dir / "b.kicad_pcb"))
 
     def test_erc_runs_sch_erc_and_counts_every_sheet(self):
