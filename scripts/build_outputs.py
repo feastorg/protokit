@@ -4,10 +4,12 @@
 
 Every board (.kicad_pcb) in an item folder whose item.yaml does not say
 `release: false` is exported with kicad-cli ($KICAD_CLI overrides the command):
-gerbers with the board's own plot settings (--board-plot-params), and Excellon drill
-files with plated and unplated holes apart. Each board's files are zipped as
-build/outputs/<board>.zip, with fixed timestamps so the same files make the same zip,
-and build/outputs/MANIFEST.txt lists each zip and what is in it.
+gerbers of LAYERS, the same set for every board (all are two-layer), and Excellon drill
+files with plated and unplated holes apart. A board's own plot settings are not used:
+some select copper and silkscreen only. A board whose outline gerber draws nothing is
+refused. Each board's files are zipped as build/outputs/<board>.zip, with fixed
+timestamps so the same files make the same zip, and build/outputs/MANIFEST.txt lists
+each zip and what is in it.
 """
 
 import shutil
@@ -22,6 +24,9 @@ from catalog import load  # noqa: E402
 from kicad_check import TIMEOUT, kicad_cli  # noqa: E402
 
 OUTPUTS = Path("build") / "outputs"
+LAYERS = ["F.Cu", "B.Cu", "F.Paste", "B.Paste", "F.Silkscreen", "B.Silkscreen", "F.Mask", "B.Mask", "Edge.Cuts"]
+# The gerbers a fab cannot do without, by kicad-cli's file suffix.
+REQUIRED = ["F_Cu", "B_Cu", "F_Mask", "B_Mask", "Edge_Cuts"]
 STAMP = (1980, 1, 1, 0, 0, 0)  # zip's earliest date: the same files make the same zip
 
 
@@ -51,11 +56,16 @@ def run(args: list[str], what: str) -> None:
 
 def export(board: Path, out: Path) -> list[Path]:
     """The board's gerbers and drill files, written into *out*."""
-    run(["pcb", "export", "gerbers", "--board-plot-params", "-o", f"{out}/", str(board)], f"{board.name}: gerbers")
+    run(["pcb", "export", "gerbers", "--no-protel-ext", "--layers", ",".join(LAYERS), "-o", f"{out}/", str(board)],
+        f"{board.name}: gerbers")
     run(["pcb", "export", "drill", "--excellon-separate-th", "-o", f"{out}/", str(board)], f"{board.name}: drill")
     files = sorted(p for p in out.iterdir() if p.is_file())
-    if not any(p.suffix == ".drl" for p in files) or not any(p.suffix != ".drl" for p in files):
-        raise RuntimeError(f"{board.name}: kicad-cli wrote no gerbers or no drill files: {[p.name for p in files]}")
+    names = {p.name for p in files}
+    missing = [s for s in REQUIRED if f"{board.stem}-{s}.gbr" not in names]
+    if missing or not any(p.suffix == ".drl" for p in files):
+        raise RuntimeError(f"{board.name}: kicad-cli wrote no {', '.join(missing) or 'drill files'}: {sorted(names)}")
+    if "D01*" not in (out / f"{board.stem}-Edge_Cuts.gbr").read_text():
+        raise RuntimeError(f"{board.name}: the board outline (Edge.Cuts) draws nothing")
     return files
 
 

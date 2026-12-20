@@ -65,13 +65,16 @@ bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
 
 ## Releases
 
-Fab outputs are never committed. CI builds every released board's gerbers (with the
-board's own plot settings) and drill files in the same KiCad image (`just outputs`), one
-zip per board, as the `fab-outputs` artifact. Pushing a CalVer tag (`YYYY.MM.PATCH`, for
+Fab outputs are never committed. CI builds every released board's gerbers and drill
+files in the same KiCad image (`just outputs`), one zip per board, as the `fab-outputs`
+artifact. Every board gets the same layer set, both copper, paste, silkscreen and mask
+layers and the outline, not its own stored plot settings, which on some boards select
+copper and silkscreen only; a board whose outline draws nothing stops the build. Pushing a CalVer tag (`YYYY.MM.PATCH`, for
 example `2026.12.0`) on a commit of main publishes that commit's artifact as the
 release's assets (`release.yml`); it never rebuilds. Running `release.yml` by hand is a
 dry run. An item with `release: false` in its `item.yaml` is left out: today the matrix
-protoboards (#21) and pwr-relay-g2rl-1, which is not laid out.
+protoboards (#21), conn-rca, whose outline is on the silkscreen (#23), and
+pwr-relay-g2rl-1, which is not laid out.
 
 ## KiCad
 
