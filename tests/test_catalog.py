@@ -118,9 +118,16 @@ class CatalogTest(unittest.TestCase):
         self.assert_rejected(OWN + "unreleased: [cell]\n", "unreleased names 'cell', which is not a folder here")
 
     def test_unreleased_that_is_not_a_list_of_names_fails(self):
-        for value in ("cell", "[]", "[../x]", "[1]"):
+        (self.item / "cell").mkdir()
+        for value in ("cell", "[]", "[../x]", "[1]", "[.]", "[..]", "[cell, cell]"):
             with self.subTest(value=value):
                 self.assert_rejected(OWN + f"unreleased: {value}\n", "unreleased must be a list of the item's folder names")
+
+    def test_unreleased_folders_are_marked_in_the_catalog(self):
+        (self.item / "cell").mkdir()
+        (self.item / "item.yaml").write_text(OWN + "unreleased: [cell]\n")
+        self.assertEqual(self.run_main("--write"), (0, ""))
+        self.assertIn("| concept, not released: cell |", (self.root / "docs" / "catalog.md").read_text())
 
     def test_unreleased_on_an_item_not_released_fails(self):
         (self.item / "cell").mkdir()

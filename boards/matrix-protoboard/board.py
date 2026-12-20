@@ -63,6 +63,7 @@ LETTERS_IN = 1.53  # the column letters' centres, in from the top and bottom edg
 TEXT = 0.8  # the boards' smallest text: row numbers and the back's notes
 NOTE_PITCH = 1.3  # between the back's lines of notes, centre to centre
 LOGO_IN = 2.12  # the back logo's centre, in from the right edge
+PLANE_GAP = 0.2  # the one-sided back plane's gap to each back ring
 
 
 def placed_centre(footprint: Path, layer: str, rot: float, back: bool) -> tuple[float, float]:
@@ -148,9 +149,11 @@ def protoboard(pads: str, rows: int, cols: int, width: float, height: float) -> 
                 b.text(ascii_uppercase[c % 26], (x, y), layer=silk)
 
     if pads == "one-sided":
-        # The plane: no net, so it keeps its islands; pkidl's pour would remove them.
+        # The plane: no net, so it keeps its islands; pkidl's pour would remove them. It
+        # keeps 0.2 mm from each back ring, as the hand-drawn plane did, and the family's
+        # copper-to-edge clearance from the outline.
         b.zone("", "B.Cu", [(0, 0), (width, 0), (width, height), (0, height)],
-               clearance=0.15, min_thickness=0.15, solid=True)
+               clearance=PLANE_GAP, min_thickness=0.15, solid=True)
         fill = next(c for c in b.items[-1] if isinstance(c, list) and c[0] == Sym("fill"))
         mode = next(c for c in fill if isinstance(c, list) and c[0] == Sym("island_removal_mode"))
         mode[1] = Sym("1")

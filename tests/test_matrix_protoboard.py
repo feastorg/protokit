@@ -2,6 +2,8 @@
 rises, so a board that loses its one-sided rings, its back plane or its pads between
 the holes would pass it: these tests read each board board.py writes."""
 
+import json
+import math
 import re
 import runpy
 import tempfile
@@ -100,17 +102,20 @@ class MatrixProtoboardTest(unittest.TestCase):
                 continue
             with self.subTest(folder):
                 for name in SETS["twoside"]:
-                    for fp in placed(text, name)[:3]:
+                    self.assertTrue(placed(text, name), name)
+                    for fp in placed(text, name):
                         for pad in blocks(fp, "pad", "\t\t"):
                             self.assertRegex(pad, r'\(layers "\*\.Cu"')
                             self.assertNotIn("(padstack", pad)
 
     def test_one_sided_holes_ring_the_back_thinly_in_a_wide_mask_opening(self):
-        for folder, text, side, *_ in self.each():
+        for folder, text, side, rows, cols, *_ in self.each():
             if side != "oneside":
                 continue
             with self.subTest(folder):
-                for fp in placed(text, "Matrix_TH_0.8mm_ThinBack"):
+                holes = placed(text, "Matrix_TH_0.8mm_ThinBack")
+                self.assertEqual(len(holes), rows * cols)
+                for fp in holes:
                     pads = blocks(fp, "pad", "\t\t")
                     plated = [p for p in pads if "thru_hole" in p]
                     self.assertEqual(len(plated), 1)  # one pad: KiCad 10 makes two stacked ones copper on both faces
@@ -126,6 +131,7 @@ class MatrixProtoboardTest(unittest.TestCase):
                 continue
             with self.subTest(folder):
                 for name in SETS["oneside"][1:]:
+                    self.assertTrue(placed(text, name), name)
                     for fp in placed(text, name):
                         for pad in blocks(fp, "pad", "\t\t"):
                             self.assertRegex(pad, r'\(layers "F\.Cu" "F\.Mask"\)')
@@ -144,6 +150,12 @@ class MatrixProtoboardTest(unittest.TestCase):
                 self.assertRegex(z, r"\(island_removal_mode 1\)")
                 pts = {tuple(map(float, p)) for p in re.findall(r"\(xy ([-\d.]+) ([-\d.]+)\)", z)}
                 self.assertEqual(pts, {(0, 0), (width, 0), (width, height), (0, height)})
+                # 0.2 mm from each back ring, as the hand-drawn plane, and clear of the edge
+                self.assertRegex(z, r"\(connect_pads yes\s*\(clearance 0\.2\)")
+
+    def test_copper_keeps_clear_of_the_board_edge(self):
+        rules = json.loads((BOARD_PY.parent / "matrix-protoboard.kicad_pro").read_text())
+        self.assertGreaterEqual(rules["board"]["design_settings"]["rules"]["min_copper_edge_clearance"], 0.3)
 
     def test_every_footprint_reference_is_hidden(self):
         for folder, text in self.boards.items():
@@ -212,6 +224,18 @@ class MatrixProtoboardTest(unittest.TestCase):
                 logo = [b for b in blocks(text, "footprint") if b.startswith('(footprint "KMLib_Aesthetic:OSHW_Logo_4mm"')]
                 self.assertEqual(len(logo), 1)
                 self.assertIn('\n\t\t(layer "B.Cu")', logo[0])
+                # Its artwork centred 2.12 mm in from the right edge at half the height: the
+                # placed (flipped) artwork's centre, turned by the footprint's angle as KiCad
+                # turns a child, from the footprint's position.
+                x0, y0, rot = at(logo[0])
+                pts = [tuple(map(float, p)) for item in blocks(logo[0], "fp_poly", "\t\t")
+                       if '(layer "B.SilkS")' in item for p in re.findall(r"\(xy ([-\d.]+) ([-\d.]+)\)", item)]
+                cx = (min(x for x, _ in pts) + max(x for x, _ in pts)) / 2
+                cy = (min(y for _, y in pts) + max(y for _, y in pts)) / 2
+                a = math.radians(rot)
+                width, height = SIZES[folder.split("-")[0]]
+                self.assertAlmostEqual(x0 + cx * math.cos(a) + cy * math.sin(a), width - 2.12, places=3)
+                self.assertAlmostEqual(y0 - cx * math.sin(a) + cy * math.cos(a), height / 2, places=3)
 
 
 if __name__ == "__main__":

@@ -107,8 +107,9 @@ def check_item(d: Path, data: object, known: set[str]) -> list[str]:
         errors.append(f"{where}: release is {data['release']!r}, not true or false")
     if "unreleased" in data:
         held = data["unreleased"]
-        if not (isinstance(held, list) and held and all(isinstance(f, str) and re.fullmatch(r"[\w.-]+", f) for f in held)):
-            errors.append(f"{where}: unreleased must be a list of the item's folder names")
+        if not (isinstance(held, list) and held and len(set(map(str, held))) == len(held)
+                and all(isinstance(f, str) and re.fullmatch(r"(?!\.+$)[\w.-]+", f) for f in held)):
+            errors.append(f"{where}: unreleased must be a list of the item's folder names, each once")
         elif data.get("release", True) is False:
             errors.append(f"{where}: unreleased names folders of an item that is not released at all")
         elif data.get("source") != "pkidl":  # a generated item's folders exist once it is generated
@@ -198,6 +199,8 @@ def render(items: list[tuple[Path, dict]]) -> str:
         for d, it in rows:
             link = f"[`{it['name']}`]({REPO_URL}/{top}/{it['name']})"
             status = it["status"] + ("" if it.get("release", True) else ", not released")
+            if it.get("unreleased"):
+                status += ", not released: " + ", ".join(it["unreleased"])
             out.append(f"| {link} | {it['summary']} | {origin_cell(it['origin'])} | {it['licence']} | {status} |")
     return "\n".join(out) + "\n"
 

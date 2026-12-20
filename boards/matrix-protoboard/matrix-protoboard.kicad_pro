@@ -120,7 +120,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -229,9 +229,7 @@
     "equivalence_files": []
   },
   "libraries": {
-    "pinned_footprint_libs": [
-      "Proto-Matrix"
-    ],
+    "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
   },
   "meta": {
@@ -271,7 +269,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "outputs-twoside",
+      "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
