@@ -14,3 +14,11 @@ check:
 # Rebuild docs/catalog.md from the item.yaml files
 catalog:
     python3 scripts/catalog.py --write
+
+# ERC and DRC every item against checks/kicad-baseline.json (needs kicad-cli; CI runs it in the pinned KiCad image)
+kicad:
+    python3 scripts/kicad_check.py
+
+# Record checks/kicad-baseline.json from scratch, with the KiCad version CI runs
+kicad-baseline:
+    python3 scripts/kicad_check.py --write

@@ -43,7 +43,13 @@ just check     # validate every item.yaml, check docs/catalog.md is current, run
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
 ```
 
-CI runs `just check` on every pull request.
+CI runs `just check` on every pull request, and `just kicad` in the KiCad image
+bread-infra pins (KiCad 10.0.4): ERC and DRC on every item against
+`checks/kicad-baseline.json`. A new violation type, or a count above the baseline in
+three runs, fails it. The baseline belongs to CI's KiCad version, so record it there: CI
+uploads what it measured as the `kicad-baseline` artifact, and committing that file as
+`checks/kicad-baseline.json` records a new project or a change that is meant. A local
+KiCad of another version counts differently.
 
 ## KiCad
 
