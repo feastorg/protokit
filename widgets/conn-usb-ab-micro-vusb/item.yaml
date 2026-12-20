@@ -1,10 +1,10 @@
 name: conn-usb-ab-micro-vusb
 kind: widget
-summary: "USB Micro-B breakout with AVR V-USB support, zener protection and an optional 3.3 V or 5 V regulator"
+summary: "USB Micro-AB breakout for AVR V-USB, with zener protection and a SOT-223 regulator footprint"
 source: kicad
 origin:
-  author: stefan-lochbrunner
-  url: https://github.com/stefan-lochbrunner/breadboard-widgets
-  licence: NOASSERTION
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
 licence: NOASSERTION
 status: concept

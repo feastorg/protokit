@@ -1,10 +1,10 @@
 name: input-button-led-smd
 kind: widget
-summary: "Push button with a pull resistor and an SMD LED"
+summary: "Push button with a pull resistor and two SMD LEDs"
 source: kicad
 origin:
-  author: stefan-lochbrunner
-  url: https://github.com/stefan-lochbrunner/breadboard-widgets
-  licence: NOASSERTION
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
 licence: NOASSERTION
 status: concept

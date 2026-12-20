@@ -3,8 +3,8 @@ kind: board
 summary: "Prototype board with SMT footprints of several packages"
 source: kicad
 origin:
-  author: OLIMEX
-  url: https://github.com/OLIMEX/SMT-PROTOBOARD
-  licence: Apache-2.0
+  - author: OLIMEX
+    url: https://github.com/OLIMEX/SMT-PROTOBOARD
+    licence: Apache-2.0
 licence: Apache-2.0
 status: concept

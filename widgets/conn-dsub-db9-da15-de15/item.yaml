@@ -3,8 +3,8 @@ kind: widget
 summary: "D-sub breakout for DB9, DA15 and DE15 connectors"
 source: kicad
 origin:
-  author: stefan-lochbrunner
-  url: https://github.com/stefan-lochbrunner/breadboard-widgets
-  licence: NOASSERTION
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
 licence: NOASSERTION
 status: concept

@@ -3,8 +3,11 @@ kind: widget
 summary: "Dual RCA and 3.5 mm audio jack breakout, 5 pins and 2 switches"
 source: kicad
 origin:
-  author: stefan-lochbrunner
-  url: https://github.com/stefan-lochbrunner/breadboard-widgets
-  licence: NOASSERTION
+  - author: sufzoli
+    url: https://github.com/sufzoli/suf-electronics-breadboard
+    licence: CC0-1.0
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
 licence: NOASSERTION
 status: concept

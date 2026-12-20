@@ -3,8 +3,8 @@ kind: widget
 summary: "DPAK or SOT-223 MOSFET breakout as a single-channel PWM driver"
 source: kicad
 origin:
-  author: stefan-lochbrunner
-  url: https://github.com/stefan-lochbrunner/breadboard-widgets
-  licence: NOASSERTION
+  - author: stefan-lochbrunner
+    url: https://github.com/stefan-lochbrunner/breadboard-widgets
+    licence: NOASSERTION
 licence: NOASSERTION
 status: concept

@@ -17,16 +17,19 @@ the catalog keeps a pointer to the new repository or drops the item.
 ```
 boards/<item>/      a board; a family keeps one folder per size inside
                     (boards/classic-protoboard/10x24/)
-widgets/<item>/     a breadboard module, named [type]-[package]-[variant]
-docs/               the GitHub Pages site; docs/catalog.md is generated
+widgets/<item>/     a breadboard module, named [type]-[footprint]-[variant or feature]
+                    (docs/widgets/naming-convention.md)
+docs/               documentation, published by GitHub Pages (built from the repo
+                    root); docs/catalog.md is generated
 scripts/catalog.py  validates every item.yaml and builds docs/catalog.md
 tests/              its tests
 ```
 
-Each item folder holds an `item.yaml`; `scripts/catalog.py` documents its fields. A
-port of someone else's design keeps the upstream `LICENSE` beside it, and its `origin`
-names the upstream. `NOASSERTION` marks a licence nobody has stated: such an item is
-kept with attribution and is not relicensed.
+Each item folder holds an `item.yaml`; `scripts/catalog.py` documents its fields and
+`just check` enforces them. A port of someone else's design lists the designs it derives
+from in `origin`, the original first, and keeps the upstream licence; where upstream
+ships a `LICENSE` file, it stays beside the item. `NOASSERTION` marks a licence nobody
+has stated: such an item is kept with attribution and is not relicensed.
 
 The paths are final. A new size of a family is a new folder inside the family's folder;
 nothing moves.

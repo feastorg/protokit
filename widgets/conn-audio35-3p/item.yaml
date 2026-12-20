@@ -3,8 +3,8 @@ kind: widget
 summary: "3.5 mm 3-conductor audio jack breakout"
 source: kicad
 origin:
-  author: sufzoli
-  url: https://github.com/sufzoli/suf-electronics-breadboard
-  licence: CC0-1.0
-licence: GPL-3.0-or-later
+  - author: sufzoli
+    url: https://github.com/sufzoli/suf-electronics-breadboard
+    licence: CC0-1.0
+licence: CC0-1.0
 status: concept
