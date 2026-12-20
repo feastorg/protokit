@@ -77,20 +77,37 @@ class KicadCheckTest(unittest.TestCase):
         runner = Runner({PCB: [{"error:clearance": 5, "error:shorting_items": 1}], SCH: [{}]})
         code, err = self.run_main(runner)
         self.assertEqual(code, 1)
-        self.assertIn("error:shorting_items is 1 in every one of 3 runs, the baseline allows 0", err)
+        self.assertIn("error:shorting_items is 1 in every one of 3 runs, the baseline has 0 and allows 0", err)
 
     def test_a_count_above_the_baseline_in_every_run_fails(self):
         self.baseline({PCB: {"error:clearance": 5}, SCH: {}})
-        runner = Runner({PCB: [{"error:clearance": 7}, {"error:clearance": 6}, {"error:clearance": 8}], SCH: [{}]})
+        runner = Runner({PCB: [{"error:clearance": 9}, {"error:clearance": 8}, {"error:clearance": 10}], SCH: [{}]})
         code, err = self.run_main(runner)
         self.assertEqual(code, 1)
-        self.assertIn("error:clearance is 6 in every one of 3 runs, the baseline allows 5", err)
+        self.assertIn("error:clearance is 8 in every one of 3 runs, the baseline has 5 and allows 7", err)
 
     def test_a_count_above_the_baseline_once_passes(self):
         self.baseline({PCB: {"error:clearance": 5}, SCH: {}})
-        runner = Runner({PCB: [{"error:clearance": 6}, {"error:clearance": 5}], SCH: [{}]})
+        runner = Runner({PCB: [{"error:clearance": 8}, {"error:clearance": 5}], SCH: [{}]})
         self.assertEqual(self.run_main(runner), (0, ""))
         self.assertEqual(runner.calls.count(PCB), 2)
+
+    def test_a_count_within_the_margin_passes(self):
+        self.baseline({PCB: {"error:clearance": 500}, SCH: {}})
+        runner = Runner({PCB: [{"error:clearance": 510}], SCH: [{}]})
+        self.assertEqual(self.run_main(runner), (0, ""))
+        self.assertEqual(runner.calls.count(PCB), 1)
+
+    def test_the_margin_is_two_percent_on_a_large_count(self):
+        self.baseline({PCB: {"error:clearance": 500}, SCH: {}})
+        runner = Runner({PCB: [{"error:clearance": 511}], SCH: [{}]})
+        code, err = self.run_main(runner)
+        self.assertEqual(code, 1)
+        self.assertIn("the baseline has 500 and allows 510", err)
+
+    def test_the_margin_is_at_least_two(self):
+        self.assertEqual(kicad_check.allowed(1), 3)
+        self.assertEqual(kicad_check.allowed(0), 0)
 
     def test_a_project_missing_from_the_baseline_fails_and_is_measured(self):
         self.baseline({PCB: {}})

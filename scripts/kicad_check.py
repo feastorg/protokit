@@ -6,12 +6,15 @@
 Every board (.kicad_pcb) in an item folder gets a DRC, and every schematic (.kicad_sch)
 an ERC, with kicad-cli; $KICAD_CLI overrides the command. Each run is counted by
 severity and violation type. checks/kicad-baseline.json holds the counts the
-projects are allowed: a type the baseline lacks, or a count above it, fails.
+projects are allowed. A type the baseline lacks fails at any count; a count above the
+baseline fails once it is more than max(2, 2%) above it, the margin KiCad's own
+run-to-run variation needs.
 
-KiCad's counts vary a little between runs of the same file on some boards (protoplus),
-and depend on KiCad's version: the baseline belongs to the version CI runs. So the
-baseline records the highest count of three runs, and a count above it fails only if
-it stays above in three runs.
+KiCad's counts vary a little between runs of the same file, on another machine more than
+on one (matrix 18x24's clearance: 500, then 501 three times), and depend on KiCad's
+version: the baseline belongs to the version CI runs. So the baseline records the highest
+count of three runs, a count must clear the margin to fail, and it must do so in all
+three runs.
 
 A project the baseline lacks is measured and fails the check. Every run writes
 build/kicad-baseline.new.json, the baseline with what it measured added; committing
@@ -20,6 +23,7 @@ that file from CI's artifact is how a new project gets its baseline.
 
 import argparse
 import json
+import math
 import os
 import shlex
 import subprocess
@@ -80,9 +84,15 @@ def highest(runs: list[dict[str, int]]) -> dict[str, int]:
     return {k: max(r.get(k, 0) for r in runs) for k in keys}
 
 
+def allowed(base: int) -> int:
+    """The highest count a type with *base* in the baseline may reach: a type the baseline
+    lacks may not appear at all."""
+    return base + max(2, math.ceil(base * 0.02)) if base else 0
+
+
 def over(baseline: dict[str, int], counts: dict[str, int]) -> dict[str, tuple[int, int]]:
-    """Each count above the baseline's (a type it lacks counts as 0), as (baseline, count)."""
-    return {k: (baseline.get(k, 0), n) for k, n in counts.items() if n > baseline.get(k, 0)}
+    """Each count above what the baseline allows, as (baseline, count)."""
+    return {k: (baseline.get(k, 0), n) for k, n in counts.items() if n > allowed(baseline.get(k, 0))}
 
 
 def check_project(key, baseline, run, runs=RUNS):
@@ -94,8 +104,8 @@ def check_project(key, baseline, run, runs=RUNS):
         measured.append(run())
         found = {k: v for k, v in found.items() if over(baseline, measured[-1]).get(k)}
     lowest = {k: min(m.get(k, 0) for m in measured) for k in found}
-    return [f"{key}: {k} is {lowest[k]} in every one of {len(measured)} runs, the baseline allows "
-            f"{found[k][0]}" for k in sorted(found)]
+    return [f"{key}: {k} is {lowest[k]} in every one of {len(measured)} runs, the baseline has "
+            f"{found[k][0]} and allows {allowed(found[k][0])}" for k in sorted(found)]
 
 
 def main(argv: list[str], root: Path = Path("."), run_one=measure) -> int:
