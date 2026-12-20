@@ -1,0 +1,10 @@
+name: project-board-grid-smt
+kind: board
+summary: "Prototyping board with common SMD footprints"
+source: kicad
+origin:
+  author: rxseger
+  url: https://github.com/rxseger/kicad-proto-pcb
+  licence: NOASSERTION
+licence: NOASSERTION
+status: concept

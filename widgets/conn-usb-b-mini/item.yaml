@@ -1,0 +1,10 @@
+name: conn-usb-b-mini
+kind: widget
+summary: "USB Mini-B breakout to a 4-pin header"
+source: kicad
+origin:
+  author: sufzoli
+  url: https://github.com/sufzoli/suf-electronics-breadboard
+  licence: CC0-1.0
+licence: GPL-3.0-or-later
+status: concept

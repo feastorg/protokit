@@ -1,0 +1,10 @@
+name: project-board-altbier
+kind: board
+summary: "Solderable breadboard with SMD pads for SOIC, TSSOP, USB Micro-B and 1206, 0805 and 0603 parts"
+source: kicad
+origin:
+  author: gowenrw
+  url: https://github.com/gowenrw/AltbierProto
+  licence: MIT
+licence: MIT
+status: concept

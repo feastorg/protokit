@@ -1,0 +1,10 @@
+name: led-0805-5x
+kind: widget
+summary: "Five 0805 LEDs, each with its current-limiting resistor"
+source: kicad
+origin:
+  author: stefan-lochbrunner
+  url: https://github.com/stefan-lochbrunner/breadboard-widgets
+  licence: NOASSERTION
+licence: NOASSERTION
+status: concept

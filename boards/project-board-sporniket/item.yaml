@@ -1,0 +1,10 @@
+name: project-board-sporniket
+kind: board
+summary: "Prototyping board with 976 points laid out like a breadboard, in 10 cm x 11 cm"
+source: kicad
+origin:
+  author: sporniket
+  url: https://github.com/sporniket/protoboard
+  licence: CC0-1.0
+licence: CC0-1.0
+status: concept

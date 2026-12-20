@@ -1,0 +1,10 @@
+name: classic-stripboard
+kind: board
+summary: "Stripboard: 32 x 48 holes at 2.54 mm on copper strips"
+source: kicad
+origin:
+  author: Grant-Giesbrecht
+  url: https://github.com/Grant-Giesbrecht/KiCad_Protoboard
+  licence: MIT
+licence: MIT
+status: concept

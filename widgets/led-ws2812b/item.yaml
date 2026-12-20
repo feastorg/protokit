@@ -1,0 +1,10 @@
+name: led-ws2812b
+kind: widget
+summary: "WS2812B addressable RGB LED with input and output headers for chaining"
+source: kicad
+origin:
+  author: stefan-lochbrunner
+  url: https://github.com/stefan-lochbrunner/breadboard-widgets
+  licence: NOASSERTION
+licence: NOASSERTION
+status: concept

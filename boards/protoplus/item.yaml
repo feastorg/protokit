@@ -1,0 +1,10 @@
+name: protoplus
+kind: board
+summary: "Reimplementation of the Perfboard+ layout"
+source: kicad
+origin:
+  author: obra
+  url: https://github.com/obra/Imperfect-Board
+  licence: MIT
+licence: MIT
+status: concept

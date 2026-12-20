@@ -1,0 +1,10 @@
+name: conn-rca
+kind: widget
+summary: "Single RCA connector breakout"
+source: kicad
+origin:
+  author: sufzoli
+  url: https://github.com/sufzoli/suf-electronics-breadboard
+  licence: CC0-1.0
+licence: GPL-3.0-or-later
+status: concept
