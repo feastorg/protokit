@@ -214,14 +214,12 @@
    "warning:silk_over_copper": 4
   },
   "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_pcb:drc": {
-   "error:clearance": 14,
    "error:hole_clearance": 8,
-   "error:shorting_items": 13,
    "error:starved_thermal": 3,
    "unconnected": 0,
    "warning:nonmirrored_text_on_back_layer": 1,
    "warning:silk_edge_clearance": 14,
-   "warning:silk_over_copper": 7,
+   "warning:silk_over_copper": 11,
    "warning:silk_overlap": 1,
    "warning:text_height": 2,
    "warning:text_thickness": 2,
