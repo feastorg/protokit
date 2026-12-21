@@ -107,12 +107,10 @@
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:isolated_copper": 199,
-   "warning:lib_footprint_mismatch": 2
+   "warning:isolated_copper": 199
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_sch:erc": {
-   "warning:lib_symbol_issues": 38,
-   "warning:net_not_bus_member": 136
+   "warning:lib_symbol_issues": 38
   },
   "boards/protoplus/protoplus.kicad_pcb:drc": {
    "error:clearance": 500,
