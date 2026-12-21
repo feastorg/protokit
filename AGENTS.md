@@ -133,6 +133,12 @@ zero). `release.yml` refuses any other tag.
   classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
   The widgets still carry the libraries they were imported with (#2).
+- Each board's project folder holds an `fp-lib-table` naming the KiCad-Master-Lib
+  libraries the board links to, relative to `${KIPRJMOD}`, so that DRC compares every
+  copy with its library (`lib_footprint_mismatch`). `just generate` writes it for a
+  generated board; a drawn board commits it, and `tests/test_generate.py` holds it to
+  `generate.lib_table`: when a drawn board links to another library, rewrite its table
+  from that function.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the

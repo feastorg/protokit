@@ -26,11 +26,12 @@ BOARD_PY = """\
 from pathlib import Path
 
 class Board:
-    def __init__(self, name):
+    def __init__(self, name, text=None):
         self.name = name
+        self.text = text or name
 
     def write(self, path):
-        Path(path).write_text(self.name)
+        Path(path).write_text(self.text)
         return Path(path)
 
 boards = {boards}
@@ -113,6 +114,44 @@ class GenerateTest(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, "item.yaml errors"):
             self.run_main()
         self.assertFalse((d / "1x2").exists())
+
+    def test_each_board_gets_a_table_of_the_kicad_master_lib_libraries_it_links_to(self):
+        text = ('(kicad_pcb\n\t(footprint "KMLib_Proto:Hole")\n\t(footprint "KMLib_Aesthetic:Logo")\n'
+                '\t(footprint "KMLib_Proto:Pad")\n\t(footprint "MountingHole:M2")\n)')
+        d = self.item("fam", f'{{"1x2": Board("fam_1x2", {text!r}), "3x4": Board("fam_3x4")}}')
+        self.run_main()
+        uri = "${KIPRJMOD}/../../../lib/KiCad-Master-Lib/kmlib-local/footprints"
+        self.assertEqual((d / "1x2" / "fp-lib-table").read_text(), (
+            "(fp_lib_table\n\t(version 7)\n"
+            f'\t(lib (name "KMLib_Aesthetic")(type "KiCad")(uri "{uri}/KMLib_Aesthetic.pretty")'
+            '(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n'
+            f'\t(lib (name "KMLib_Proto")(type "KiCad")(uri "{uri}/KMLib_Proto.pretty")'
+            '(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n)\n'))
+        self.assertFalse((d / "3x4" / "fp-lib-table").exists())
+
+    def test_a_rerun_removes_a_table_its_board_no_longer_needs(self):
+        d = self.item("fam", '{"1x2": Board("fam_1x2")}')
+        (d / "1x2").mkdir()
+        (d / "1x2" / "fp-lib-table").write_text("old")
+        self.run_main()
+        self.assertFalse((d / "1x2" / "fp-lib-table").exists())
+
+
+class DrawnBoardTablesTest(unittest.TestCase):
+    def test_each_drawn_board_has_the_table_of_the_libraries_it_links_to(self):
+        root = Path(__file__).resolve().parent.parent
+        items, errors = generate.load(root)
+        self.assertEqual(errors, [])
+        drawn = [d for d, item in items if item["kind"] == "board" and item.get("source") != "pkidl"]
+        self.assertEqual(len(drawn), 6)
+        for d in drawn:
+            for pcb in sorted(d.rglob("*.kicad_pcb")):
+                with self.subTest(board=pcb.relative_to(root).as_posix()):
+                    table = pcb.parent / "fp-lib-table"
+                    want = generate.lib_table(pcb, root)
+                    self.assertIsNotNone(want)
+                    self.assertTrue(table.is_file(), f"{table.relative_to(root)} is missing")
+                    self.assertEqual(table.read_text(), want)
 
 
 if __name__ == "__main__":

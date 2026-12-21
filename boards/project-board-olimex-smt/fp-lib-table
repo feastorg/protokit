@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "KMLib_Aesthetic")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_Aesthetic.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "KMLib_Proto")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_Proto.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+)
