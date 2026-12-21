@@ -115,9 +115,9 @@ class GenerateTest(unittest.TestCase):
             self.run_main()
         self.assertFalse((d / "1x2").exists())
 
-    def test_each_board_gets_a_table_of_the_kicad_master_lib_libraries_it_links_to(self):
+    def test_each_board_gets_a_table_of_the_libraries_it_links_to(self):
         text = ('(kicad_pcb\n\t(footprint "KMLib_Proto:Hole")\n\t(footprint "KMLib_Aesthetic:Logo")\n'
-                '\t(footprint "KMLib_Proto:Pad")\n\t(footprint "MountingHole:M2")\n)')
+                '\t(footprint "KMLib_Proto:Pad")\n\t(footprint "MountingHole:M2")\n\t(footprint "protokit:Logo")\n)')
         d = self.item("fam", f'{{"1x2": Board("fam_1x2", {text!r}), "3x4": Board("fam_3x4")}}')
         self.run_main()
         uri = "${KIPRJMOD}/../../../lib/KiCad-Master-Lib/kmlib-local/footprints"
@@ -126,7 +126,9 @@ class GenerateTest(unittest.TestCase):
             f'\t(lib (name "KMLib_Aesthetic")(type "KiCad")(uri "{uri}/KMLib_Aesthetic.pretty")'
             '(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n'
             f'\t(lib (name "KMLib_Proto")(type "KiCad")(uri "{uri}/KMLib_Proto.pretty")'
-            '(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n)\n'))
+            '(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n'
+            '\t(lib (name "MountingHole")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/MountingHole.pretty")'
+            '(options "")(descr "KiCad\'s own library"))\n)\n'))
         self.assertFalse((d / "3x4" / "fp-lib-table").exists())
 
     def test_a_rerun_removes_a_table_its_board_no_longer_needs(self):

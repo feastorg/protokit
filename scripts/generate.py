@@ -5,8 +5,8 @@
 An item whose item.yaml says `source: pkidl` holds a board.py that defines `boards`, each
 board by the folder it is written to, and <item>.kicad_pro, the design rules its boards
 share. Each board is written as <item>/<folder>/<board>.kicad_pcb, with a copy of those
-rules as <board>.kicad_pro beside it, and an fp-lib-table naming the KiCad-Master-Lib
-libraries the board links to (lib_table). The written files are not committed: the item's
+rules as <board>.kicad_pro beside it, and an fp-lib-table naming the libraries the board
+links to (lib_table). The written files are not committed: the item's
 .gitignore keeps them out. A folder holding a board that board.py no longer makes stops
 the run, so that no stale board is checked or released; remove it by hand.
 """
@@ -25,16 +25,24 @@ KMLIB = Path("lib") / "KiCad-Master-Lib" / "kmlib-local" / "footprints"
 
 
 def lib_table(pcb: Path, root: Path) -> str | None:
-    """The fp-lib-table of *pcb*'s project: each KiCad-Master-Lib library the board links
-    to, through the lib/ submodule relative to ${KIPRJMOD}, so DRC checks each footprint
-    against its library. None for a board that links to none."""
-    libs = sorted(set(re.findall(r'\(footprint "(KMLib_\w+):', pcb.read_text())))
+    """The fp-lib-table of *pcb*'s project: each library the board links to, so that DRC
+    checks every footprint against its library. KiCad-Master-Lib's are found through the
+    lib/ submodule relative to ${KIPRJMOD}, the rest in KiCad's own footprint libraries.
+    A `protokit:` one-off has no library and is left out. None for a board that links to
+    no library."""
+    libs = sorted(set(re.findall(r'\(footprint "([^":]+):', pcb.read_text())) - {"protokit"})
     if not libs:
         return None
     rel = Path(os.path.relpath(root.resolve() / KMLIB, pcb.parent.resolve())).as_posix()
-    return "(fp_lib_table\n\t(version 7)\n" + "".join(
-        f'\t(lib (name "{n}")(type "KiCad")(uri "${{KIPRJMOD}}/{rel}/{n}.pretty")'
-        f'(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n' for n in libs) + ")\n"
+
+    def row(n):
+        if n.startswith("KMLib_"):
+            uri, descr = f"${{KIPRJMOD}}/{rel}/{n}.pretty", "KiCad-Master-Lib, the lib/ submodule"
+        else:
+            uri, descr = f"${{KICAD10_FOOTPRINT_DIR}}/{n}.pretty", "KiCad's own library"
+        return f'\t(lib (name "{n}")(type "KiCad")(uri "{uri}")(options "")(descr "{descr}"))\n'
+
+    return "(fp_lib_table\n\t(version 7)\n" + "".join(row(n) for n in libs) + ")\n"
 
 
 def generate(root: Path) -> list[Path]:
