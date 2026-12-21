@@ -66,7 +66,7 @@ class KicadCheckTest(unittest.TestCase):
     def test_every_run_lists_the_excluded_types(self):
         self.baseline({PCB: {"excluded:annular_width": 4}, SCH: {}})
         self.assertEqual(self.run_main(Runner({PCB: [{"excluded:annular_width": 4}], SCH: [{}]})), (0, ""))
-        self.assertIn(f"{PCB}: excluded:annular_width 4, excluded in the .kicad_pro", self.out)
+        self.assertIn(f"{PCB}: 4 annular_width excluded in its .kicad_pro", self.out)
 
     def test_a_strict_count_at_the_report_ceiling_is_still_guarded(self):
         self.baseline({PCB: {"stale_exclusions": 199}, SCH: {}})
@@ -318,6 +318,22 @@ class MeasureTest(unittest.TestCase):
         self.stub({"violations": [same, dict(same)]})
         counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
         self.assertEqual(counts, {"excluded:lib_footprint_issues": 2, "stale_exclusions": 1, "unconnected": 0})
+
+    def test_markers_of_one_violation_on_two_layers_each_take_a_key(self):
+        self.project("b.kicad_pro", drc=[["starved_thermal|1|2|z|p|F.Cu", "One spoke by design"],
+                                         ["starved_thermal|1|2|z|p|B.Cu", "One spoke by design"]])
+        v = {"severity": "error", "type": "starved_thermal", "excluded": True, "items": [{"uuid": "z"}, {"uuid": "p"}]}
+        self.stub({"violations": [dict(v, description="Thermal relief connection to zone incomplete (layer F.Cu)"),
+                                  dict(v, description="Thermal relief connection to zone incomplete (layer B.Cu)")]})
+        counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+        self.assertEqual(counts, {"excluded:starved_thermal": 2, "unconnected": 0})
+
+    def test_two_types_excluded_on_one_item_each_take_a_key(self):
+        self.project("b.kicad_pro", drc=[["annular_width|1|2|a|0", "Peg hole"], ["padstack|1|2|a|0", "Peg hole"]])
+        self.stub({"violations": [{"severity": "error", "type": t, "excluded": True, "description": "x",
+                                   "items": [{"uuid": "a"}]} for t in ("annular_width", "padstack")]})
+        counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+        self.assertEqual(counts, {"excluded:annular_width": 1, "excluded:padstack": 1, "unconnected": 0})
 
     def test_any_erc_exclusion_is_refused_matched_or_not(self):
         self.project("s.kicad_pro", erc=[["power_pin_not_driven|1|2|a|0|/r|/r|", "Flag elsewhere"],

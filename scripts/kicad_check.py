@@ -118,8 +118,10 @@ def measure(key: str, path: Path) -> dict[str, int]:
             counts["erc_exclusions"] = len(recorded)
     else:
         # DRC drops a key that matches nothing. One key excludes every marker it matches,
-        # and those share a type, items and position: count each such marker once.
-        matched = {(v["type"], marker(v)) for v in excluded}
+        # and those are identical: count each such marker once. Markers of one violation
+        # on two layers take a key each, and differ only in the layer their description
+        # names.
+        matched = {(v["type"], items(v), v.get("description", "")) for v in excluded}
         if len(recorded) > len(matched):
             counts["stale_exclusions"] = len(recorded) - len(matched)
     unexplained = sum(1 for _, reason in recorded if not reason.strip())
@@ -128,10 +130,8 @@ def measure(key: str, path: Path) -> dict[str, int]:
     return dict(sorted(counts.items()))
 
 
-def marker(v: dict) -> tuple:
-    """A violation's items and their positions, which its exclusion key encodes."""
-    return tuple(sorted((i.get("uuid", ""), round(i.get("pos", {}).get("x", 0), 4),
-                         round(i.get("pos", {}).get("y", 0), 4)) for i in v.get("items", [])))
+def items(v: dict) -> tuple[str, ...]:
+    return tuple(sorted(i.get("uuid", "") for i in v.get("items", [])))
 
 
 def exclusions(check: str, path: Path) -> list[tuple[str, str]]:
@@ -220,7 +220,7 @@ def main(argv: list[str], root: Path = Path("."), run_one=measure, version=kicad
         found_problems, measured = check_project(key, baseline[key], lambda f=f, key=key: run_one(key, f))
         problems += found_problems
         new[key] = highest(measured)
-        notes += [f"{key}: {k} {n}, excluded in the .kicad_pro"
+        notes += [f"{key}: {n} {k.removeprefix('excluded:')} excluded in its .kicad_pro"
                   for k, n in new[key].items() if k.startswith("excluded:")]
         ceilinged = unguarded(key, baseline[key])
         for k in sorted((set(baseline[key]) | set(new[key])) - set(ceilinged)):

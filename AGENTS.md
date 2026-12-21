@@ -103,12 +103,19 @@ board stores.
 - A DRC violation that is not a defect is excluded where KiCad keeps exclusions, in the
   board's `.kicad_pro` (`board.design_settings.drc_exclusions`), as a `[key, reason]`
   pair: the reason says why it is not a defect. KiCad 10 writes each exclusion as such a
-  pair, its comment the reason. Written by hand, a key is
-  `<type>|<x nm>|<y nm>|<item uuid>|<other item uuid or 00000000-…>`, at the marker's
-  position. `kicad_check.py` counts an excluded violation as `excluded:<type>`, so the
-  exclusion shows in the baseline diff and in every run's output. It fails an exclusion
-  with no reason, or one that matches no violation (a key that is wrong or has gone
-  stale), whatever the baseline holds. Review an exclusion as you would the fix it
+  pair, its comment the reason. Written by hand, a key starts `<type>|<x nm>|<y nm>|`, the
+  marker's position (where KiCad draws it, on a pad for a pad's violation, not
+  necessarily any item's position in the JSON report), and goes on, per KiCad's
+  `pcb_marker.cpp`:
+  - most types: `<item uuid>|<other item uuid, or 00000000-0000-0000-0000-000000000000>`;
+  - `starved_thermal`: `<zone uuid>|<pad uuid>|<layer>`, one key per layer;
+  - `copper_sliver` and the generic types: `<item uuid>|<layer>`;
+  - `unconnected_items`: `<layer>|<marker type>|<item uuid>|<other item uuid>`.
+
+  `kicad_check.py` counts an excluded violation as `excluded:<type>`, so the
+  exclusion shows in the baseline diff and in the output of every run of a project the
+  baseline holds. It fails an exclusion with no reason, or one that matches no violation
+  (a key that is wrong, written by hand or gone stale), whatever the baseline holds. Review an exclusion as you would the fix it
   stands in for.
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
@@ -150,7 +157,7 @@ zero). `release.yml` refuses any other tag.
   one board has and the library should not carry takes a `protokit:` lib id, as the
   classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
-  The widgets, but conn-rca, still carry the libraries they were imported with (#2).
+  Every widget except conn-rca still carries the libraries it was imported with (#2).
 - Each board's project folder holds an `fp-lib-table` naming every library the board
   links to: KiCad-Master-Lib's through the submodule, relative to `${KIPRJMOD}`, and
   KiCad's own through `${KICAD10_FOOTPRINT_DIR}`. DRC then compares every copy with its
