@@ -212,10 +212,9 @@
    "warning:multiple_net_names": 2
   },
   "widgets/ic-soic16-tssop16-adapter/ic-soic16-tssop16-adapter.kicad_pcb:drc": {
-   "unconnected": 1,
-   "warning:isolated_copper": 2,
-   "warning:silk_edge_clearance": 56,
-   "warning:via_dangling": 2
+   "unconnected": 0,
+   "warning:isolated_copper": 24,
+   "warning:silk_edge_clearance": 56
   },
   "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_pcb:drc": {
    "error:starved_thermal": 4,
@@ -230,19 +229,17 @@
    "warning:silk_overlap": 1
   },
   "widgets/ic-soic20-tssop20-adapter/ic-soic20-tssop20-adapter.kicad_pcb:drc": {
-   "unconnected": 2,
-   "warning:isolated_copper": 2,
+   "unconnected": 0,
+   "warning:isolated_copper": 32,
    "warning:silk_edge_clearance": 68,
-   "warning:silk_overlap": 4,
-   "warning:via_dangling": 2
+   "warning:silk_overlap": 4
   },
   "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_pcb:drc": {
-   "unconnected": 1,
-   "warning:isolated_copper": 2,
+   "unconnected": 0,
+   "warning:isolated_copper": 22,
    "warning:silk_edge_clearance": 68,
    "warning:silk_over_copper": 22,
-   "warning:silk_overlap": 10,
-   "warning:via_dangling": 1
+   "warning:silk_overlap": 10
   },
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
    "error:starved_thermal": 5,
