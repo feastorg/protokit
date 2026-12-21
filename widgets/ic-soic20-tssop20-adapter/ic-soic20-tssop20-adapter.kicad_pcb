@@ -4268,6 +4268,7 @@
 		(uuid "ad2d7d3d-0bee-4c4e-b8eb-486d39adaf49")
 	)
 	(zone
+		(net "GND")
 		(layer "F.Cu")
 		(uuid "7a5556b3-7a54-4a24-bdc4-7670d1559032")
 		(hatch edge 0.5)
@@ -4865,6 +4866,7 @@
 		)
 	)
 	(zone
+		(net "GND")
 		(layer "B.Cu")
 		(uuid "3748accf-a3a2-4427-b95f-b46da148b0f2")
 		(hatch edge 0.5)
