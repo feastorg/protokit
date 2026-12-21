@@ -138,6 +138,26 @@ class GenerateTest(unittest.TestCase):
         self.run_main()
         self.assertFalse((d / "1x2" / "fp-lib-table").exists())
 
+    def test_drawn_tables_rewrites_only_the_drawn_boards_tables(self):
+        hand = self.item("hand", source="kicad")
+        (hand / "hand.kicad_pcb").write_text('(kicad_pcb\n\t(footprint "MountingHole:M2")\n)')
+        bare = self.item("bare", source="kicad")
+        (bare / "bare.kicad_pcb").write_text('(kicad_pcb\n\t(footprint "protokit:Logo")\n)')
+        (bare / "fp-lib-table").write_text("old")
+        fam = self.item("fam", '{"1x2": Board("fam_1x2")}')
+        (fam / "1x2").mkdir()
+        (fam / "1x2" / "fam_1x2.kicad_pcb").write_text('(kicad_pcb\n\t(footprint "KMLib_Proto:Hole")\n)')
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(generate.main(self.root, ["--drawn-tables"]), 0)
+        self.assertEqual((hand / "fp-lib-table").read_text(), generate.lib_table(hand / "hand.kicad_pcb", self.root))
+        self.assertFalse((bare / "fp-lib-table").exists())
+        self.assertFalse((fam / "1x2" / "fp-lib-table").exists())
+        self.assertEqual(out.getvalue(), "wrote boards/hand/fp-lib-table\n")
+
+    def test_an_unknown_argument_is_refused(self):
+        with self.assertRaisesRegex(SystemExit, "usage: generate.py \\[--drawn-tables\\], not --tables"):
+            generate.main(self.root, ["--tables"])
+
 
 class DrawnBoardTablesTest(unittest.TestCase):
     def test_each_drawn_board_has_the_table_of_the_libraries_it_links_to(self):
@@ -152,8 +172,8 @@ class DrawnBoardTablesTest(unittest.TestCase):
                     table = pcb.parent / "fp-lib-table"
                     want = generate.lib_table(pcb, root)
                     self.assertIsNotNone(want)
-                    self.assertTrue(table.is_file(), f"{table.relative_to(root)} is missing")
-                    self.assertEqual(table.read_text(), want)
+                    self.assertTrue(table.is_file(), f"{table.relative_to(root)} is missing: run `just lib-tables`")
+                    self.assertEqual(table.read_text(), want, "run `just lib-tables`")
 
 
 if __name__ == "__main__":

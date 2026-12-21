@@ -1,6 +1,7 @@
 """Write the board files of every item generated with pkidl.
 
     uv run python scripts/generate.py
+    uv run python scripts/generate.py --drawn-tables   # rewrite the drawn boards' fp-lib-tables
 
 An item whose item.yaml says `source: pkidl` holds a board.py that defines `boards`, each
 board by the folder it is written to, and <item>.kicad_pro, the design rules its boards
@@ -81,11 +82,33 @@ def generate(root: Path) -> list[Path]:
     return written
 
 
-def main(root: Path = Path(".")) -> int:
-    for p in generate(root):
+def drawn_tables(root: Path) -> list[Path]:
+    """Write the fp-lib-table of each drawn board, which is committed (lib_table)."""
+    items, errors = load(root)
+    if errors:
+        raise SystemExit("item.yaml errors; run `just check`:\n" + "\n".join(errors))
+    written = []
+    for d, item in items:
+        if item["kind"] != "board" or item.get("source") == "pkidl":
+            continue
+        for pcb in sorted(d.rglob("*.kicad_pcb")):
+            table = lib_table(pcb, root)
+            if table:
+                (pcb.parent / "fp-lib-table").write_text(table)
+                written.append(pcb.parent / "fp-lib-table")
+            else:
+                (pcb.parent / "fp-lib-table").unlink(missing_ok=True)
+    return written
+
+
+def main(root: Path = Path("."), argv: list[str] | None = None) -> int:
+    run = drawn_tables if argv == ["--drawn-tables"] else generate
+    if argv not in (None, [], ["--drawn-tables"]):
+        raise SystemExit(f"usage: generate.py [--drawn-tables], not {' '.join(argv)}")
+    for p in run(root):
         print(f"wrote {p.relative_to(root).as_posix()}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(argv=sys.argv[1:]))

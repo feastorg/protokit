@@ -139,8 +139,8 @@ zero). `release.yml` refuses any other tag.
   library (`lib_footprint_mismatch`), in CI too, whose KiCad has no global table. A
   `protokit:` one-off has no library and stays "not found". `just generate` writes it for a
   generated board; a drawn board commits it, and `tests/test_generate.py` holds it to
-  `generate.lib_table`: when a drawn board links to another library, rewrite its table
-  from that function.
+  `generate.lib_table`. When a drawn board links to another library, `just lib-tables`
+  rewrites the drawn boards' tables.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
