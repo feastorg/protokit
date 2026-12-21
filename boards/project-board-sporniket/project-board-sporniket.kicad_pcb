@@ -11075,8 +11075,20 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006af48643")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(zone_connect 1)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "36a1938b-3ab5-49da-8836-4a518895b73e")
+		)
 		(fp_line
 			(start -1.4 0.3)
 			(end -1.4 -0.3)
@@ -11207,6 +11219,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(J1-Pad1)")
 			(zone_connect 2)
+			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
 				(anchor rect)
@@ -11226,7 +11239,7 @@
 				)
 				(gr_poly
 					(pts
-						(xy 0 -0.75) (xy 0.5 -0.75) (xy 0.5 0.75) (xy 0 0.75)
+						(xy 0.5 0.75) (xy 0 0.75) (xy 0 -0.75) (xy 0.5 -0.75)
 					)
 					(width 0)
 					(fill yes)
@@ -11240,6 +11253,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(J3-Pad1)")
 			(zone_connect 2)
+			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
 				(anchor rect)
@@ -11259,7 +11273,7 @@
 				)
 				(gr_poly
 					(pts
-						(xy 0 -0.75) (xy -0.5 -0.75) (xy -0.5 0.75) (xy 0 0.75)
+						(xy 0 0.75) (xy -0.5 0.75) (xy -0.5 -0.75) (xy 0 -0.75)
 					)
 					(width 0)
 					(fill yes)
@@ -11322,8 +11336,20 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006b38cb5b")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(zone_connect 1)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "9e5b9617-f109-4a96-bdf5-7eea1fcc73cb")
+		)
 		(fp_line
 			(start -1.4 0.3)
 			(end -1.4 -0.3)
@@ -11454,6 +11480,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(J5-Pad1)")
 			(zone_connect 2)
+			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
 				(anchor rect)
@@ -11473,7 +11500,7 @@
 				)
 				(gr_poly
 					(pts
-						(xy 0 -0.75) (xy 0.5 -0.75) (xy 0.5 0.75) (xy 0 0.75)
+						(xy 0.5 0.75) (xy 0 0.75) (xy 0 -0.75) (xy 0.5 -0.75)
 					)
 					(width 0)
 					(fill yes)
@@ -11487,6 +11514,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(J7-Pad1)")
 			(zone_connect 2)
+			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
 				(anchor rect)
@@ -11506,7 +11534,7 @@
 				)
 				(gr_poly
 					(pts
-						(xy 0 -0.75) (xy -0.5 -0.75) (xy -0.5 0.75) (xy 0 0.75)
+						(xy 0 0.75) (xy -0.5 0.75) (xy -0.5 -0.75) (xy 0 -0.75)
 					)
 					(width 0)
 					(fill yes)

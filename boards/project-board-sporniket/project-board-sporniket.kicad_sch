@@ -29840,6 +29840,46 @@
 		)
 		(uuid "fff837ca-4e6a-4b93-aae4-df71eb9e5133")
 	)
+	(label "A[1..34]"
+		(at 33.02 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5dfdca8-9d2f-442e-94c9-4bc74659b4b1")
+	)
+	(label "B[1..34]"
+		(at 120.65 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a50d286-8647-4711-88c8-790f49115a5d")
+	)
+	(label "C[1..34]"
+		(at 33.02 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "03180d62-76f9-45e9-be6f-2b0c0bede976")
+	)
+	(label "D[1..34]"
+		(at 120.65 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9504eee7-bb43-4ec2-a7ff-f238aea57884")
+	)
 	(label "C28"
 		(at 35.56 226.06 180)
 		(effects
