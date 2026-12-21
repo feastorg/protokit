@@ -19,6 +19,10 @@ catalog:
 generate:
     uv run --locked python scripts/generate.py
 
+# Rewrite the drawn boards' fp-lib-table files from the libraries each board links to
+lib-tables:
+    uv run --locked python scripts/generate.py --drawn-tables
+
 # ERC and DRC every item against checks/kicad-baseline.json (needs kicad-cli; CI runs it in the pinned KiCad image)
 kicad: generate
     python3 scripts/kicad_check.py

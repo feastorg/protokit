@@ -25,8 +25,9 @@ lib/KiCad-Master-Lib
                     a submodule, pinned by commit: the footprints the boards link
                     to and the pkidl board files read
 scripts/            catalog.py validates every item.yaml and builds docs/catalog.md;
-                    generate.py writes the pkidl items' boards; kicad_check.py and
-                    build_outputs.py run ERC/DRC and build the fab outputs
+                    generate.py writes the pkidl items' boards and the boards'
+                    fp-lib-tables; kicad_check.py and build_outputs.py run ERC/DRC
+                    and build the fab outputs
 tests/              their tests
 ```
 
@@ -75,6 +76,7 @@ just check     # validate every item.yaml, check docs/catalog.md is current, run
                # (in uv's environment, with the lib/ submodule)
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
 just generate  # write the generated items' boards (needs uv and the lib/ submodule)
+just lib-tables  # rewrite the drawn boards' fp-lib-tables
 ```
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image
@@ -133,6 +135,14 @@ zero). `release.yml` refuses any other tag.
   classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
   The widgets still carry the libraries they were imported with (#2).
+- Each board's project folder holds an `fp-lib-table` naming every library the board
+  links to: KiCad-Master-Lib's through the submodule, relative to `${KIPRJMOD}`, and
+  KiCad's own through `${KICAD10_FOOTPRINT_DIR}`. DRC then compares every copy with its
+  library (`lib_footprint_mismatch`), in CI too, whose KiCad has no global table. A
+  `protokit:` one-off has no library and stays "not found". `just generate` writes it for a
+  generated board; a drawn board commits it, and `tests/test_generate.py` holds it to
+  `generate.lib_table`. When a drawn board links to another library, `just lib-tables`
+  rewrites the drawn boards' tables.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the
