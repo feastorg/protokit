@@ -1,4 +1,4 @@
-"""Write the board files of every item generated with pkidl.
+"""Write the board files of every item generated with pkidl, and the boards' fp-lib-tables.
 
     uv run python scripts/generate.py
     uv run python scripts/generate.py --drawn-tables   # rewrite the drawn boards' fp-lib-tables

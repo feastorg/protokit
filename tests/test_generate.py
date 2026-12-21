@@ -144,6 +144,12 @@ class GenerateTest(unittest.TestCase):
         bare = self.item("bare", source="kicad")
         (bare / "bare.kicad_pcb").write_text('(kicad_pcb\n\t(footprint "protokit:Logo")\n)')
         (bare / "fp-lib-table").write_text("old")
+        widget = self.root / "widgets" / "wid"
+        widget.mkdir(parents=True)
+        (widget / "item.yaml").write_text(ITEM.format(name="wid", source="kicad").replace("kind: board", "kind: widget"))
+        (widget / "wid.kicad_pro").write_text("{}")
+        (widget / "wid.kicad_pcb").write_text('(kicad_pcb\n\t(footprint "wid:Pad")\n)')
+        (widget / "fp-lib-table").write_text("the widget's own")
         fam = self.item("fam", '{"1x2": Board("fam_1x2")}')
         (fam / "1x2").mkdir()
         (fam / "1x2" / "fam_1x2.kicad_pcb").write_text('(kicad_pcb\n\t(footprint "KMLib_Proto:Hole")\n)')
@@ -152,6 +158,7 @@ class GenerateTest(unittest.TestCase):
         self.assertEqual((hand / "fp-lib-table").read_text(), generate.lib_table(hand / "hand.kicad_pcb", self.root))
         self.assertFalse((bare / "fp-lib-table").exists())
         self.assertFalse((fam / "1x2" / "fp-lib-table").exists())
+        self.assertEqual((widget / "fp-lib-table").read_text(), "the widget's own")
         self.assertEqual(out.getvalue(), "wrote boards/hand/fp-lib-table\n")
 
     def test_an_unknown_argument_is_refused(self):

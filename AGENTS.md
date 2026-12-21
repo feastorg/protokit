@@ -25,8 +25,9 @@ lib/KiCad-Master-Lib
                     a submodule, pinned by commit: the footprints the boards link
                     to and the pkidl board files read
 scripts/            catalog.py validates every item.yaml and builds docs/catalog.md;
-                    generate.py writes the pkidl items' boards; kicad_check.py and
-                    build_outputs.py run ERC/DRC and build the fab outputs
+                    generate.py writes the pkidl items' boards and the boards'
+                    fp-lib-tables; kicad_check.py and build_outputs.py run ERC/DRC
+                    and build the fab outputs
 tests/              their tests
 ```
 
@@ -75,6 +76,7 @@ just check     # validate every item.yaml, check docs/catalog.md is current, run
                # (in uv's environment, with the lib/ submodule)
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
 just generate  # write the generated items' boards (needs uv and the lib/ submodule)
+just lib-tables  # rewrite the drawn boards' fp-lib-tables
 ```
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image
