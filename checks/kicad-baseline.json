@@ -73,11 +73,8 @@
   },
   "boards/project-board-altbier/project-board-altbier.kicad_pcb:drc": {
    "error:courtyards_overlap": 199,
-   "error:solder_mask_bridge": 208,
-   "unconnected": 0,
-   "warning:lib_footprint_mismatch": 3,
-   "warning:silk_overlap": 1,
-   "warning:text_height": 11
+   "error:solder_mask_bridge": 200,
+   "unconnected": 0
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_pcb:drc": {
    "error:clearance": 72,
