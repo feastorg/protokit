@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "conn-rca")(type "KiCad")(uri "${KIPRJMOD}/conn-rca.pretty")(options "")(descr "The RCJ-041 jack, drawn from its datasheet"))
+	(lib (name "Connector_PinHeader_2.54mm")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Connector_PinHeader_2.54mm.pretty")(options "")(descr "KiCad's own library"))
+)
