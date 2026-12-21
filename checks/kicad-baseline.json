@@ -230,11 +230,13 @@
   },
   "widgets/ic-soic20-tssop20-adapter/ic-soic20-tssop20-adapter.kicad_pcb:drc": {
    "unconnected": 0,
+   "warning:isolated_copper": 32,
    "warning:silk_edge_clearance": 68,
    "warning:silk_overlap": 4
   },
   "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_pcb:drc": {
    "unconnected": 0,
+   "warning:isolated_copper": 22,
    "warning:silk_edge_clearance": 68,
    "warning:silk_over_copper": 22,
    "warning:silk_overlap": 10
