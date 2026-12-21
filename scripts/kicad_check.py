@@ -16,11 +16,12 @@ the KiCad version it was measured with and the counts each project is allowed:
   guarded: every run lists such types. A guarded count may not reach its ceiling.
 - KiCad's counts depend on its version, so a kicad-cli of another version than the
   baseline's is refused.
-- A violation that is not a defect is excluded in the project's .kicad_pro, with its
-  reason as the exclusion's comment (drc_exclusions or erc_exclusions). It is counted as
-  `excluded:<type>`, not under its severity, so excluding something changes the baseline
-  and every run lists it. An exclusion without a reason (`unexplained_exclusions`), or
-  one that matches no violation (`stale_exclusions`), fails whatever the baseline says.
+- A DRC violation that is not a defect is excluded in the project's .kicad_pro, with its
+  reason as the exclusion's comment (drc_exclusions). It is counted as `excluded:<type>`,
+  not under its severity, so excluding something changes the baseline and every run
+  lists it. An exclusion without a reason (`unexplained_exclusions`), one that matches no
+  violation (`stale_exclusions`) and any ERC exclusion (`erc_exclusions`, which the
+  report cannot tell from a stale one) fail whatever the baseline says.
 
 A project the baseline lacks is measured three times and fails the check. Every run
 writes build/kicad-baseline.new.json: the baseline as this run measured it, each project
@@ -51,7 +52,7 @@ RUNS = 3
 CEILING = 199
 CEILINGS = {"error:clearance": 499}
 # Counts that fail above 0, whatever the baseline holds.
-STRICT = ("stale_exclusions", "unexplained_exclusions")
+STRICT = ("erc_exclusions", "stale_exclusions", "unexplained_exclusions")
 TIMEOUT = 600  # seconds for one kicad-cli run
 
 
@@ -83,8 +84,7 @@ def kicad_version() -> str:
 
 def measure(key: str, path: Path) -> dict[str, int]:
     """One ERC or DRC run of *path*: its violations counted by "severity:type", the ones its
-    project excludes by "excluded:type", and its exclusions that match nothing or give no
-    reason (STRICT)."""
+    project excludes by "excluded:type", and the exclusions that STRICT refuses."""
     check = key.rsplit(":", 1)[1]
     with tempfile.TemporaryDirectory() as t:
         report = Path(t) / "report.json"
@@ -104,25 +104,34 @@ def measure(key: str, path: Path) -> dict[str, int]:
     if check == "drc":
         violations += [dict(v, type="unconnected_items") for v in data.get("unconnected_items", [])]
     live = [v for v in violations if not v.get("excluded")]
-    # ERC also lists an exclusion that matches nothing, as excluded, beside the live
-    # violation it was meant for; DRC drops it.
-    shadowed = {(v["type"], items(v)) for v in live}
-    excluded = [v for v in violations if v.get("excluded") and (v["type"], items(v)) not in shadowed]
+    excluded = [v for v in violations if v.get("excluded")]
     counts = Counter(f"{v['severity']}:{v['type']}" for v in live if v["type"] != "unconnected_items")
     counts.update(f"excluded:{v['type']}" for v in excluded)
     if check == "drc":
         counts["unconnected"] = sum(1 for v in live if v["type"] == "unconnected_items")
     recorded = exclusions(check, path)
-    if len(recorded) > len(excluded):
-        counts["stale_exclusions"] = len(recorded) - len(excluded)
+    if check == "erc":
+        # ERC lists every recorded exclusion as excluded, whether it matches a violation or
+        # not, so the report cannot show a stale one. ERC errors are fixed in the schematic
+        # (a no-connect flag, a power flag) instead.
+        if recorded:
+            counts["erc_exclusions"] = len(recorded)
+    else:
+        # DRC drops a key that matches nothing. One key excludes every marker it matches,
+        # and those share a type, items and position: count each such marker once.
+        matched = {(v["type"], marker(v)) for v in excluded}
+        if len(recorded) > len(matched):
+            counts["stale_exclusions"] = len(recorded) - len(matched)
     unexplained = sum(1 for _, reason in recorded if not reason.strip())
     if unexplained:
         counts["unexplained_exclusions"] = unexplained
     return dict(sorted(counts.items()))
 
 
-def items(v: dict) -> tuple[str, ...]:
-    return tuple(sorted(i.get("uuid", "") for i in v.get("items", [])))
+def marker(v: dict) -> tuple:
+    """A violation's items and their positions, which its exclusion key encodes."""
+    return tuple(sorted((i.get("uuid", ""), round(i.get("pos", {}).get("x", 0), 4),
+                         round(i.get("pos", {}).get("y", 0), 4)) for i in v.get("items", [])))
 
 
 def exclusions(check: str, path: Path) -> list[tuple[str, str]]:
@@ -206,11 +215,12 @@ def main(argv: list[str], root: Path = Path("."), run_one=measure, version=kicad
             new[key] = highest([run_one(key, f) for _ in range(RUNS)])
             if not args.write:
                 problems.append(f"{key}: not in the baseline; measured into {NEW_BASELINE}")
+            problems += [f"{key}: {k} is {new[key][k]}, and allows 0" for k in STRICT if new[key].get(k)]
             continue
         found_problems, measured = check_project(key, baseline[key], lambda f=f, key=key: run_one(key, f))
         problems += found_problems
         new[key] = highest(measured)
-        notes += [f"{key}: {k} {n}, each with its reason in the .kicad_pro"
+        notes += [f"{key}: {k} {n}, excluded in the .kicad_pro"
                   for k, n in new[key].items() if k.startswith("excluded:")]
         ceilinged = unguarded(key, baseline[key])
         for k in sorted((set(baseline[key]) | set(new[key])) - set(ceilinged)):
