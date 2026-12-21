@@ -55,6 +55,19 @@ class KicadCheckTest(unittest.TestCase):
 
     # Projects
 
+    def test_a_stale_or_unexplained_exclusion_fails_whatever_the_baseline_holds(self):
+        for k in ("stale_exclusions", "unexplained_exclusions"):
+            with self.subTest(k=k):
+                self.baseline({PCB: {k: 5}, SCH: {}})
+                code, err = self.run_main(Runner({PCB: [{k: 1}], SCH: [{}]}))
+                self.assertEqual(code, 1)
+                self.assertIn(f"{k} is 1 in every one of 3 runs, the baseline has 5 and allows 0", err)
+
+    def test_every_run_lists_the_excluded_types(self):
+        self.baseline({PCB: {"excluded:annular_width": 4}, SCH: {}})
+        self.assertEqual(self.run_main(Runner({PCB: [{"excluded:annular_width": 4}], SCH: [{}]})), (0, ""))
+        self.assertIn(f"{PCB}: excluded:annular_width 4, each with its reason in the .kicad_pro", self.out)
+
     def test_projects_are_every_board_and_schematic(self):
         self.assertEqual(sorted(kicad_check.projects(self.root)), [PCB, SCH])
 
@@ -257,6 +270,46 @@ class MeasureTest(unittest.TestCase):
         self.assertEqual(counts, {"warning:pin_not_driven": 2})
         self.assertEqual(self.argv()[0][:2], ["sch", "erc"])
         self.assertIn("--severity-all", self.argv()[0])
+
+    def project(self, name, drc=None, erc=None):
+        data = {"board": {"design_settings": {"drc_exclusions": drc or []}}, "erc": {"erc_exclusions": erc or []}}
+        (self.dir / name).write_text(json.dumps(data))
+
+    def test_an_excluded_violation_is_counted_as_excluded_not_by_severity(self):
+        self.project("b.kicad_pro", drc=[["annular_width|1|2|a|0", "Peg hole, not a pad"]])
+        self.stub({"violations": [{"severity": "error", "type": "annular_width", "excluded": True,
+                                   "comment": "Peg hole, not a pad", "items": [{"uuid": "a"}]},
+                                  {"severity": "error", "type": "annular_width", "items": [{"uuid": "b"}]}]})
+        counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+        self.assertEqual(counts, {"error:annular_width": 1, "excluded:annular_width": 1, "unconnected": 0})
+
+    def test_an_excluded_unconnected_item_is_not_counted_as_unconnected(self):
+        self.project("b.kicad_pro", drc=[["unconnected_items|1|2|F.Cu|0|a|b", "Joined by a wire"]])
+        self.stub({"violations": [], "unconnected_items": [{"excluded": True, "items": [{"uuid": "a"}, {"uuid": "b"}]},
+                                                           {"items": [{"uuid": "c"}, {"uuid": "d"}]}]})
+        counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+        self.assertEqual(counts, {"excluded:unconnected_items": 1, "unconnected": 1})
+
+    def test_a_drc_exclusion_that_matches_nothing_is_stale(self):
+        self.project("b.kicad_pro", drc=[["annular_width|1|2|a|0", "Peg hole"], ["annular_width|9|9|z|0", "Gone"]])
+        self.stub({"violations": [{"severity": "error", "type": "annular_width", "excluded": True,
+                                   "items": [{"uuid": "a"}]}]})
+        counts = kicad_check.measure("b.kicad_pcb:drc", self.dir / "b.kicad_pcb")
+        self.assertEqual(counts, {"excluded:annular_width": 1, "stale_exclusions": 1, "unconnected": 0})
+
+    def test_an_erc_exclusion_listed_beside_its_live_violation_is_stale(self):
+        self.project("s.kicad_pro", erc=[["power_pin_not_driven|1|2|a|0|||", "Flag elsewhere"]])
+        live = {"severity": "error", "type": "power_pin_not_driven", "items": [{"uuid": "a"}]}
+        self.stub({"sheets": [{"violations": [live, dict(live, excluded=True, comment="Flag elsewhere")]}]})
+        counts = kicad_check.measure("s.kicad_sch:erc", self.dir / "s.kicad_sch")
+        self.assertEqual(counts, {"error:power_pin_not_driven": 1, "stale_exclusions": 1})
+
+    def test_an_exclusion_without_a_reason_is_unexplained(self):
+        self.project("s.kicad_pro", erc=["pin_not_connected|1|2|a|0|||", ["pin_not_connected|1|2|b|0|||", " "]])
+        v = {"severity": "error", "type": "pin_not_connected", "excluded": True}
+        self.stub({"sheets": [{"violations": [dict(v, items=[{"uuid": "a"}]), dict(v, items=[{"uuid": "b"}])]}]})
+        counts = kicad_check.measure("s.kicad_sch:erc", self.dir / "s.kicad_sch")
+        self.assertEqual(counts, {"excluded:pin_not_connected": 2, "unexplained_exclusions": 2})
 
     def test_kicad_cli_failing_is_an_error(self):
         self.stub(None, code=2)

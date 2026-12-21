@@ -100,6 +100,17 @@ board stores.
   and a baseline lowered by drift fails later runs. Read the JSON diff before
   committing, too: a guarded DRC count that reaches its ceiling (199, or 499 for
   clearance) stops being guarded once committed.
+- A violation that is not a defect is excluded where KiCad keeps exclusions, in the
+  project's `.kicad_pro` (`board.design_settings.drc_exclusions`, `erc.erc_exclusions`),
+  as a `[key, reason]` pair: the reason says why it is not a defect. KiCad 10 writes
+  each exclusion as such a pair, its comment the reason. Written by hand, a DRC key is
+  `<type>|<x nm>|<y nm>|<item uuid>|<other item uuid or 00000000-…>`, at the marker's
+  position. An ERC key adds three sheet paths, `…|<sheet path>|<item's sheet path>|`,
+  with positions in 100 nm units: the root sheet's path is in the ERC report.
+  `kicad_check.py` counts an excluded violation as `excluded:<type>`, so the exclusion
+  shows in the baseline diff and in every run's output. It fails an exclusion with no
+  reason, or one that matches no violation (a key that is wrong or has gone stale),
+  whatever the baseline holds. Review an exclusion as you would the fix it stands in for.
 
 ## Releases
 
