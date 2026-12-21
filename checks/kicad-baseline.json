@@ -92,15 +92,13 @@
   "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
    "error:annular_width": 2,
    "error:clearance": 209,
-   "error:solder_mask_bridge": 202,
+   "error:solder_mask_bridge": 201,
    "unconnected": 0,
-   "warning:lib_footprint_mismatch": 12,
    "warning:padstack": 2,
    "warning:silk_edge_clearance": 5,
    "warning:silk_over_copper": 199,
    "warning:silk_overlap": 44,
-   "warning:text_height": 1,
-   "warning:track_dangling": 11
+   "warning:text_height": 1
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
    "unconnected": 0,
