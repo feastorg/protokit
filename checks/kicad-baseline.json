@@ -129,60 +129,35 @@
   },
   "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_sch:erc": {},
   "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_pcb:drc": {
-   "error:starved_thermal": 1,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 16,
-   "warning:silk_over_copper": 5,
-   "warning:silk_overlap": 11,
-   "warning:text_height": 8,
-   "warning:text_thickness": 6
+   "warning:silk_edge_clearance": 6,
+   "warning:silk_over_copper": 4,
+   "warning:silk_overlap": 2
   },
-  "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_sch:erc": {
-   "error:pin_not_connected": 2,
-   "error:power_pin_not_driven": 1
-  },
+  "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_sch:erc": {},
   "widgets/conn-usb-b-micro/conn-usb-b-micro.kicad_pcb:drc": {
-   "error:clearance": 4,
-   "error:solder_mask_bridge": 10,
-   "unconnected": 0,
-   "warning:lib_footprint_issues": 1,
-   "warning:silk_edge_clearance": 3,
-   "warning:silk_over_copper": 8,
-   "warning:silk_overlap": 4
+   "unconnected": 0
   },
+  "widgets/conn-usb-b-micro/conn-usb-b-micro.kicad_sch:erc": {},
   "widgets/conn-usb-b-mini/conn-usb-b-mini.kicad_pcb:drc": {
-   "error:solder_mask_bridge": 10,
    "unconnected": 0,
-   "warning:lib_footprint_issues": 1,
-   "warning:silk_edge_clearance": 3,
-   "warning:silk_over_copper": 8,
-   "warning:silk_overlap": 4
+   "warning:silk_edge_clearance": 2
   },
+  "widgets/conn-usb-b-mini/conn-usb-b-mini.kicad_sch:erc": {},
   "widgets/conn-usb-b/conn-usb-b.kicad_pcb:drc": {
-   "error:solder_mask_bridge": 10,
    "unconnected": 0,
-   "warning:lib_footprint_issues": 1,
    "warning:silk_edge_clearance": 2,
    "warning:silk_over_copper": 4
   },
+  "widgets/conn-usb-b/conn-usb-b.kicad_sch:erc": {},
   "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_pcb:drc": {
-   "error:hole_clearance": 8,
-   "error:starved_thermal": 3,
+   "excluded:starved_thermal": 2,
    "unconnected": 0,
-   "warning:nonmirrored_text_on_back_layer": 1,
-   "warning:silk_edge_clearance": 14,
+   "warning:silk_edge_clearance": 5,
    "warning:silk_over_copper": 9,
-   "warning:silk_overlap": 1,
-   "warning:text_height": 2,
-   "warning:text_thickness": 2,
-   "warning:track_dangling": 5
+   "warning:silk_overlap": 2
   },
-  "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:footprint_link_issues": 1,
-   "warning:isolated_pin_label": 2,
-   "warning:multiple_net_names": 2
-  },
+  "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {},
   "widgets/ic-soic16-tssop16-adapter/ic-soic16-tssop16-adapter.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:isolated_copper": 24,
