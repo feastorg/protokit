@@ -1,1 +1,21 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked. The rail header
+# J2 sits on the back, its plastic body under the board, beside the 0805 parts R1 and C1
+# there: R1's body ends 0.16 mm from J2's (its pads 0.085 mm), C1's 0.59 mm. Their
+# courtyards overlap by 0.675 and 0.623 mm. The rule names the pairs by reference; every
+# other pair keeps the board's courtyard check.
+(rule "J2 with R1 and C1"
+	(severity ignore)
+	(condition "(A.Reference == 'J2' && B.Reference == 'R1') || (A.Reference == 'R1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'C1') || (A.Reference == 'C1' && B.Reference == 'J2')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# J2 pad 2 (RAIL2) joins the B.Cu RAIL2 pour with at least two spokes. On F.Cu, SW1's pads
+# and the tracks around it fence the pour into an island that only this pad ties to RAIL2,
+# so its spokes there reach that island and none the main pour. KiCad reports that at a
+# spoke, not at the pad, so no exclusion key can be derived; this rule asks for no spoke on
+# F.Cu for this pad alone, and every other pad keeps the board's two.
+(rule "J2 pad 2 on F.Cu: island"
+	(layer "F.Cu")
+	(condition "A.memberOfFootprint('J2') && A.Pad_Number == '2'")
+	(constraint min_resolved_spokes 0))

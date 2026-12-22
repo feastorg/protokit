@@ -1,4 +1,8 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "single_button-dual_LED")(type "KiCad")(uri "$(KIPRJMOD)/input-button-led-smd.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "Button_Switch_THT")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Button_Switch_THT.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "Capacitor_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_SMD.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "KMLib_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_Connectors.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "LED_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/LED_SMD.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "Resistor_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Resistor_SMD.pretty")(options "")(descr "KiCad's own library"))
 )

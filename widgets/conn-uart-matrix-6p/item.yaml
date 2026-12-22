@@ -1,6 +1,6 @@
 name: conn-uart-matrix-6p
 kind: widget
-summary: "UART matrix: re-routes an FTDI-style 6-pin header (DTR, RX, TX, VCC, CTS, GND) with solder jumpers"
+summary: "UART matrix: re-routes an FTDI-style 6-pin header (DTR, TX, RX, VCC, CTS, GND) with solder jumpers"
 source: kicad
 origin:
   - author: stefan-lochbrunner

@@ -2,10 +2,49 @@
 
 ## info
 
+Based on @stefan-lochbrunner's https://github.com/stefan-lochbrunner/breadboard-widgets
+
 Small board that incorporates a button and pull-resistor. Can be plugged into power rails. Depending on which side of a breadboard it is plugged in, acts as pull-up or pull-down. Optional footprints for low-pass filter for debouncing.
 
 has additional over complicated LED breakout to utilize board space. Also added arrow to indicate pull direction.
 
+## pinout
+
+| Pin | Net | Connects to |
+|---|---|---|
+| J4 (OUTER) | OUTER | R1 (pull resistor) and C2 to BTN |
+| J5 (INNER) | INNER | one side of SW1; R4 to LED4's cathode |
+| J3 (INNER2) | INNER2 | R3 to LED3's cathode |
+| J1 (SIG1) | SIG1 | BTN through R2; LED3's anode |
+| J2 (SIG2) | SIG2 | LED4's anode |
+
+BTN is the other side of SW1. R1 is 10 kOhm; R2 (1 kOhm) and C2 (100 nF) are the optional
+debounce filter: fit R2 as 0 Ohm and leave C2 off for none. LED3 lights from SIG1 to INNER2,
+LED4 from SIG2 to INNER, each through 1 kOhm (R3, R4).
+
+SW1 is an Omron B3F-1000 on KiCad's `Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x`.
+Omron's B3F catalogue (A070-E1-08) joins terminals 1-2 and 3-4 inside the switch, 6.5 mm
+apart, and switches between the pairs, 4.5 mm apart: footprint pads `1` and `2`, one
+`Switch:SW_Push` pin each. The catalogue asks for 1.0 mm holes, which the footprint drills.
+The LEDs are Lite-On LTST-C171KRKT (datasheet spec DS22-2000-109, rev. I, which the link
+below serves although its path names DS22-2000-073); KiCad numbers the cathode pin 1.
+
+The pins are 1x01 headers on the back, their plastic under the board where a breadboard
+header has it (the upstream board drew them on the front), on KiCad-Master-Lib's
+`PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm`, whose round 1.4 mm pads keep at least 0.5575 mm
+from the board's rounded corner.
+
+The B3F has no stand-off: Omron's drawing seats its body on the board. J3 and J5 come up
+under it, and J4's solder ring reaches 0.36 mm under its edge, so solder the five pins
+first, trim them flush on top and keep the fillets flat, then fit SW1.
+
+As the upstream board drew it, R3 and R4 sit under SW1's body, where an 0805 part has no
+room. DRC reports them (`courtyards_overlap`); the layout needs them moved (#55).
+
 ## parts dump
 
--
+- 1 × [Omron B3F-1000](https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf), 6 x 6 mm tactile switch
+- 2 × [Lite-On LTST-C171KRKT](https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C171KRKT.pdf), red 0805 LED
+- 4 × 0805 resistor: 10 kOhm (R1), 1 kOhm (R2, R3, R4)
+- 1 × 0805 capacitor, 100 nF (C2, optional)
+- 5 × 1x01 2.54 mm pin header

@@ -1,1 +1,38 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards allow. Each rule names one pair of
+# footprints, by reference, whose courtyards overlap while the parts themselves fit;
+# every other pair keeps the board's courtyard check. R3 and R4 sit under SW1's body and
+# are left to DRC: they do not fit (README).
+
+# The breadboard pins are single headers on the back, their plastic under the board.
+# Two pins 2.54 mm apart have bodies that abut, as those of a longer header do; their
+# courtyards overlap by 1.0 mm.
+# body gap: 0mm
+(rule "J1-J5: abutting pin headers"
+	(severity ignore)
+	(condition "(A.Reference == 'J1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'J1') || (A.Reference == 'J3' && B.Reference == 'J4') || (A.Reference == 'J4' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'J5') || (A.Reference == 'J5' && B.Reference == 'J3') || (A.Reference == 'J4' && B.Reference == 'J5') || (A.Reference == 'J5' && B.Reference == 'J4')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# R2's 0805 body ends 0.59 mm from J1's header body and 0.87 mm from J2's; the
+# courtyards overlap by 0.59 and 0.18 mm.
+(rule "J1 and J2 with R2"
+	(severity ignore)
+	(condition "(A.Reference == 'J1' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'J1') || (A.Reference == 'J2' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'J2')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# R1's 0805 body ends 0.08 mm from the bodies of J3 and J5 (its pads 0.005 mm), C2's 0.13 mm
+# from J3's (its pads 0.03 mm); the courtyards overlap by 0.745 and 0.725 mm. The BTN
+# track beside R1 leaves no room to move it further.
+(rule "J3 and J5 with R1 and C2"
+	(severity ignore)
+	(condition "(A.Reference == 'J3' && B.Reference == 'R1') || (A.Reference == 'R1' && B.Reference == 'J3') || (A.Reference == 'J5' && B.Reference == 'R1') || (A.Reference == 'R1' && B.Reference == 'J5') || (A.Reference == 'J3' && B.Reference == 'C2') || (A.Reference == 'C2' && B.Reference == 'J3')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# LED3 and LED4 sit beside SW1's left pins, their bodies 1.32 mm from the switch body;
+# the courtyards overlap by 0.379 mm around the switch's pads.
+(rule "SW1 with LED3 and LED4"
+	(severity ignore)
+	(condition "(A.Reference == 'SW1' && B.Reference == 'LED3') || (A.Reference == 'LED3' && B.Reference == 'SW1') || (A.Reference == 'SW1' && B.Reference == 'LED4') || (A.Reference == 'LED4' && B.Reference == 'SW1')")
+	(constraint courtyard_clearance (min 0mm)))

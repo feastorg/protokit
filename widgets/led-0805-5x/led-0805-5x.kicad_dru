@@ -1,1 +1,12 @@
 (version 1)
+
+# The four break lines (BL1-BL4) between the five LED strips run 1.27 mm from each LED's
+# centre, where the upstream board drilled its mouse bites. Their 0.5 mm holes clear each
+# LED's pads by 0.32 mm and its body by 0.42 mm, but the courtyards overlap by 0.03 mm.
+# The rule names each break line and the two LEDs beside it by reference; every other pair
+# keeps the board's courtyard check, and DRC's hole clearance still holds the holes to the
+# copper.
+(rule "break lines beside the LEDs"
+	(severity ignore)
+	(condition "(A.Reference == 'BL1' && (B.Reference == 'LED1' || B.Reference == 'LED2')) || (B.Reference == 'BL1' && (A.Reference == 'LED1' || A.Reference == 'LED2')) || (A.Reference == 'BL2' && (B.Reference == 'LED2' || B.Reference == 'LED3')) || (B.Reference == 'BL2' && (A.Reference == 'LED2' || A.Reference == 'LED3')) || (A.Reference == 'BL3' && (B.Reference == 'LED3' || B.Reference == 'LED4')) || (B.Reference == 'BL3' && (A.Reference == 'LED3' || A.Reference == 'LED4')) || (A.Reference == 'BL4' && (B.Reference == 'LED4' || B.Reference == 'LED5')) || (B.Reference == 'BL4' && (A.Reference == 'LED4' || A.Reference == 'LED5'))")
+	(constraint courtyard_clearance (min 0mm)))
