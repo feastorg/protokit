@@ -14,7 +14,7 @@ A Microchip MCP16252 synchronous boost converter: 0.82 V start-up, input below t
 |---|---|---|---|
 | J1 (IN, back) | 1 (square pad) | VIN | input supply: U1 VIN, L1, C1 4.7 µF, R1 |
 | J1 (IN, back) | 2 | GND | ground |
-| J3 (PWR, back) | 3 (the `+` mark) | VOUT | output: U1 VOUT, C2 and C3 10 µF, R2 |
+| J3 (PWR, back) | 3 (the `+` mark) | VOUT | output: U1 VOUT, C2 and C3 22 µF, R2 |
 | J3 (PWR, back) | 2 | GND | ground |
 | J3 (PWR, back) | 1, 4 | none | hold the board only |
 | J2 (EN, front) | 1 | EN | U1 EN; R1 1 MΩ pulls it to VIN |
@@ -33,13 +33,16 @@ Output voltage (datasheet Equation 5-1, VOUT = VFB × (1 + RTOP / RBOT), VFB 1.2
 runs the converter; pulled low through J2 (below 20 % of VIN) it shuts down, and the
 MCP16252 then passes VIN to VOUT.
 
-C2 and C3 are two 10 µF output capacitors: the datasheet asks for at least 20 µF "while
-the output drives load steps between heavy load levels" (section 5.4); C3 is on the back.
-For 5 V out choose parts rated 10 V or more, X5R or X7R, whose capacitance holds up at 5 V.
+C2 and C3 are the output capacitors, C3 on the back: the datasheet asks for at least
+20 µF "while the output drives load steps between heavy load levels" (section 5.4), and
+allows 10 to 47 µF (Table 5-1). Two 10 µF 0805 ceramics would not do: at 5 V DC bias an
+0805 X5R part keeps well under its rated value, so the pair would fall below 20 µF. Fit
+22 µF 0805 parts rated 10 V or more, X5R or X7R, and check the part's DC-bias curve: the
+two must keep 20 µF at the output voltage and stay under 47 µF.
 
 L1 is 4.7 µH (the datasheet recommends 4.7 µH, 2.2-6.8 µH) on KiCad's
-`Inductor_SMD:L_1008_2520Metric`, a 2.5 x 2.0 mm land. Choose one rated above the
-converter's 650 mA typical peak input current. None of the datasheet's Table 5-2 inductors
+`Inductor_SMD:L_1008_2520Metric`, a 2.5 x 2.0 mm land. Choose one whose saturation
+current is at least 0.8 A, above the converter's 650 mA typical peak input current. None of the datasheet's Table 5-2 inductors
 is 2.5 x 2.0 mm; its smallest, Coilcraft's XPL2010 (1.9 x 2.0 mm, 0.75 A), needs its land
 checked against this one before use.
 
@@ -53,6 +56,6 @@ underneath, since in the column of J3's GND pin a pin end would reach the rail.
 
 - U1: Microchip [MCP16252T-I/CH](https://ww1.microchip.com/downloads/en/DeviceDoc/20005173B.pdf), SOT-23-6
 - L1: 4.7 µH, 2520 (1008) power inductor
-- C1: 4.7 µF 0805; C2, C3: 10 µF 0805
+- C1: 4.7 µF 0805; C2, C3: 22 µF 0805, 10 V or more
 - R1: 1 MΩ, R2: 1.4 MΩ, R3: 1.69 MΩ, R4: 1 MΩ, all 0603
 - J1: 1x02, J2: 1x01 (round pad), JP1: 1x02 with a jumper, J3: 2x02, 2.54 mm pin headers

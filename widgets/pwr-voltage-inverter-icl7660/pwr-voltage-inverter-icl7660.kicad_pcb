@@ -1888,48 +1888,46 @@
 		)
 	)
 	(footprint "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(uuid "94d445ed-9eab-53c4-8cb3-38066e21abdd")
-		(at 153.3 107.31)
+		(at 150.3 107.4 180)
 		(descr "Tantalum Capacitor SMD Kemet-A (3216-18 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C4"
-			(at 0 1.75)
-			(layer "B.SilkS")
+			(at 0 -1.75)
+			(hide yes)
+			(layer "F.SilkS")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 -1.75)
-			(layer "B.Fab")
+			(at 0 1.75)
+			(layer "F.Fab")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0)
-			(layer "B.SilkS")
+			(layer "F.SilkS")
 			(hide yes)
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
-			(layer "B.Fab")
+			(layer "F.Fab")
 			(hide yes)
 			(uuid "fdeda676-51de-554f-a220-11856e5486ae")
 			(effects
@@ -1937,12 +1935,11 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property "Description" "Polarized capacitor"
 			(at 0 0 0)
-			(layer "B.Fab")
+			(layer "F.Fab")
 			(hide yes)
 			(uuid "b335b472-f70c-5f69-b6e7-0b169b740923")
 			(effects
@@ -1950,7 +1947,6 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(path "/4d25910c-f93c-5046-ab7f-54daa4975dd4")
@@ -1959,110 +1955,109 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.32 0.955)
-			(end -2.32 -0.955)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-		)
-		(fp_line
 			(start -2.32 -0.955)
-			(end 1.6 -0.955)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-		)
-		(fp_line
-			(start 1.6 0.955)
 			(end -2.32 0.955)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "F.SilkS")
+		)
+		(fp_line
+			(start -2.32 0.955)
+			(end 1.6 0.955)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+		)
+		(fp_line
+			(start 1.6 -0.955)
+			(end -2.32 -0.955)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
 		)
 		(fp_rect
-			(start -2.31 1.05)
-			(end 2.31 -1.05)
+			(start -2.31 -1.05)
+			(end 2.31 1.05)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
-			(layer "B.CrtYd")
+			(layer "F.CrtYd")
 		)
 		(fp_line
-			(start -1.6 0.4)
-			(end -1.6 -0.8)
+			(start -1.6 -0.4)
+			(end -1.6 0.8)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "B.Fab")
+			(layer "F.Fab")
 		)
 		(fp_line
-			(start -1.6 -0.8)
-			(end 1.6 -0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start -1.2 0.8)
-			(end -1.6 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start 1.6 0.8)
-			(end -1.2 0.8)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start 1.6 -0.8)
+			(start -1.6 0.8)
 			(end 1.6 0.8)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "B.Fab")
+			(layer "F.Fab")
+		)
+		(fp_line
+			(start -1.2 -0.8)
+			(end -1.6 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end -1.2 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0)
-			(layer "B.Fab")
+			(layer "F.Fab")
 			(effects
 				(font
 					(size 0.8 0.8)
 					(thickness 0.12)
 				)
-				(justify mirror)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.3525 0)
+			(at -1.3525 0 180)
 			(size 1.415 1.39)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.179856)
 			(net "/VREG")
 			(uuid "3ac82d53-513e-5dd8-b6ff-a4c39ad781bb")
 		)
 		(pad "2" smd roundrect
-			(at 1.3525 0)
+			(at 1.3525 0 180)
 			(size 1.415 1.39)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.179856)
 			(net "/GND")
 			(uuid "1903a7e1-4b1f-58b4-a748-83e148d1bd6e")
@@ -2187,13 +2182,13 @@
 		)
 	)
 	(gr_text "R"
-		(at 151.0411 107.2261 90)
+		(at 149.4 109.4486 90)
 		(layer "F.SilkS")
 		(uuid "fac3d4f5-1783-51b3-a77b-b4d1214ac677")
 		(effects
 			(font
-				(size 2.009648 2.009648)
-				(thickness 0.174752)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -2232,6 +2227,22 @@
 		(layer "B.Cu")
 		(net "/VREG")
 		(uuid "752917b4-126f-554b-9c1c-ee39287c26ff")
+	)
+	(segment
+		(start 151.6525 107.4)
+		(end 151.0411 108.0114)
+		(width 0.8128)
+		(layer "F.Cu")
+		(net "/VREG")
+		(uuid "d06abdda-4db1-53c4-bef6-b9313f89b17e")
+	)
+	(segment
+		(start 151.0411 108.0114)
+		(end 151.0411 109.4486)
+		(width 0.8128)
+		(layer "F.Cu")
+		(net "/VREG")
+		(uuid "c13b01d4-229d-5c5a-9ccf-0f1c0372c8e1")
 	)
 	(segment
 		(start 149.7711 103.7336)

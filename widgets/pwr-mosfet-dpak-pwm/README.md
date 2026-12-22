@@ -4,7 +4,7 @@
 
 Based on @stefan-lochbrunner's https://github.com/stefan-lochbrunner/breadboard-widgets
 
-A logic-level N-channel MOSFET in DPAK (TO-252) as a single-channel low-side PWM driver,
+An N-channel MOSFET in DPAK (TO-252) as a single-channel low-side PWM driver,
 with a flyback diode across the load for inductive loads (motors, solenoids, relays).
 
 ## pinout
@@ -23,7 +23,10 @@ can be a 0 Ω link.
 
 Q1 is drawn for the onsemi (Fairchild) FDD8780, the upstream BOM's part: datasheet
 FDD8780/FDU8780 Rev. 1.1, 25 V VDS, ±20 V VGS, VGS(th) 1.2-2.5 V, D-PAK (TO-252) gate 1,
-source 3, drain on the tab. KiCad's `Package_TO_SOT_SMD:TO-252-2` numbers the tab 2, and
+source 3, drain on the tab. The datasheet gives RDS(on) only at VGS 4.5 V (12.0 mΩ
+maximum) and 10 V (8.5 mΩ): drive CTRL from 5 V logic. From 3.3 V logic R1 and R2 divide
+the gate to about 3.0 V, above the threshold but at no specified RDS(on); switch only light
+loads that way, or choose a MOSFET specified at 2.5 V. KiCad's `Package_TO_SOT_SMD:TO-252-2` numbers the tab 2, and
 `Transistor_FET:Q_NMOS_GDS` has 1 G, 2 D, 3 S. The stock land sits where the upstream tab
 did; its gate and source lands are 0.6 mm nearer the tab, and the tab land is 6.4 x 5.8 mm
 (was 4.83 x 5.72). The upstream
@@ -35,7 +38,10 @@ Requirement: a Schottky rated above the load supply in reverse voltage (the FDD8
 stops at 25 V) and for the load current forward (it carries the load's current while an
 inductor discharges). Candidate: Diodes Incorporated
 B340A (datasheet DS30891 Rev. 20-2: 40 V, 3 A, SMA), on KiCad's `Diode_SMD:D_SMA`. For a
-resistive load (LEDs, heaters) D1 can stay off.
+resistive load (LEDs, heaters) D1 can stay off. D1 is under the board, at most 2.40 mm
+tall (DS30891, SMA dimension J). On a breadboard the board stands on J1's plastic, about
+2.5 mm on a common pin header, so D1 clears the breadboard by about 0.1 mm; a header with
+thinner plastic puts D1 on it.
 
 J1 is on the back, its plastic under the board; its three pins are in one column, so each
 goes into its own breadboard strip. J2 sits half a pitch (1.27 mm) off J1's grid, so it

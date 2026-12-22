@@ -1581,7 +1581,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(effects
@@ -1725,7 +1725,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 0 -1.68)
 			(layer "B.Fab")
 			(effects
