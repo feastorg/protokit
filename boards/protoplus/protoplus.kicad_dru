@@ -3,12 +3,10 @@
 # Each OrthogonalBus_Node_ProtoPlus is one hole whose tab, on each face, sits 0.15 mm
 # from that face's bus strip: the gap is the solder jumper that joins the hole to the
 # bus. Neighbouring nodes' strips abut and form the bus. None of these pads has a net,
-# so KiCad reads every gap and every abutment as a clearance between two nets, and the
-# tab over the hole's ring as a hole clearance. Pairs between two node pads are the
-# design; every other pair (a mounting hole, the logo, the text, new copper) keeps the
-# board's rules.
+# so KiCad reads every gap and every abutment as a clearance between two nets. Pairs
+# between two node pads are the design; every other pair (a mounting hole, the logo,
+# the text, new copper) keeps the board's rules.
 (rule "ProtoPlus node pads: solder jumpers and bus strips"
 	(severity ignore)
 	(condition "A.memberOfFootprint('KMLib_Proto:OrthogonalBus_Node_ProtoPlus') && B.memberOfFootprint('KMLib_Proto:OrthogonalBus_Node_ProtoPlus')")
-	(constraint clearance (min 0.2mm))
-	(constraint hole_clearance (min 0.25mm)))
+	(constraint clearance (min 0.2mm)))
