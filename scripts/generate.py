@@ -1,7 +1,7 @@
-"""Write the board files of every item generated with pkidl, and the boards' fp-lib-tables.
+"""Write the board files of every item generated with pkidl, and the library tables.
 
     uv run python scripts/generate.py
-    uv run python scripts/generate.py --drawn-tables   # rewrite the drawn boards' fp-lib-tables
+    uv run python scripts/generate.py --drawn-tables   # rewrite the drawn items' library tables
 
 An item whose item.yaml says `source: pkidl` holds a board.py that defines `boards`, each
 board by the folder it is written to, and <item>.kicad_pro, the design rules its boards
@@ -10,6 +10,9 @@ rules as <board>.kicad_pro beside it, and an fp-lib-table naming the libraries t
 links to (lib_table). The written files are not committed: the item's
 .gitignore keeps them out. A folder holding a board that board.py no longer makes stops
 the run, so that no stale board is checked or released; remove it by hand.
+
+A drawn item commits its tables: each drawn board's fp-lib-table (lib_table), and the
+sym-lib-table of each drawn item's schematic (sym_table). pkidl writes no schematic.
 """
 
 import json
@@ -23,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalog import load  # noqa: E402
 
 KMLIB = Path("lib") / "KiCad-Master-Lib" / "kmlib-local" / "footprints"
+KMLIB_SYMBOLS = Path("lib") / "KiCad-Master-Lib" / "kmlib-local" / "symbols"
 
 
 def lib_table(pcb: Path, root: Path) -> str | None:
@@ -44,6 +48,29 @@ def lib_table(pcb: Path, root: Path) -> str | None:
         return f'\t(lib (name "{n}")(type "KiCad")(uri "{uri}")(options "")(descr "{descr}"))\n'
 
     return "(fp_lib_table\n\t(version 7)\n" + "".join(row(n) for n in libs) + ")\n"
+
+
+def sym_table(sch: Path, root: Path) -> str | None:
+    """The sym-lib-table of *sch*'s project: each library its symbols come from, so that
+    ERC checks every symbol against its library. A library kept in the project folder as
+    <name>.kicad_sym is found through ${KIPRJMOD}, KiCad-Master-Lib's through the lib/
+    submodule relative to ${KIPRJMOD}, the rest in KiCad's own symbol libraries. None for a
+    schematic with no symbol from a library."""
+    libs = sorted(set(re.findall(r'\(lib_id "([^":]+):', sch.read_text())))
+    if not libs:
+        return None
+    rel = Path(os.path.relpath(root.resolve() / KMLIB_SYMBOLS, sch.parent.resolve())).as_posix()
+
+    def row(n):
+        if (sch.parent / f"{n}.kicad_sym").is_file():
+            uri, descr = f"${{KIPRJMOD}}/{n}.kicad_sym", "the project's own library"
+        elif n.startswith("KMLib_"):
+            uri, descr = f"${{KIPRJMOD}}/{rel}/{n}.kicad_sym", "KiCad-Master-Lib, the lib/ submodule"
+        else:
+            uri, descr = f"${{KICAD10_SYMBOL_DIR}}/{n}.kicad_sym", "KiCad's own library"
+        return f'\t(lib (name "{n}")(type "KiCad")(uri "{uri}")(options "")(descr "{descr}"))\n'
+
+    return "(sym_lib_table\n\t(version 7)\n" + "".join(row(n) for n in libs) + ")\n"
 
 
 def generate(root: Path) -> list[Path]:
@@ -83,13 +110,24 @@ def generate(root: Path) -> list[Path]:
 
 
 def drawn_tables(root: Path) -> list[Path]:
-    """Write the fp-lib-table of each drawn board, which is committed (lib_table)."""
+    """Write the fp-lib-table of each drawn board (lib_table) and the sym-lib-table of each
+    drawn item's schematic (sym_table), which are committed. A widget keeps its own
+    fp-lib-table: it still links to the libraries it was imported with."""
     items, errors = load(root)
     if errors:
         raise SystemExit("item.yaml errors; run `just check`:\n" + "\n".join(errors))
     written = []
     for d, item in items:
-        if item["kind"] != "board" or item.get("source") == "pkidl":
+        if item.get("source") == "pkidl":
+            continue
+        for sch in sorted(d.rglob("*.kicad_sch")):
+            table = sym_table(sch, root)
+            if table:
+                (sch.parent / "sym-lib-table").write_text(table)
+                written.append(sch.parent / "sym-lib-table")
+            else:
+                (sch.parent / "sym-lib-table").unlink(missing_ok=True)
+        if item["kind"] != "board":
             continue
         for pcb in sorted(d.rglob("*.kicad_pcb")):
             table = lib_table(pcb, root)

@@ -25,8 +25,8 @@ lib/KiCad-Master-Lib
                     a submodule, pinned by commit: the footprints the boards link
                     to and the pkidl board files read
 scripts/            catalog.py validates every item.yaml and builds docs/catalog.md;
-                    generate.py writes the pkidl items' boards and the boards'
-                    fp-lib-tables; kicad_check.py and build_outputs.py run ERC/DRC
+                    generate.py writes the pkidl items' boards and the library
+                    tables; kicad_check.py and build_outputs.py run ERC/DRC
                     and build the fab outputs
 tests/              their tests
 ```
@@ -76,7 +76,7 @@ just check     # validate every item.yaml, check docs/catalog.md is current, run
                # (in uv's environment, with the lib/ submodule)
 just catalog   # rebuild docs/catalog.md after editing an item.yaml
 just generate  # write the generated items' boards (needs uv and the lib/ submodule)
-just lib-tables  # rewrite the drawn boards' fp-lib-tables
+just lib-tables  # rewrite the drawn boards' fp-lib-tables and the schematics' sym-lib-tables
 ```
 
 CI runs `just check` on every pull request, and `just kicad` in the KiCad image
@@ -166,6 +166,15 @@ zero). `release.yml` refuses any other tag.
   generated board; a drawn board commits it, and `tests/test_generate.py` holds it to
   `generate.lib_table`. When a drawn board links to another library, `just lib-tables`
   rewrites the drawn boards' tables.
+- Each schematic's project folder holds a `sym-lib-table` naming every library its
+  symbols come from: a library kept in the project folder (`<name>.kicad_sym`, such as
+  the widgets' imported libraries and project-board-grid-smt's `protolib`) through
+  `${KIPRJMOD}`, KiCad-Master-Lib's through the submodule, and KiCad's own through
+  `${KICAD10_SYMBOL_DIR}`. ERC then compares every symbol with its library
+  (`lib_symbol_mismatch`) instead of reporting it missing (`lib_symbol_issues`), in CI
+  too, whose KiCad has no global table. Every schematic is drawn, so each commits its
+  table, and `tests/test_generate.py` holds it to `generate.sym_table`; `just lib-tables`
+  rewrites them.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the

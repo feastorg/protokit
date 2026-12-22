@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "protolib")(type "KiCad")(uri "${KIPRJMOD}/protolib.kicad_sym")(options "")(descr "the project's own library"))
+)

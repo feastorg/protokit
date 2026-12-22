@@ -19,7 +19,7 @@ catalog:
 generate:
     uv run --locked python scripts/generate.py
 
-# Rewrite the drawn boards' fp-lib-table files from the libraries each board links to
+# Rewrite the drawn boards' fp-lib-tables and the schematics' sym-lib-tables from the libraries they use
 lib-tables:
     uv run --locked python scripts/generate.py --drawn-tables
 

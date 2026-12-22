@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -161,6 +162,42 @@ class GenerateTest(unittest.TestCase):
         self.assertEqual((widget / "fp-lib-table").read_text(), "the widget's own")
         self.assertEqual(out.getvalue(), "wrote boards/hand/fp-lib-table\n")
 
+    def test_a_schematic_gets_a_table_of_the_libraries_its_symbols_come_from(self):
+        d = self.item("hand", source="kicad")
+        (d / "hand.kicad_sch").write_text(
+            '(kicad_sch\n\t(symbol\n\t\t(lib_id "Jumper:SolderJumper")\n\t)\n\t(symbol\n\t\t(lib_id "own:PAD")\n\t)\n'
+            '\t(symbol\n\t\t(lib_id "KMLib_Misc:TP")\n\t)\n\t(symbol\n\t\t(lib_id "Jumper:SolderJumper")\n\t)\n)')
+        (d / "own.kicad_sym").write_text("(kicad_symbol_lib)")
+        uri = "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/symbols"
+        self.assertEqual(generate.sym_table(d / "hand.kicad_sch", self.root), (
+            "(sym_lib_table\n\t(version 7)\n"
+            '\t(lib (name "Jumper")(type "KiCad")(uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym")'
+            '(options "")(descr "KiCad\'s own library"))\n'
+            f'\t(lib (name "KMLib_Misc")(type "KiCad")(uri "{uri}/KMLib_Misc.kicad_sym")'
+            '(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))\n'
+            '\t(lib (name "own")(type "KiCad")(uri "${KIPRJMOD}/own.kicad_sym")'
+            '(options "")(descr "the project\'s own library"))\n)\n'))
+
+    def test_drawn_tables_writes_each_drawn_schematics_table(self):
+        hand = self.item("hand", source="kicad")
+        (hand / "hand.kicad_sch").write_text('(kicad_sch\n\t(symbol\n\t\t(lib_id "Relay:G2RL")\n\t)\n)')
+        bare = self.item("bare", source="kicad")
+        (bare / "bare.kicad_sch").write_text("(kicad_sch\n)")
+        (bare / "sym-lib-table").write_text("old")
+        widget = self.root / "widgets" / "wid"
+        widget.mkdir(parents=True)
+        (widget / "item.yaml").write_text(ITEM.format(name="wid", source="kicad").replace("kind: board", "kind: widget"))
+        (widget / "wid.kicad_pro").write_text("{}")
+        (widget / "wid.kicad_sch").write_text('(kicad_sch\n\t(symbol\n\t\t(lib_id "wid-import:LED")\n\t)\n)')
+        (widget / "wid-import.kicad_sym").write_text("(kicad_symbol_lib)")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(generate.main(self.root, ["--drawn-tables"]), 0)
+        self.assertEqual((hand / "sym-lib-table").read_text(), generate.sym_table(hand / "hand.kicad_sch", self.root))
+        self.assertIn("${KICAD10_SYMBOL_DIR}/Relay.kicad_sym", (hand / "sym-lib-table").read_text())
+        self.assertFalse((bare / "sym-lib-table").exists())
+        self.assertIn("${KIPRJMOD}/wid-import.kicad_sym", (widget / "sym-lib-table").read_text())
+        self.assertEqual(out.getvalue(), "wrote boards/hand/sym-lib-table\nwrote widgets/wid/sym-lib-table\n")
+
     def test_an_unknown_argument_is_refused(self):
         with self.assertRaisesRegex(SystemExit, "usage: generate.py \\[--drawn-tables\\], not --tables"):
             generate.main(self.root, ["--tables"])
@@ -181,6 +218,23 @@ class DrawnBoardTablesTest(unittest.TestCase):
                     self.assertIsNotNone(want)
                     self.assertTrue(table.is_file(), f"{table.relative_to(root)} is missing: run `just lib-tables`")
                     self.assertEqual(table.read_text(), want, "run `just lib-tables`")
+
+    def test_each_drawn_schematic_has_the_table_of_the_libraries_its_symbols_come_from(self):
+        root = Path(__file__).resolve().parent.parent
+        items, errors = generate.load(root)
+        self.assertEqual(errors, [])
+        schematics = [sch for d, item in items if item.get("source") != "pkidl"
+                      for sch in sorted(d.rglob("*.kicad_sch"))]
+        self.assertEqual(len(schematics), 22)
+        for sch in schematics:
+            with self.subTest(schematic=sch.relative_to(root).as_posix()):
+                table = sch.parent / "sym-lib-table"
+                want = generate.sym_table(sch, root)
+                self.assertIsNotNone(want)
+                self.assertTrue(table.is_file(), f"{table.relative_to(root)} is missing: run `just lib-tables`")
+                self.assertEqual(table.read_text(), want, "run `just lib-tables`")
+                for uri in re.findall(r'\(uri "\$\{KIPRJMOD\}/([^"]+)"', want):
+                    self.assertTrue((sch.parent / uri).is_file(), f"{uri} is missing")
 
 
 if __name__ == "__main__":
