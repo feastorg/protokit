@@ -32,7 +32,9 @@ jumper's centre pad to one side puts that signal on the pin:
 The jumpers for pins 1-3 are on the front, for pins 4-6 on the back. Bridge at most one
 jumper per pin, to one side. They are KiCad's `Jumper:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm`, whose outer
 pads sit 1.3 mm from the centre, the upstream jumper's 1.524 mm; the tracks and vias that
-met the upstream pads stay where they were, on the new pads.
+met the upstream pads stay where they were, on the new pads. A via there sits 0.22-0.29 mm
+off its outer pad's centre, away from the centre pad: its 0.6 mm hole reaches up to 0.09 mm,
+and its ring 0.24 mm, past the pad's outer edge.
 
 ## parts dump
 

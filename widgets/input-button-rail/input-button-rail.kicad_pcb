@@ -1495,7 +1495,7 @@
 		(uuid "9701a09a-d0ab-4a0e-8775-7ad0ad60f03b")
 		(hatch edge 0.5)
 		(priority 6)
-		(connect_pads yes
+		(connect_pads thru_hole_only
 			(clearance 0.000001)
 		)
 		(min_thickness 0.2032)
@@ -1516,7 +1516,7 @@
 		(uuid "d4889976-891e-4253-b5c2-3371fa17b0af")
 		(hatch edge 0.5)
 		(priority 6)
-		(connect_pads yes
+		(connect_pads thru_hole_only
 			(clearance 0.000001)
 		)
 		(min_thickness 0.2032)

@@ -26,15 +26,18 @@ SW1 is an Omron B3F-1000 on KiCad's `Button_Switch_THT:SW_TH_Tactile_Omron_B3F-1
 Omron's B3F catalogue (A070-E1-08) joins terminals 1-2 and 3-4 inside the switch, 6.5 mm
 apart, and switches between the pairs, 4.5 mm apart: footprint pads `1` and `2`, one
 `Switch:SW_Push` pin each. The catalogue asks for 1.0 mm holes, which the footprint drills.
-The LEDs are Lite-On LTST-C171KRKT; KiCad numbers the cathode pin 1.
+The LEDs are Lite-On LTST-C171KRKT (datasheet spec DS22-2000-109, rev. I, which the link
+below serves although its path names DS22-2000-073); KiCad numbers the cathode pin 1.
 
 The pins are 1x01 headers on the back, their plastic under the board where a breadboard
 header has it; the upstream board drew them on the front.
 
-As the upstream board drew it, R3 and R4 sit under SW1's body, which the B3F drawing
-seats on the board, leaving no room for an 0805 part; J3 and J5 come up under it too (trim
-them flush). DRC reports R3 and R4 (`courtyards_overlap`); the layout needs them moved
-(#55).
+The B3F has no stand-off: Omron's drawing seats its body on the board. J3 and J5 come up
+under it, and J4's solder ring reaches 0.36 mm under its edge, so solder the five pins
+first, trim them flush on top and keep the fillets flat, then fit SW1.
+
+As the upstream board drew it, R3 and R4 sit under SW1's body, where an 0805 part has no
+room. DRC reports them (`courtyards_overlap`); the layout needs them moved (#55).
 
 ## parts dump
 

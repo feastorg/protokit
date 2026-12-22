@@ -26,8 +26,9 @@ apart, and switches between the pairs, 4.5 mm apart: footprint pads `1` and `2`,
 
 The headers are on the back, their plastic under the board where a breadboard header has
 it; the upstream board drew them on the front. J2's body ends 0.16 mm from R1's and 0.59 mm from C1's. J2 pin 2's centre is 0.18 mm
-outside the switch body's edge, so a 0.64 mm square pin reaches 0.14 mm under it: trim
-that pin flush on top before fitting SW1.
+outside the switch body's edge, so its pin and its solder joint's ring (0.675 mm past the
+edge) reach under it. The B3F has no stand-off: its body sits on the board. Solder the
+headers first, trim J2's pins flush on top and keep the fillets flat, then fit SW1.
 
 ## parts dump
 

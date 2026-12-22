@@ -14,7 +14,8 @@ to sit between the inside of a breadboard and its power rail.
 | J1 (IN) | IN | LED1 anode |
 | J2 (OUT) | OUT | R1, in series with LED1's cathode |
 
-Lite-On's LTST-C171KRKT datasheet (DS22-2000-109 rev. I) marks the cathode on the package;
+Lite-On's LTST-C171KRKT datasheet (spec DS22-2000-109, rev. I, which the link below
+serves although its path names DS22-2000-073) marks the cathode on the package;
 KiCad's `Device:LED` and `LED_SMD:LED_0805_2012Metric` number it pin 1, the anode pin 2.
 The LED takes at most 25 mA DC, at 1.5-2.4 V forward. R1 is 1 kOhm, about 3 mA from 5 V;
 choose it for the rail and the LED fitted.

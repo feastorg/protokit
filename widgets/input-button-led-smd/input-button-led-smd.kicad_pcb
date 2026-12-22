@@ -1568,11 +1568,11 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "1164329b-e0bf-5480-a22d-d73e02ddd3a4")
-		(at 149.07235 103.0936 -90)
+		(at 149.02235 103.0936 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at -0.3175 -1.0225 0)
+			(at -0.3175 -1.0725 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(effects
@@ -2747,7 +2747,7 @@
 	)
 	(segment
 		(start 147.43805 102.1436)
-		(end 149.07235 102.1436)
+		(end 149.02235 102.1436)
 		(width 0.4064)
 		(layer "B.Cu")
 		(net "/BTN")
@@ -2762,7 +2762,7 @@
 		(uuid "c2f49bfd-d0b1-4937-9e90-a3ae4284864f")
 	)
 	(segment
-		(start 149.07235 102.1436)
+		(start 149.02235 102.1436)
 		(end 152.75165 102.1436)
 		(width 0.4064)
 		(layer "B.Cu")
@@ -2794,7 +2794,7 @@
 		(uuid "fec8c5ee-368a-4a07-97cc-b5c885de61df")
 	)
 	(segment
-		(start 149.07235 104.0436)
+		(start 149.02235 104.0436)
 		(end 149.07235 105.9911)
 		(width 0.4064)
 		(layer "B.Cu")
