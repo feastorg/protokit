@@ -16,9 +16,11 @@ the log it came from (audio breakouts), the board works for composite video too.
 | 3 | R | centre of the RIGHT jack |
 
 The board is drawn for the Same Sky RCJ-041 from its datasheet (rev 1.07): pin 1 is the
-sleeve, pin 2 the centre contact. Each jack's housing front sits on the board edge, and its
-two front tabs go through the notches in that edge. The upstream board was drawn for a
-3-pin jack its sources do not name, which the RCJ-041 does not fit.
+sleeve, pin 2 the centre contact. The footprint is KiCad-Master-Lib's
+`KMLib_Connectors:CUI_RCJ-041`, which conn-combo-rca2-audio35-5p-2sw shares. Each jack's
+housing front sits on the board edge, and its two front tabs go through the notches in
+that edge. The upstream board was drawn for a 3-pin jack its sources do not name, which
+the RCJ-041 does not fit.
 
 ## parts dump
 
