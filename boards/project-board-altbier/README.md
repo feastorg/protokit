@@ -8,6 +8,22 @@ Solderable breadboard with some SMD component pads.
 - The USB SMD connector is designed to fit a USB Micro package by Jing Ext which is a Micro B Female USB 2 5 SMD and is available via [LCSC.COM](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C77238_C77238.html)
 - There are six each of the SMD package sizes 1206, 0805, and 0603 which are all tied to THT holes for easy interconnections
 
+## Checks
+
+The board is drawn, not generated, and has no netlist: every pad and track is
+on no net, and KiCad's DRC treats any two such items as different nets. Where
+a track and a pad share a solder mask opening, DRC reports a
+`solder_mask_bridge`: a track leaving a pad inside the pad's own opening, a
+track ending at a pad's edge, and the bus strips that run through a row of
+pads. Those joins are drawn on purpose.
+
+The TSSOP-20 and Micro-B USB pads are 0.4 mm wide at 0.65 mm pitch. With the
+board's 0.051 mm pad-to-mask clearance, the mask web between neighbouring
+pads is 0.148 mm, under the board's 0.25 mm minimum web width, so DRC reports
+those pad pairs as `solder_mask_bridge` too.
+
+There are more of these than the 199 KiCad lists. The mask is left as drawn.
+
 ## Acknowlegement
 
 Based on: [github.com/gowenrw/AltbierProto](https://github.com/gowenrw/AltbierProto)
