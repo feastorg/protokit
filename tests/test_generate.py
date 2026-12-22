@@ -247,13 +247,12 @@ class DrawnBoardTablesTest(unittest.TestCase):
 
     def test_each_stock_symbol_library_a_table_names_is_in_kicads_library(self):
         # KiCad's symbol directory: the variable if set, else where KiCad's Linux packages
-        # (and CI's KiCad image) or its Flatpak put it. CI's `check` job has no KiCad, and
-        # skips; its `kicad` job reports a missing library as lib_symbol_issues.
-        stock = next((Path(p) for p in (os.environ.get("KICAD10_SYMBOL_DIR"), "/usr/share/kicad/symbols",
-                      "/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Symbols/x86_64/stable/active/files/symbols")
+        # (and CI's KiCad image) put it. CI's `check` job has no KiCad, and skips; its
+        # `kicad` job reports a missing library as lib_symbol_issues.
+        stock = next((Path(p) for p in (os.environ.get("KICAD10_SYMBOL_DIR"), "/usr/share/kicad/symbols")
                       if p and Path(p).is_dir()), None)
         if stock is None:
-            self.skipTest("KiCad's symbol libraries are not installed")
+            self.skipTest("KiCad's symbol libraries are not in $KICAD10_SYMBOL_DIR or /usr/share/kicad/symbols")
         root = Path(__file__).resolve().parent.parent
         for table in sorted([*root.glob("boards/**/sym-lib-table"), *root.glob("widgets/**/sym-lib-table")]):
             for name in re.findall(r'\(uri "\$\{KICAD10_SYMBOL_DIR\}/([^"]+)"', table.read_text()):
