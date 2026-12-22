@@ -4,13 +4,33 @@
 
 Based on @sufzoli 's https://github.com/sufzoli/suf-electronics-breadboard
 
-Breakout for 3.5mm Audio Jack Connector 3-Pole (TRS)
+Breakout for a 3.5 mm 3-pole (TRS) audio jack to a 3-pin 2.54 mm header. Despite the name
+of the log it came from (audio breakouts), the board works for composite video too.
 
-Despite this log being called audio breakouts, you could of course also use this board for composite video.
+## pinout
+
+| Header pin | Net | Jack contact |
+|---|---|---|
+| 1 (square pad, by the TIP label) | TIP | tip (left channel) |
+| 2 | GND | sleeve |
+| 3 | RING | ring (right channel) |
+
+The jack is the Same Sky SJ1-3533NG, on KiCad's `Jack_3.5mm_CUI_SJ1-3533NG_Horizontal`.
+Its datasheet (SJ1-353XNG series, rev 1.06, 03/10/2025) numbers the pins 1 sleeve, 2 tip
+and 3 ring, which the footprint names S, T and R; the pads are its recommended 1.5 x 0.3 mm
+terminal slots, 1.2 (S), 3.6 (T) and 9.1 mm (R) behind the housing front. The housing front
+sits on the board's left edge, and the bushing stands 4 mm past it.
+
+The header is on the back, its plastic under the board, and the labels are on the back
+too. The upstream board's labels read RIGHT, LEFT, GND from pin 3 to pin 1, but its copper
+took the jack's doubled sleeve pin to the middle pin, and its jack is not named; the pinout
+above is the copper's, with tip and ring by the SJ1-3533NG's numbering.
 
 ## parts dump
 
-- [Kycon, Inc. - STX-3120-3B - CONN JACK STEREO 3.5MM PCB R/A (Black)](https://www.digikey.ca/en/products/detail/kycon-inc/STX-3120-3B/9990113) and also comes in:
-  - [Green (STX-3120-3B-577C)](https://www.digikey.ca/en/products/detail/kycon-inc/STX-3120-3B-577C/10247070)
-  - [Pink (STX-3120-3B-701C)](https://www.digikey.ca/en/products/detail/kycon-inc/STX-3120-3B-701C/10247071)
-  - [Blue (STX-3120-3B-284C)](https://www.digikey.ca/en/products/detail/kycon-inc/STX-3120-3B-284C/10247069)
+- 1 × [Same Sky (formerly CUI Devices) SJ1-3533NG](https://www.sameskydevices.com/product/resource/sj1-353xng.pdf), 3.5 mm stereo jack, right angle, black
+- 1 × 1x03 2.54 mm pin header
+
+The README used to list the Kycon STX-3120-3B and its coloured versions, whose pins do not
+fit this board. The SJ1-353XNG series has coloured housings (-BE, -GR, -PI) only on the
+switched SJ1-3535NG, which has two more pins and its own footprint.

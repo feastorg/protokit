@@ -1,1 +1,20 @@
 (version 1)
+
+# The three jacks sit side by side on the front edge, and their courtyards (KiCad's for the
+# SJ1-3535NG, KiCad-Master-Lib's for the RCJ-041) reach 0.28 mm into each other. Each rule
+# names one pair by reference, with the reason the parts fit; every other pair keeps the
+# board's courtyard check. tests/test_widget_bodies.py holds each named pair's bodies
+# (their fabrication outlines) 0.05 mm apart and keeps either part's SMD pads from under the
+# other's body.
+
+# J1's housing (RCJ-041, 10 mm wide) ends 0.47 mm before J2's body (SJ1-3535NG, 8.2 mm wide).
+(rule "J1 and J2"
+	(severity ignore)
+	(condition "(A.Reference == 'J1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'J1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# J2's body ends 0.47 mm before J3's housing.
+(rule "J2 and J3"
+	(severity ignore)
+	(condition "(A.Reference == 'J2' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'J2')")
+	(constraint courtyard_clearance (min 0mm)))

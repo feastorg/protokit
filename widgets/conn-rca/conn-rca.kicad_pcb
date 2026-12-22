@@ -328,12 +328,12 @@
 		(layer "Edge.Cuts")
 		(uuid "ed34e4d4-c1f9-5393-b314-3fd1fb26c4bf")
 	)
-	(footprint "conn-rca:RCJ-041"
+	(footprint "KMLib_Connectors:CUI_RCJ-041"
 		(layer "F.Cu")
 		(uuid "943399e0-4abf-59df-bd86-fa3d0efac326")
 		(at 54 57 270)
-		(descr "Same Sky RCJ-04 series RCA jack, right angle, through hole (datasheet rev 1.07, 10/15/2026). Pin 1 is the sleeve (shell), pin 2 the centre contact. The housing front sits on the board edge, 4 mm ahead of pin 1, and its two front tabs need the 1.8 x 1.7 mm notches the board outline draws.")
-		(tags "RCA jack phono Same Sky CUI RCJ-04")
+		(descr "Same Sky (formerly CUI Devices) RCJ-041 RCA jack, right angle, through hole (RCJ-04 series datasheet rev 1.07, 10/15/2026). Pin 1 is the sleeve (shell), pin 2 the centre contact. The housing front sits on the board edge, 4 mm ahead of pin 1, and its two front tabs need two 1.8 x 1.7 mm notches in that edge, 3.35 to 5.15 mm either side of the axis, which the board outline must draw. https://www.sameskydevices.com/product/resource/rcj-04.pdf")
+		(tags "RCA jack phono Same Sky CUI RCJ-04 RCJ-041")
 		(property "Reference" "J1"
 			(at 0 -7.5 90)
 			(layer "F.SilkS")
@@ -463,12 +463,12 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "conn-rca:RCJ-041"
+	(footprint "KMLib_Connectors:CUI_RCJ-041"
 		(layer "F.Cu")
 		(uuid "0a71d925-a82b-5e3a-8172-9a0ae22215d5")
 		(at 54 72 270)
-		(descr "Same Sky RCJ-04 series RCA jack, right angle, through hole (datasheet rev 1.07, 10/15/2026). Pin 1 is the sleeve (shell), pin 2 the centre contact. The housing front sits on the board edge, 4 mm ahead of pin 1, and its two front tabs need the 1.8 x 1.7 mm notches the board outline draws.")
-		(tags "RCA jack phono Same Sky CUI RCJ-04")
+		(descr "Same Sky (formerly CUI Devices) RCJ-041 RCA jack, right angle, through hole (RCJ-04 series datasheet rev 1.07, 10/15/2026). Pin 1 is the sleeve (shell), pin 2 the centre contact. The housing front sits on the board edge, 4 mm ahead of pin 1, and its two front tabs need two 1.8 x 1.7 mm notches in that edge, 3.35 to 5.15 mm either side of the axis, which the board outline must draw. https://www.sameskydevices.com/product/resource/rcj-04.pdf")
+		(tags "RCA jack phono Same Sky CUI RCJ-04 RCJ-041")
 		(property "Reference" "J2"
 			(at 0 -7.5 90)
 			(layer "F.SilkS")

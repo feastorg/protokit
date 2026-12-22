@@ -246,7 +246,7 @@ class DrawnBoardTablesTest(unittest.TestCase):
         self.assertEqual(errors, [])
         schematics = [sch for d, item in items if item.get("source") != "pkidl"
                       for sch in sorted(d.rglob("*.kicad_sch"))]
-        self.assertEqual(len(schematics), 20)
+        self.assertEqual(len(schematics), 21)
         for sch in schematics:
             with self.subTest(schematic=sch.relative_to(root).as_posix()):
                 table = sch.parent / "sym-lib-table"
