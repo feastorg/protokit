@@ -58,11 +58,14 @@
 	(condition "(A.Reference == 'SW1' && B.Reference == 'J4') || (A.Reference == 'J4' && B.Reference == 'SW1')")
 	(constraint courtyard_clearance (min 0mm)))
 
-# J1 pad 6 (GND) joins the B.Cu GND zone with at least two spokes. On F.Cu, tracks fence
-# the zone around it into an island that only this pad ties to GND, so its one F.Cu spoke
-# reaches that island and none the main zone. KiCad reports that at the spoke, not at the
-# pad, so no exclusion key can be written for it; this rule asks for no spoke on F.Cu for
-# this pad alone, and every other pad keeps the board's two.
+# J1 pad 6 (GND) joins the B.Cu GND zone with at least two spokes. On F.Cu it has one
+# spoke into the main GND zone and one into an island that tracks fence off, which only
+# this pad ties to GND; DRC counts the island spoke apart, so it finds 1 of the 2 spokes
+# the board asks for. KiCad 10 places that marker at the island spoke, not at the pad
+# (`ignoredSpokePos` in drc_test_provider_zone_connections.cpp), so no exclusion key can
+# be derived by hand. This rule lowers the F.Cu spoke count for this pad alone to 0; the
+# pad keeps its F.Cu spoke to the main zone and its B.Cu spokes, and every other pad keeps
+# the board's two.
 (rule "J1 pad 6 on F.Cu: island"
 	(layer "F.Cu")
 	(condition "A.memberOfFootprint('J1') && A.Pad_Number == '6'")

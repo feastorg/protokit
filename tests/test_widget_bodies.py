@@ -86,8 +86,12 @@ def rules(dru: Path) -> list[dict]:
     for comment, rule in parsed:
         if not any(c[1] == "courtyard_clearance" for c in find_all(rule, "constraint")):
             continue
+        conds = find_all(rule, "condition")
+        if len(conds) != 1:
+            # KiCad applies a rule's last condition; this test reads one
+            raise ValueError(f"{dru}: rule {rule[1]!r} has {len(conds)} conditions, not one")
         gap = re.search(r"^# body gap: ([\d.]+)mm$", comment, re.M)
-        out.append({"name": str(rule[1]), "cond": str(find(rule, "condition")[1]),
+        out.append({"name": str(rule[1]), "cond": str(conds[0][1]),
                     "one_site": "# one site" in comment,
                     "min": float(gap.group(1)) if gap else MIN_GAP})
     return out
@@ -250,6 +254,19 @@ class WidgetBodiesTest(unittest.TestCase):
             pcb.write_text(moved)
             found = problems(w)
         self.assertTrue(any(f.startswith(f"{name}: J3 and U1 bodies") for f in found), found)
+
+    def test_a_rule_with_two_conditions_is_refused(self):
+        """KiCad applies the last of a rule's conditions, so a second one would change the
+        pairs ignored without this test seeing it."""
+        with tempfile.TemporaryDirectory() as tmp:
+            dru = Path(tmp) / "x.kicad_dru"
+            dru.write_text('(version 1)\n(rule "x"\n\t(severity ignore)\n'
+                           "\t(condition \"A.Reference == 'U1' && B.Reference == 'J3'\")\n"
+                           "\t(condition \"A.Reference == 'U1' && B.Reference == 'J2'\")\n"
+                           "\t(constraint courtyard_clearance (min 0mm)))\n")
+            with self.assertRaisesRegex(ValueError, "2 conditions"):
+                rules(dru)
+
 
 if __name__ == "__main__":
     unittest.main()

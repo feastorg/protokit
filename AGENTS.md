@@ -142,9 +142,9 @@ board stores.
   cannot be derived by hand. kicad-cli's report gives a marker's items but not the
   marker's own position, which the key starts with. For a `courtyards_overlap` the
   report gives only the two footprints' positions, and nothing says where between them
-  the marker sits; a `starved_thermal` whose only spoke reaches an isolated island is placed
-  at that spoke (`ignoredSpokePos` in KiCad 10's `drc_test_provider_zone_connections.cpp`),
-  not at the pad. Such a rule names its footprints by
+  the marker sits; a `starved_thermal` one of whose spokes reaches an isolated island is
+  placed at that spoke (`ignoredSpokePos` in KiCad 10's
+  `drc_test_provider_zone_connections.cpp`), not at the pad. Such a rule names its footprints by
   reference (`A.Reference == 'U1' && B.Reference == 'U2'`, both ways round; a pad as
   `A.memberOfFootprint('J1') && A.Pad_Number == '6'`), so a renamed part falls back to
   DRC's check rather than slipping past it, and its comment gives the reason.
