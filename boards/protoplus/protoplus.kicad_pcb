@@ -40,7 +40,7 @@
 	)
 	(setup
 		(pad_to_mask_clearance 0)
-		(allow_soldermask_bridges_in_footprints no)
+		(allow_soldermask_bridges_in_footprints yes)
 		(tenting
 			(front yes)
 			(back yes)
@@ -148,13 +148,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0ad77f6c-f7f7-4224-bb8a-555b3ce617a5")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -169,25 +169,25 @@
 			(uuid "d2570ebd-7733-4e14-a4ac-8459d4f927a8")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "3842ae4d-b2aa-4a9a-8eb9-70dbd5aba43a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "6464615c-ec37-4365-aceb-232483e6f092")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e60209a9-d513-4f37-8e89-a06d52877e76")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "9bee3e3b-6ebf-42f0-af2c-d69012d9f1a1")
@@ -250,13 +250,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "43434a1d-1419-4a0a-807d-14bc81794417")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -271,25 +271,25 @@
 			(uuid "d194c76a-6899-4d64-ae70-d411bd63536c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7d10a1a6-20db-434c-afb5-703a1f78cf87")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "be1e1f26-af60-4903-ac88-afcd43e61d30")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4a4b9c33-9eae-4e3e-925a-4fa824559f91")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "97ea3362-fd42-43bf-8263-d14099a1f28a")
@@ -352,13 +352,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e768e319-e0c5-4482-8fb7-d6698e37ead6")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -373,25 +373,25 @@
 			(uuid "5c0b159b-2357-4455-8179-dff4c87e2b2c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7683fe2c-bc42-4420-bd3d-67c22234f3a1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "e061af38-f340-425b-95f5-f0cde7c99da9")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6ba27bcc-bfbd-47b6-b685-016392f7cfe3")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "7399445a-a2b3-420c-90fc-84ca012f2817")
@@ -454,13 +454,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1bc8498e-873c-4b69-832f-3e26ade85b9c")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -475,25 +475,25 @@
 			(uuid "8188a396-78a8-4996-9ef0-1132494ae8a1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "2a1eadb2-f99c-4fab-abec-14c38aeb908c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "581456e1-bd30-4998-b7d6-5c23e8b6a200")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "db52fd87-f68a-492f-b1c5-134b53900c9d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "c6c54b0e-e910-4a39-98e3-9c46e20350a5")
@@ -556,13 +556,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ab1fd07a-3c03-4f58-ae36-33ddbe7f6b8d")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -577,25 +577,25 @@
 			(uuid "bc088ac9-de38-4856-ab1d-94130f9def98")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "3d4dca8f-e832-44df-b362-9f8f4440a91f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0d52e6b3-a2ca-4786-b05c-dea3cf8428fa")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "12d2631d-388f-47a1-8587-330937d936c3")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "10e1536a-c958-43e1-bac1-c189ade37b9d")
@@ -658,13 +658,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "d0204344-6374-48d9-a8ce-57f6c61b6bf6")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -679,25 +679,25 @@
 			(uuid "a061261e-1daa-4e1d-a9e6-8bf28bee17e7")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "e2d4b7e0-18f9-4b5e-8646-a5122411000a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "c5df6624-64ba-4af8-aeb6-f50ea421809b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "44f3b9f1-567f-491a-9e50-828672ed74dd")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "ae8541b2-ab0e-47fc-b309-8a38ab127523")
@@ -849,13 +849,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ebde9d71-fe4d-4aaa-ae1f-a20ecb98134f")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -870,25 +870,25 @@
 			(uuid "9e1e5cfd-eb3b-481b-906b-3e91d4bd5be0")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "9a151be3-423b-4aa3-b4bf-3da6cbf43e31")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "3273548b-5e91-4bea-a660-e1dac13044cc")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "7c483b98-f337-472a-a6dd-f0945562c899")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "54b81308-0a0e-4f1e-ad47-6c5aa40deccc")
@@ -951,13 +951,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "26bb6336-52de-4aaf-8c73-f3f6eeb91221")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -972,25 +972,25 @@
 			(uuid "7c3b73b7-8991-444f-848a-61e3e245d7bc")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8af727ec-d936-498a-a39f-4335a5afb171")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "f91e568e-c163-4e4f-9142-53b268ecd1d0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4052f6f9-e79b-4ac5-9ff2-1c02d4a2fde0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "6328b43f-a7ee-4262-8e56-5c34b0257ee3")
@@ -1053,13 +1053,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "bbe82f1c-f2f1-4d20-a9be-722b67d24251")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1074,25 +1074,25 @@
 			(uuid "f47332a7-da63-4ee5-ad28-827d7429af21")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "623fc053-9213-4473-afb6-fd36226f5d72")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "15167037-adcc-4459-9001-c23cb316111d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "3dd38d50-5a5c-44e3-9483-428156785bb7")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "d824a153-cba6-42bb-8cdb-dd35f37c2de1")
@@ -1155,13 +1155,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "da02808f-1d0b-4f40-aec3-c1048ad63185")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1176,25 +1176,25 @@
 			(uuid "7c54a154-9e93-46ea-8597-cc654561d906")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "33d10fa6-6389-41db-b98f-5427b23bb38a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "10514833-7aa2-4c85-95d1-00703c005f99")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "91f8bfb6-191d-4544-b836-575ff819bd4d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "de24c1bc-2d57-49b6-85cb-d55bf11cf14f")
@@ -1257,13 +1257,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c06658ba-fc84-4840-b837-cc0e5be01b22")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1278,25 +1278,25 @@
 			(uuid "240c87bd-55d5-4ca5-b907-f02092372395")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "1ce52546-38de-4142-a63c-77501c3b6d42")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "b18290c7-f438-4902-886f-06bc8d9c8ce1")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "2bea43a8-9811-4371-ab5f-18d7abc99d7e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "88215821-d30b-49dc-b352-83699d85d0db")
@@ -1359,13 +1359,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9e9a37fb-cb7f-40e3-8bb4-3ea02bf6d35d")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1380,25 +1380,25 @@
 			(uuid "92992a4f-b0ac-47a4-bd90-0b7655b26163")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "d12642d2-6091-4a87-9af2-44540f4195a1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "a2f06b0c-22bf-4869-b218-04182bc16db6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "47f993eb-7cd6-42d3-a9f0-2d2f9af55fc4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "1429cf94-a69e-4371-b7ca-98610ccaba86")
@@ -1550,13 +1550,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f6bd2a5f-c434-4c9a-bbe7-5119a6e47def")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1571,25 +1571,25 @@
 			(uuid "08ef2513-6271-4515-ac8d-b00a89b3de6e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "5bfa36d6-6e1a-4292-949a-a90ad8bc2c29")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "4892bc8e-af17-437e-87d6-341bfeef1f0b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "63116b21-9865-4c09-a88b-ceb177427cff")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "2d988edc-e930-480d-a89f-60bb034825f5")
@@ -1652,13 +1652,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f2d844ef-cfaa-4b59-9889-ed61fb1f0d29")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1673,25 +1673,25 @@
 			(uuid "c1ebad19-7121-4a10-bca3-b1e0e466d354")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c28c0e0e-c4a3-44d5-800b-238eac0375a3")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "c255623e-3cfa-420b-af60-1f2fc903f645")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "376539c4-dbdd-4c99-baa2-8bed8e1321ae")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "bf9a7f37-f24a-432d-9787-7180ac0332c9")
@@ -1754,13 +1754,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b603d588-9eff-4211-997f-272eb6c4264f")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1775,25 +1775,25 @@
 			(uuid "2c8cf581-0d4c-4f91-bb61-d4e74efdc43d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "6466a704-609a-4f89-9030-69d36a0818b8")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "3c02c827-00e6-4da0-8e68-00263473995e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a151f733-8ba3-4730-8cbf-4428e9ba4feb")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "1a23d6f3-0c66-45f7-8508-7aa6bf38dd7d")
@@ -1856,13 +1856,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "eb4ebce0-62e5-4a0b-9327-fc8c3affbb88")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1877,25 +1877,25 @@
 			(uuid "69056d9c-7e73-45e3-ad6d-816b18e983b3")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "cc330777-bc37-468c-b591-baf60ef31a42")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "19e08724-7634-4a17-9124-63b5f2907c79")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "bbf73155-8d7e-4246-80a4-698121c3df37")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "6aa5f346-cc84-432a-a6cd-d80ddb0a307e")
@@ -1958,13 +1958,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6243aa37-6a3b-4ccb-91ad-3499268d044c")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -1979,25 +1979,25 @@
 			(uuid "72e5ba93-669a-44c0-92b1-ed7306f20daf")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c3519d22-33cf-48f4-908b-c079806bc6c6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "e067c3c7-0059-4762-91bb-30fd06cc9704")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c477af7d-e969-4dd0-8567-169e3578ec8c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "867ce627-3dc5-41f6-8ddc-f21e4749e6a9")
@@ -2060,13 +2060,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "13b5cda9-3186-46a4-9bf4-7294eb751421")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2081,25 +2081,25 @@
 			(uuid "b12a37a3-f6ef-454b-8d24-be534ae02ccb")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "f0965a7a-3d7d-4d9d-b061-e160e361bca4")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "75d55176-82f7-486c-bab4-82fb0c5e35c0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9d56c716-db8d-46f3-bd53-b95d81a02e72")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "bc1a0aae-9abd-47c2-be3b-aaa2d89cda6e")
@@ -2162,13 +2162,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "342b557c-c18f-4827-ac01-c087eafd51ad")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2183,25 +2183,25 @@
 			(uuid "d0fa04b2-c668-4e24-943a-b79b6aa0729e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "5b11062a-d0c2-43b7-8e9b-68a33593d278")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "9d1d97a3-a519-45c2-9f4d-a8fa26905a72")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4008a6e4-f8ff-4bb4-bd9b-6d52e2c654f5")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "69ebc520-a779-4364-978b-e0007122c12a")
@@ -2264,13 +2264,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0a111e55-64ee-4fb4-8f82-16dfe413fc49")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2285,25 +2285,25 @@
 			(uuid "bf7b9f06-80a8-4b99-a16c-5c5ec0d65052")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "822ac6bd-4895-45de-b0e9-93e21ced73d9")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "4f637b0b-dff6-48aa-aecb-efaeb90faa11")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9dc60433-cd59-4c7d-a2fc-4f5d9843d912")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "eb8a6bc0-aecc-4f96-a83b-680aeb969414")
@@ -2366,13 +2366,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b7014a1e-a2ef-4893-b26a-e20c62562dd3")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2387,25 +2387,25 @@
 			(uuid "ed64301d-cfbe-4139-91d8-c7778ff7fddb")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "eac2d9af-4c02-43f5-9f24-0cc1c5a7ee35")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0a57dbe5-203d-4a82-b9f8-04cc3f0d5786")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "98b3407e-ae29-4ab7-ac70-244b108a5f02")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "c4c5e2b8-3415-4daf-9308-3dea26c75b7f")
@@ -2468,13 +2468,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b7dff819-11d7-45e8-bd8c-16887a0e1e20")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2489,25 +2489,25 @@
 			(uuid "17a37c60-9b47-4cce-96e0-4927f5878e49")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "6bbad354-b8e9-44cb-abf9-f8303a2d01f6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "2d987935-7caf-49cc-a263-163ff1d0fc0a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0bb84091-21be-4462-b739-e64099ad30ee")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "5aa1cc92-dca2-463e-a17c-05c16ac6155b")
@@ -2570,13 +2570,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e1f60fc4-2d9e-4208-a3b2-5ad385915d05")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2591,25 +2591,25 @@
 			(uuid "76977265-62a0-4e46-b3a9-77e5cd072afa")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "9c5f2484-0204-46a4-8beb-2a738dc8ad88")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "80671d32-ca3b-4dc8-bac0-ba9cfb53543f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "7a420133-4929-4ef4-ad75-162dcdf60fb6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "783fb37d-8374-496c-a97b-cc005d7f3669")
@@ -2672,13 +2672,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a8142de0-d83a-47e0-8488-d0e63fa8a70c")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2693,25 +2693,25 @@
 			(uuid "abc69e6f-f7f7-4e63-b177-58c6228ca4b5")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "d71fbd05-6122-4126-a6d0-a4ed10e78f4f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "94e053d4-744c-4960-a6c2-1fe802706097")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8347d0f7-5a2f-43c3-935c-63d547d933ab")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "2ac0a129-9c07-455a-9639-6565d0bab4da")
@@ -2774,13 +2774,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "d5a7ccc8-20b4-44b1-84ee-48904e59f795")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2795,25 +2795,25 @@
 			(uuid "00b1d5d6-4737-477f-95cd-8fe01353295b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "cc32fa53-64ef-46fe-a6e2-0a286234f48a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "dbd7fe03-0ee2-47b8-a6e3-ba4f4d7f07a9")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "829cf747-a0b4-414f-8363-3a5519db0c9c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "365597c7-ee6c-4b1b-a7eb-40d98cfd85d6")
@@ -2876,13 +2876,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f82df2c1-b930-4248-9247-4406378319e0")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2897,25 +2897,25 @@
 			(uuid "690c7ec8-85e2-452a-8c51-bea256b975ac")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8b0b7e71-5027-421e-89e3-f498523d1916")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "00c6e684-8546-4c0e-9353-7a5d9b35ad76")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "40b7b0c8-5fc7-42bf-8729-1f8b2ffb8236")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "2fb67330-140b-4d70-b857-c81763ce5403")
@@ -2978,13 +2978,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "2099c21f-d0d3-4a01-93c5-1aabcb508755")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -2999,25 +2999,25 @@
 			(uuid "70de8afd-2abc-49f6-9fc9-d69264724102")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "1f8715dd-eb4a-4359-8d51-a52c1c7694b7")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "9b67956d-cb53-4a40-bda3-b6771d24899a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "cedd0b37-5a65-4c6b-98f4-010adcf7994c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "ab930986-efda-4302-91f4-839189ad5041")
@@ -3080,13 +3080,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "be3e59db-cf48-4697-8113-da6dc7a294b1")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3101,25 +3101,25 @@
 			(uuid "e8ce73c0-158d-4c63-a191-ba0ac32f13e9")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "87e18ae3-186a-4d3f-936e-9cc99544eefe")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0173c61c-8ffb-4eff-b881-b7e66939ced6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "03a520be-a226-49a4-b9b0-10b5ad10ec48")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "e75dde0a-a23d-4acc-9557-bcb786a64163")
@@ -3182,13 +3182,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "703b26ed-f9be-4e8b-8278-85afbcfd4e88")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3203,25 +3203,25 @@
 			(uuid "60114624-5442-4d22-955f-09c3282ad922")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "931ce407-68a4-4713-8488-cba6fee88ea9")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "69f088b0-8801-4deb-86f6-3143829b05e4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c51a16c9-fbc9-4f91-9e6a-aa16f4396e94")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "cd7a1102-fc22-41da-86a1-449ba79bbfa9")
@@ -3284,13 +3284,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8412a43e-9189-47a8-95c8-9a15e3b13e58")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3305,25 +3305,25 @@
 			(uuid "370f3b1f-91ab-4d61-be21-77ed83561741")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "5175cb61-f41a-4ff7-a923-909e5194f826")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "b5b15458-6789-4e19-9f0d-1f152dd3b864")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ef60ac0e-3c0e-4b07-89a1-7ae998f6f626")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "8642e462-549f-4fa1-8bf2-eb9726bab9c6")
@@ -3386,13 +3386,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "881b0bde-291f-4892-b155-db4076fcb64e")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3407,25 +3407,25 @@
 			(uuid "f77d6e74-be9c-4f0f-b6a9-85e3a46ed877")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "f33a217d-6f8f-414b-a942-4f136551eb72")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "fa2280d0-1fa6-40c3-a606-391b6b56d9d6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "922f62a4-80da-48c2-af5d-1384ea5d3e21")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "73b6cfac-84b6-49e0-a280-92cfcd243794")
@@ -3488,13 +3488,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9025c4ce-c0ea-42d9-94e3-d2d0a97e1595")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3509,25 +3509,25 @@
 			(uuid "9c0a8303-a67d-4968-8fd1-0f46f3bdc247")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "d6bea0d5-dba1-4c61-b0df-7a404b9371b1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "b990f186-226c-4dbd-8ad6-5a666e88797f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ac9ca5b3-b46e-42f6-9580-6e0081a16234")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "6a8d7d38-a95f-405f-b3f1-162e917d4ec6")
@@ -3590,13 +3590,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "73895b49-cf98-4d08-a541-32849584a311")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3611,25 +3611,25 @@
 			(uuid "9504d24e-7619-4db3-9253-e3ea1dbdab85")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "64734159-a6ea-4264-8907-c0d800075be3")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "28aa873e-f0b3-4acd-8832-a46d9a9a9674")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b2846d1a-505c-4ad9-8b4d-b669dde73c5d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "b0f5ef57-870c-4f2a-a520-b95a827a91f3")
@@ -3692,13 +3692,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "598df3ad-adaf-4d3b-b409-d665ba2e951a")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3713,25 +3713,25 @@
 			(uuid "9e06e113-091e-4fef-afba-e513afa29f8d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "f38a2e51-ada7-4148-9553-c172492195c0")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "46966a9c-2509-4e77-8f55-33b3e6e576f6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "bb33fb3c-67cb-4a3c-95ac-53af012d591a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "31011ef1-9783-442d-a635-2852854f2989")
@@ -3794,13 +3794,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "cfff7ff0-3647-4dd5-b3e2-ffa9d40c772a")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3815,25 +3815,25 @@
 			(uuid "d581fb2c-c610-4f14-95e0-0e621b7ba8d4")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "0fdb2209-9055-4327-bdd3-e90d086a1efd")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "306df5a5-d329-43c7-a2e0-233cc035bb1b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "824de721-8dce-4514-9169-2046bb837863")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "5b22c58b-75eb-40d9-a842-f26747a02a2a")
@@ -3896,13 +3896,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b4af8433-f60e-4d50-9634-fb2372096281")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -3917,25 +3917,25 @@
 			(uuid "aa6855cd-98e7-43a9-a237-8d4a0b778ac2")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "82e5f25c-9df6-479f-8b85-0b4be830f160")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "a0e9c1e6-c7dc-4e1c-a7f8-78aedc6d512f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8c4e89c6-5205-46a2-a1b9-141766715b25")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "6f15ddba-7ab4-405d-846d-7ba4e8118afa")
@@ -3998,13 +3998,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "30923559-807f-4771-99e2-623dd4ddcefc")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4019,25 +4019,25 @@
 			(uuid "cb4f8486-f9ec-47e6-9e1f-88a761a0e2e2")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "9f00811e-df56-4477-8208-21501b3b848b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "bf45697c-ac45-4d94-ad9a-c779bf9a758e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1ffdb775-c5f0-4ef4-9536-b663b1409fe8")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "7caa288f-f2a3-45dc-9a75-33ae4fcd479f")
@@ -4100,13 +4100,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1753fe8b-6d8f-44d5-a385-94c3dcad40e7")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4121,25 +4121,25 @@
 			(uuid "0c7850d8-8f2f-4aec-92aa-6cc7ecacf1dd")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c89b16be-98cb-4e1a-ab09-7a1f0670d419")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "97cf72be-f1d9-4565-ba7e-857241904bb4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f03d4a9e-3a39-4582-8c9c-2168e275d7d1")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "85759bf0-387d-4732-9b05-0f60a6ed6559")
@@ -4202,13 +4202,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8d8e5d9a-6fee-409a-b5be-394a764d9605")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4223,25 +4223,25 @@
 			(uuid "c1b22c78-327b-4c5c-bc5e-7cbe7a2e1a67")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "e9937390-8683-4d76-aecb-36c445c4ddc0")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "11c2ce5d-ccb0-46e7-8efa-16a5c49a5a5e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "246a9c46-7641-4ed2-93e9-640bb6a35186")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "67a99e01-758b-41f7-8ae5-477404416c6b")
@@ -4304,13 +4304,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "918eeece-7eb4-40b5-b7d6-2c48997dfb40")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4325,25 +4325,25 @@
 			(uuid "42f2e52f-bb88-4689-9ed4-c02b574e30fd")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8efbc0ae-8656-40ad-814f-0bc62b0bab9b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "7e87e05c-ad9b-475d-86d7-56f8c11e9602")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "037522c9-e880-4f30-973a-b0cad0e0e13e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "1a033292-15a0-447d-abc4-e8e707e68d5a")
@@ -4406,13 +4406,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a627a34a-a681-41bb-9946-4bc2116bd568")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4427,25 +4427,25 @@
 			(uuid "822b9ce0-9f9f-40ff-a6f8-5e22ee32500d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "e64618c5-d4ba-43ad-b0e8-4deefffd5b1c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "330394e6-731e-4514-992b-b61c18377b4e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e7f9bdd5-0a81-46cf-86c3-46d3fd6ba10f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "766ab518-b58d-4671-856d-e3faf129bab9")
@@ -4508,13 +4508,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "216e12f0-4882-4a55-818f-97648a189e6f")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4529,25 +4529,25 @@
 			(uuid "c78ae9c3-48e1-45ef-90a0-1305e6a23eaf")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "75fa756e-af85-4154-9411-582a8e8594fd")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "c9eafcd1-5aa1-414a-abc1-72c629829ac9")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ffc41332-412b-4cad-ba2c-a38bf6917591")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "f5576df8-715c-4cf0-ae24-35329d121cdd")
@@ -4610,13 +4610,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "7b897770-d6c1-4d4b-9e71-5bbb183aaacc")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4631,25 +4631,25 @@
 			(uuid "fd8c0fdc-1c65-4acb-ab13-e7e0f5dcc85e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8e30a42c-75d9-42e7-9d40-8028245dcce1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "327f9b39-8ff4-448d-a9c7-596a5f00d696")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ec911d2a-c708-4b0b-ae3a-622b6a8f5008")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "e1c6d609-c3e4-4299-8d83-09b7323d8e9f")
@@ -4712,13 +4712,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0de08a53-db54-497f-9792-f9a8ac661cc6")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4733,25 +4733,25 @@
 			(uuid "a385b838-8440-430a-839b-cea256c8a7f5")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "89719d8d-e561-424d-8216-03711bbfeb54")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "6a0a03be-b49c-45f4-a1cc-df2c4b43069d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "98d21fb9-dd40-4723-a8e4-fefa7258d194")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a07a2c69-a724-4ef7-90bb-345647c75b59")
@@ -4814,13 +4814,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "871f4868-ffc6-40e4-9da8-23789496bfb7")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4835,25 +4835,25 @@
 			(uuid "0dbaee2c-cc3b-4f99-822b-16df28cd2f2d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "bb2f3883-4bae-4d94-8b8c-f171bec4e6a9")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "6d25c64f-4ca7-4296-b19c-f8c8526947a6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "5a85cb46-c57b-4b12-9406-490d09eef87a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "655e7471-77a1-497e-945d-cba01807d230")
@@ -4916,13 +4916,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b10a3446-703f-4fdb-a4d2-ff0f60fc58fd")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -4937,25 +4937,25 @@
 			(uuid "9d71e2b3-f4c7-440b-a664-dd56da6ff902")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "be62ab23-46fd-4ca2-900b-a8afcc47a666")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "c066b8e9-cda2-42f4-94e6-fe9d71a94072")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1251dc2f-cf70-4103-9259-255208ce251e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "162bf785-af8a-49f2-a3d2-ca8aaf0a42ea")
@@ -5286,13 +5286,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e70fc992-ff29-4aed-88ce-d5c0caaf42ae")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5307,25 +5307,25 @@
 			(uuid "430cca3f-7d40-42d8-ab7b-834c506cf953")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "2dea7932-fd2e-4e0a-9c27-df8be4cb13b6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "be9feb58-2f16-4fe8-a954-d0843e1f1d39")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8b7433ec-862e-4aab-b94e-c660e560fdeb")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "f51af688-d10a-4d68-bc3d-21e24ccd48f2")
@@ -5388,13 +5388,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "76954e29-809a-4d75-8e8e-b446e9212da0")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5409,25 +5409,25 @@
 			(uuid "0d419095-347f-49da-a3f3-ec563d480271")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "40d6857e-ebcb-467b-a52c-71789ac2ae95")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "60e513e2-1978-495e-82b4-88245324b960")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0314463a-34cd-486b-b2d5-bfd62f645dc1")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "0a1d4a35-2b88-433c-9477-c2cc13e6af35")
@@ -5490,13 +5490,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "880957e2-eff8-47a3-9f08-64a27634fa02")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5511,25 +5511,25 @@
 			(uuid "84320bf4-06e6-4a08-8323-dadc3dc829fb")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "dfacd3c4-494a-4c74-994d-e423abecb4c3")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "6b712bd2-cbc4-4019-8109-2b5ef1c14059")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "66e5ed05-afe8-4cbf-9e85-c0eeaa941df0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "89446a7f-385a-4e0a-8ccb-6658deee852f")
@@ -5592,13 +5592,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "2d8a1b84-b994-476c-b53d-7a88a2bcfbbc")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5613,25 +5613,25 @@
 			(uuid "5bf90e02-643f-4ef4-a1fd-f1f6adbdd064")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "4a29a4aa-dffb-43aa-b0e0-7163fd0d446d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "af8fff3f-ce5a-4d58-85ea-2f3537a1e7f6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9aab1cd8-2176-45ac-aa4b-7ee2c0479eea")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "3c407286-baac-4882-957c-84fa71ff75da")
@@ -5694,13 +5694,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "155f8c94-9c43-4fe2-afad-4352eaebfd27")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5715,25 +5715,25 @@
 			(uuid "6dd9f600-a053-49e6-886b-29198183b45f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "423b9eaa-5bd8-4f08-8d44-7b96b0b1a333")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "328d2c09-f105-4aad-9cfb-63e25f82f0bb")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c5ed967c-536b-4281-b946-43b2e4058873")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "f32444de-dbbc-42c6-831c-32b54fb4497f")
@@ -5796,13 +5796,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "12df2194-5aca-4d06-a580-14225eaea0c5")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5817,25 +5817,25 @@
 			(uuid "4588ff1f-acfa-43ed-9648-8668ff473ef6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "87a757bc-871d-449c-b3c9-93bfb1a29a3b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "daf2c5bc-9413-4b1e-a386-2d5c2d4a328e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "93bd9edf-5753-4094-a608-242829e5cc1e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "b0ecc0f3-5d3d-4163-8bef-df23f9f5ebe3")
@@ -5898,13 +5898,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b554a7fc-ff8e-4d36-bde8-780a7422a4ee")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -5919,25 +5919,25 @@
 			(uuid "81cdca45-5666-44ce-8706-c51d68b74181")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8110e2ce-b111-4573-a2fa-d88d12eb8a1f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "596eb306-2cd8-4f11-baf5-7f817d0e32c2")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "3a4064dd-daf4-4d3c-a297-fd9f9f5fb0e8")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "78fd5b95-0aa7-4430-95c4-65a32017c703")
@@ -6000,13 +6000,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a3383acd-523e-498e-814c-6d943b27ffaf")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6021,25 +6021,25 @@
 			(uuid "be6ed66c-c8d8-4791-8dfb-8479c7d12517")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c7fa32b1-0617-4421-8c65-1a4cd23ae1fc")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "4b599011-2876-4e92-aeb7-ba91154cdbe8")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6e439efe-f095-40c7-ad98-4ddc60acfd1e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "e5377263-fd35-46d2-929a-1de3dd63bd6f")
@@ -6102,13 +6102,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "790d8356-d015-455c-8a54-21e7ae664ae6")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6123,25 +6123,25 @@
 			(uuid "99661a1a-3c7f-4ea2-b131-59a62a0f4b70")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "45ca77af-52c7-47be-aca4-8b2e2a7cba2c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "15de2b34-192a-48f6-acd1-9a18846e2e1a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c8b2f83f-d9e5-4982-b679-ea35171f2430")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "21b919bd-d240-406b-844c-8f4679bb2dc5")
@@ -6204,13 +6204,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "89aac669-88fd-46a5-b518-94de6ec70466")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6225,25 +6225,25 @@
 			(uuid "b8886e80-e514-4794-80ed-9d3b8c617933")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "4d11e8d9-9207-406a-b0c7-b4f42819c3b5")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "7b7e50c4-1fd2-47ab-accc-ad740fe9dfe2")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c9d21658-289f-4d9a-bb55-c56796adcfd5")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "332b6f99-dd33-4bff-a29c-1c8e21398d51")
@@ -6306,13 +6306,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "56052130-d8ff-4e17-9157-6661777ebcd9")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6327,25 +6327,25 @@
 			(uuid "46a7db63-0e76-4af3-abc3-ae42c225a398")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c2d2ddbe-e171-425f-a6b4-82b65b082aee")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "65efee21-1a6d-4521-8924-141e2ed0f495")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "22f71018-b82d-4ec7-8c12-6ec07d7155c7")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "fb74c473-b0ad-490c-9ce0-8cada56fa057")
@@ -6408,13 +6408,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "dc1a2d34-d426-4c86-af9a-dcaecb6b30e4")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6429,25 +6429,25 @@
 			(uuid "52a31bc1-c24c-4ae6-ad91-03219dc8733a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "db6d80f6-791c-4dd9-9c73-c095e6d7a1d1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "ac325043-a544-4e72-b5ca-c731f689898d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4cd47133-4b09-4954-8b29-55e04aa9d77c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "2e1e31e8-66a5-49c5-aab0-9b7a1a82139b")
@@ -6599,13 +6599,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a3c8c1d0-3c07-45b1-8c20-a7d4e13f90a9")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6620,25 +6620,25 @@
 			(uuid "a2f7d9ff-66ea-4bcf-baaa-3af77c47c914")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "fc9d4032-56ff-4fc6-bc00-8c4b43eaf4d6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0b129348-bc72-4eb9-bcfd-c3692b97f0cd")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e337c351-54ad-4b07-9ed3-896deedc6090")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "167193e5-7f19-42d3-bb85-a71da486e727")
@@ -6701,13 +6701,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "56227f74-134e-4bdc-983b-d875efe23b34")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6722,25 +6722,25 @@
 			(uuid "65f2b8b7-c46e-453f-b651-83a4c82fef20")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "dcfb1ea0-d9e4-4e69-aecd-3127cb9a4dbf")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "33df8006-36ea-4100-9efc-d985b6c6ae1a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0c64f8d9-9f5d-4df2-8b3d-663e6dc2ef23")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "bfcd29a2-37ec-4a9c-b46e-d240182d6442")
@@ -6803,13 +6803,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "d52a4e49-4ad7-477b-8c95-9f3ace351356")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6824,25 +6824,25 @@
 			(uuid "73b727e8-e3ae-43e7-a31e-0e01455b4666")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7b275ae8-9164-4ce7-bc32-dcd894efee63")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "25793dc4-dd5a-4869-84cd-ebb84ee818d7")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a552c3e2-2f73-4c75-8e70-041747a7ba43")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "bc8c37bc-945f-4a14-a08f-f1d054902a8a")
@@ -6905,13 +6905,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9f2a8a5c-93ac-4daf-b424-7ea6b71b6ed4")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -6926,25 +6926,25 @@
 			(uuid "afbfb81a-5091-4b2c-aa54-f19ce4a48cce")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "f7a657d9-6109-4840-82a7-0553a0eca70c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "1e53f8f3-55c7-48cf-8c34-6aa27a5d9960")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f88bf991-1fe0-466c-b5d5-e9c9796fcfd3")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "44f28985-fba3-4cd0-8753-720aff093c85")
@@ -7007,13 +7007,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b568aaa3-72ba-4194-b6da-c7206776fd11")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7028,25 +7028,25 @@
 			(uuid "9a26e257-da0b-4150-87b5-804e638e9367")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "34c46538-9870-44b3-af84-bdea21d1dd24")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "fb7e7025-c773-4244-8777-c4a7d00e5f97")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9494fdf2-e3b0-422d-8315-eb542ee74f7b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a4f6e5cd-4938-4991-a9ad-9af524f33dbf")
@@ -7109,13 +7109,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6754bbbe-afe2-42ad-9327-dec0334ed75b")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7130,25 +7130,25 @@
 			(uuid "9d07442f-0395-4cad-be65-e426bff903fc")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "068ea69b-dfa7-4eba-b077-d798655a2821")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "8b1bb36f-2ca5-4dfb-8b64-716e0e417c8e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "3960dd04-e2cf-42d1-bb77-126de0c87423")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "1417f6bd-698e-41df-b7c6-c6ea89d3b49e")
@@ -7211,13 +7211,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "bb1149db-1c70-484c-9e51-da1fd6e45e25")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7232,25 +7232,25 @@
 			(uuid "7d65bdd7-bd72-4314-843a-253f2b9fea3d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "27d64435-07a2-4bc2-a536-f50a8ec46f22")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "d4eb9c55-6b8b-4cb8-8c02-3381f31b1faa")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "2860a77d-9221-41c9-bb30-17f7c2af3838")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "25e63a5e-bef2-4eac-8b1d-74ee960a4b17")
@@ -7313,13 +7313,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "74209c32-4a55-452f-9498-f003efeeed0c")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7334,25 +7334,25 @@
 			(uuid "71b1f217-1cf8-4611-a469-3d4503db7f9f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c67df74d-5f05-4d15-a0c5-a41e50ef4119")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "f4483425-4a03-46b4-b59a-50d6d97cb21e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "5973ffd2-8811-4122-bf30-f370e1876a6e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "58ab68d0-79fe-4427-bd88-29d83915e9d9")
@@ -7415,13 +7415,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ee5afc42-a167-45b0-b563-3d55435ec0d9")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7436,25 +7436,25 @@
 			(uuid "de9c7aa4-be49-49ea-8856-1d2e10bc01b4")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "55e8341b-2ca5-430d-9d14-1a42dcc5102b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "906b386f-a59b-4d27-9cc1-57e4ad4f8a4c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "5bcd713c-7c38-49ef-ac16-f367db4f0a4f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "36cb0f40-974b-4ac9-9327-974a645c1936")
@@ -7606,13 +7606,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "3c1ebddc-7b0a-426b-aae1-8a47f0ba6f95")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7627,25 +7627,25 @@
 			(uuid "1e168fe2-4644-4137-91a2-c9481795bb7d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "4a39524c-f2ca-4a78-b8ac-6756dd7eb9b6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "60ef21bd-4281-4aef-8806-41ae2c31bfc5")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1d33f19f-e8a8-481a-8b80-52a441f35897")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "10d0913f-5053-4539-9000-a6ef00866cde")
@@ -7708,13 +7708,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e2602a94-be10-47ba-b805-3b1d80b3d66f")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7729,25 +7729,25 @@
 			(uuid "d38f8624-c9f3-4008-b665-fd737c92f62f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "ed893c48-5dfd-42fe-8f5c-1e695d05b46a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "15954b67-ccff-4035-836e-243d12b4dfcc")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "afa0b7b9-ede0-4410-a901-cc5fe04610fd")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "466bd561-2967-4a8b-a834-4f966fe342fe")
@@ -7810,13 +7810,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "101deed5-06a7-45cf-ac29-21c986a2ddb2")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7831,25 +7831,25 @@
 			(uuid "d1201620-cf79-470a-bb83-9a02486ce7b5")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "81aaa464-8834-4cdd-b7a9-39bc7cd9c9a4")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0ed87cb3-19de-434d-802f-810a80a288e2")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f5f5612a-2ede-4565-9044-908d9f101314")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "47c7d39b-04d4-419d-a5c5-0eab9471645b")
@@ -7912,13 +7912,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "96f6c122-0cb8-42f0-a5d9-a0fdd8b05275")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -7933,25 +7933,25 @@
 			(uuid "655f5e7b-f4fd-4c37-9477-c3454bea9104")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7df0b392-d442-48a3-8ede-61a60dc355a6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "ed236df0-40b0-40fc-8fc7-4a85f02fd598")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6d5e31ef-9dca-47a2-86b3-dc6af39c920b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "1d71e593-9b25-49f8-b8dc-0663e5621ce3")
@@ -8014,13 +8014,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4b3b0bf3-050f-4a2b-b12b-2ade68e37c81")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8035,25 +8035,25 @@
 			(uuid "7f944f5e-dbc2-488c-b003-288d7cd5435b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "1da356f6-42cc-4d24-a159-baefc5f7fbb0")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "b98a8ed4-542c-4b99-b250-5c6e81117703")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "082b0adc-4432-4dc6-b51c-ef19e608dbd5")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "475a5547-0c54-4cc3-8396-06f304602dfc")
@@ -8116,13 +8116,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "39d9f5b9-a6ad-49de-aa00-b93f7c8718c4")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8137,25 +8137,25 @@
 			(uuid "129ad86a-2f27-4e2e-b90d-aa342f8e73ea")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "597e280e-64e9-4011-acb2-e55324399f16")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "428bfdf1-c00b-40c8-bad3-1ad91ef05ca8")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0499051b-ee9b-4af1-ad5a-29b8fa5e4752")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "7ea8cd01-12d6-4dee-8d56-7234c38f23a2")
@@ -8218,13 +8218,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8bd066d3-f576-46c8-8bc7-f05f8d8485e5")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8239,25 +8239,25 @@
 			(uuid "9c90ec08-c98b-47a5-bcf5-b3860f4e058a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "71396b80-be97-4c49-ae6a-eb299ec81d61")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "4a3ddb01-3ed5-4bbb-9428-006d86cda909")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "33b5eb3f-9e66-45dd-8c6b-566de48f663a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "6188c77d-81bd-42fc-b6db-f5ce3f049bf3")
@@ -8320,13 +8320,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c0f404ee-cc7c-4b3b-9ae6-d827cce5fbea")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8341,25 +8341,25 @@
 			(uuid "0db5731d-a1de-42e2-b3ef-6c0ac3765d55")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "25db7039-1c77-4018-84c8-3a29eb247451")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "c31adbdc-4224-4a20-b234-fe3f26d03a50")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b2e37ba2-252a-45ae-80ca-de5959f1081a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "0190d6ba-3126-48b1-995e-5ca8af60b7d2")
@@ -8422,13 +8422,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f57d727e-d95a-40a0-9750-f2c12dcd9910")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8443,25 +8443,25 @@
 			(uuid "82faad23-ec39-457f-8842-4964d6619294")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c440050a-a98c-44a7-8b08-278ded12d735")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "f0620152-7dc8-4979-9d71-1e70470bc4e9")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8eccd75a-e601-4c4d-835a-c81f62b0916a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "8b2681fe-898d-4acc-9370-56173a75333b")
@@ -8524,13 +8524,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "cd26cbc0-a976-4ccc-9fe8-d9455e3ad395")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8545,25 +8545,25 @@
 			(uuid "65f79c11-c368-4e4b-a1c8-36bd01296eae")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "d53679c2-c68f-4575-bc0f-acc55efe5552")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "479f2451-9b2c-44a6-ad91-5b35ac0c6291")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "16c47b3a-da6e-48c4-ae22-b3e7361e9481")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "4f2c7a2b-49c2-4d6c-aa6c-caba5bd0a1c7")
@@ -8626,13 +8626,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b8aad022-c003-432c-b2c5-7b3c425973c7")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8647,25 +8647,25 @@
 			(uuid "58653d9b-2ac9-4aa7-9790-4561fc73620d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "75e99145-31cf-4c69-982f-4d76bf4a9b07")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "bec568d0-17e6-4205-b210-ccf7d11f4bd7")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "51fe93d2-c495-4017-b3ae-d1c33b68eeb0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "562ab1d9-53fa-451a-a128-087b7ea59653")
@@ -8728,13 +8728,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "74d26457-7053-4c23-a1e8-de11766df4ed")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8749,25 +8749,25 @@
 			(uuid "5278484c-d519-48f3-a768-6c5fcbbbe1fc")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "84d7dfbf-4dc6-4147-a8ae-20fdecf75964")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "5d98adfc-82b9-4eb7-8854-dff314fda24b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4004c704-dcc1-4972-baab-982fecf96c2a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a951ebf8-f2bb-4a28-8850-2c955b41f437")
@@ -8830,13 +8830,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "5be9667c-c2d0-4f7c-a843-03fcb9862e33")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8851,25 +8851,25 @@
 			(uuid "a63e9590-6c5b-4cf4-bc1a-89282dbd8c17")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "fb063f3f-e211-4762-ada7-3e03b7f6a562")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0983cea3-e672-4f94-aa82-e77f72680ae0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "8f5b3ca8-e571-4e60-ad8b-172aa31f0887")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "6e57cb8c-3ba5-450e-b70a-09b4e0bd3311")
@@ -8932,13 +8932,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "13370c26-9b56-4ccf-a8b8-5dac1108a380")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -8953,25 +8953,25 @@
 			(uuid "6c8bda05-4c17-4474-b774-b7c82063439c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "96e6a308-fcf0-42af-b8df-19797ad6c68e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "735f3099-b8b8-4154-babc-e5c372b05fa2")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0c319183-5bfd-4070-a6c8-26051ab80382")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "10bf00c9-9869-44a8-a919-bb4faa71a086")
@@ -9034,13 +9034,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0e10edac-45b1-422d-922f-8be56727abc0")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9055,25 +9055,25 @@
 			(uuid "898dea82-6aac-4f81-bef1-7a011cb774b3")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "cd90649d-e409-4115-8158-4fd5fb074b30")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "8d393cdb-5109-4db7-96bd-65157bce399f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c6858309-dbaa-49ab-a735-738502252c1d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "f76b523d-dd68-45eb-81cf-7f1c9492e240")
@@ -9136,13 +9136,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "995490ff-2cc0-4f1e-801b-7815a5fd5cd6")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9157,25 +9157,25 @@
 			(uuid "f5f50a7d-1b91-4b67-a79f-e406d98248f7")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "20edf517-d2bb-4dd0-9cd7-572db9cca64c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "8f1809d1-8d3b-42b9-aa84-406d250c97b6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "322e6b88-05dc-4b65-be3e-c05204baa3b4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "c3fd7b17-c3e5-4dba-9894-3dba1f4b59c6")
@@ -9238,13 +9238,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "14d2f2b2-c39b-4ed9-a15c-52c775294b7d")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9259,25 +9259,25 @@
 			(uuid "aa29f98d-d4eb-4149-ba73-68941ce07306")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "f0d173ba-e905-4885-97d8-13995d279fb1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "7e58f812-996f-44df-a9d7-708f079e63c2")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "64e8d967-74ef-4205-8130-c1d02cf41b55")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a8d31362-9115-4a6e-b6cc-40c01245d0f9")
@@ -9340,13 +9340,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0ebcb170-1b44-4aaa-80ee-862c709ef270")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9361,25 +9361,25 @@
 			(uuid "717d686f-2620-46a5-b67f-d7faa86acdea")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "936803da-9d83-4740-917c-c55a0f45a9ad")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "423d11dc-0f15-47a6-917b-e9c51f2e1070")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1bfc88ff-8bf4-484c-9fb3-577c447d299a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "919dd5a9-dacb-4bdb-be07-35ceddb1e6a6")
@@ -9442,13 +9442,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "81e87391-268e-4550-b0c6-79f8c8a22c09")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9463,25 +9463,25 @@
 			(uuid "bfba6109-bfcd-4bc5-828d-a626a64faec0")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "0b4e1bdb-d39b-416a-883d-6bc82d535d36")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "94e92142-d9fa-4727-9c84-c71c6dc6f363")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4299ebb5-12e8-4095-8a93-d79c8d4b3631")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "12eeeafe-5ab9-48e0-ba32-f2d1173a0c3b")
@@ -9544,13 +9544,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e40ffbc8-0c8e-45e2-b7a8-50baef942fc5")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9565,25 +9565,25 @@
 			(uuid "6ee46766-ac7c-496e-8728-11407c75673c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "94ca4932-b988-4f12-ac4e-a6ff45741317")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "f5ce78fa-7f6d-41e0-9b3d-3322f685657e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ac832750-c65d-46dc-9927-1bb80a47e6ba")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "23c526d3-9759-4c39-8b6b-6a5ee0497640")
@@ -9646,13 +9646,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ee9e8bcd-a353-460a-8de5-c887c18fdfd4")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9667,25 +9667,25 @@
 			(uuid "88bf2aff-1033-4a3a-b663-8da94f717d12")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c0b92671-c95e-45c6-babc-08b4c424b531")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "ea187224-c4c5-430f-bf21-b55f8e64728f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "dae5fcb1-a457-4578-bff1-0f9c4f732ba1")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "05a2f5cd-f3fe-4aa2-8dff-9f86fa2f35e5")
@@ -9748,13 +9748,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0a3e706f-cce3-4caa-8f2e-14d24749c30b")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9769,25 +9769,25 @@
 			(uuid "e5b3d37a-ed96-43d8-b7f2-530fb59fbc63")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8bfa37f1-40b5-4fe8-96ab-fc693e289903")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "dfc3a32f-801c-4f78-9bbf-b9ab172ff19e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "caad0e98-3b33-447d-948e-590a0642562c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a381611e-84d1-495d-8982-303a3662a160")
@@ -9850,13 +9850,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "1f32c740-9bab-4601-85e5-b83fa5f91184")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9871,25 +9871,25 @@
 			(uuid "926fb0d3-4ee0-4446-8cb0-1f5436056c64")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "d03c0512-e4a7-4700-9c92-0da59fe0ca51")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "3629833d-3938-4812-bbf3-bee2700b6fff")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b7f9f7fe-852e-40a6-bad0-be13f705f690")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "3f6f8ea6-bfa9-4dbc-800f-c77d593a8ef5")
@@ -9952,13 +9952,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "800b74b1-af8e-4c9c-b6e7-b42663c2f156")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -9973,25 +9973,25 @@
 			(uuid "e2b78e45-c09a-4692-ae4b-843499d54512")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7f534a6c-f267-43a3-b65c-206c007e2254")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "32558a46-a1d3-41fd-a6a8-3aae07763a75")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e612ce0f-ab10-424b-9e55-e51c7d20e8a4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "ffbd809e-3db1-40db-8c1d-58b6ff66f449")
@@ -10054,13 +10054,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "33d8fa2e-bfa7-4546-bf5d-87e8f7eedfb8")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10075,25 +10075,25 @@
 			(uuid "d1862d86-be45-4db5-b5b8-69ed3a3f159f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "803378b6-f9b9-45d4-a29f-29ae894bc91e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "7fe56aae-c84d-4862-bff2-0db29a07c587")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "9e6f253e-fe3f-4d0a-a2ba-22e4f0a3b868")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "5d6960b3-61ab-4a9b-b55d-67ce858f370b")
@@ -10156,13 +10156,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "521370e9-f50f-49ff-8025-1b446b321bbc")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10177,25 +10177,25 @@
 			(uuid "99428f52-faf1-476a-82e3-f6e2763ce213")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "73d72f01-39af-40e7-8296-86a4ea4b57df")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "73e64a48-45f7-41bb-b2c2-a4ff3414f5b8")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "0d2b631c-81ee-4966-9f72-326bd9c0737c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "f0ec3e64-346e-4438-a6a1-65d892769b38")
@@ -10258,13 +10258,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "79e1d0ab-9534-4d24-8bb8-d7b34a6d1818")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10279,25 +10279,25 @@
 			(uuid "c01dde18-013f-4a99-806d-13b628f043aa")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "42ee26a0-6243-41e1-84d7-bf80bd50d602")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "f3ed79a2-4df3-4c70-af63-f564b5ff3744")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ac185eda-9829-4f22-8a6a-1a75a896764a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "af83ac50-5729-4583-948d-a2d84f62a10f")
@@ -10360,13 +10360,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "18eb7781-76b1-4720-9986-6b7c69bd5adb")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10381,25 +10381,25 @@
 			(uuid "f76e2fbd-b855-4cd8-aa20-442eedf789a7")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "2082ed51-4d3d-49e5-9698-45a1fb3c356f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "2e7a917a-03d2-48e7-8985-2bb27bf8a46a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a66cf0cb-7bf5-472a-ac57-f9ebd1f3e06f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "ea82e7fd-a343-40d1-ba1a-06c73bbd9a2c")
@@ -10462,13 +10462,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "3619886d-9322-4a04-8c25-64c5e4a32ff0")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10483,25 +10483,25 @@
 			(uuid "947befe0-acbb-4f8e-a92d-92e4cebea5cf")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "4321a109-1d48-4ffa-b1de-cdd5b46cf8ce")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "a8f4b852-4db9-46e6-afdb-14b7b7e9003c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b6eae817-a549-4c22-ba20-f6871b131282")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "206a6b4e-dd36-4715-9bf3-41aa9adaf261")
@@ -10564,13 +10564,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "07d239f4-0049-4acc-b405-a37a56e52ba3")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10585,25 +10585,25 @@
 			(uuid "289acdfd-8d8a-4fc2-896d-8063305715c1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "430fbb64-ed37-4e28-93a9-6f79dcdf5ea1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "02493fea-5559-4d37-bbfd-0c2d7dd7eccc")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "cc8b9f1a-39d8-467f-b76f-d6639d677f2f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "d31ac5d4-c333-4d72-b106-af048a675ede")
@@ -10666,13 +10666,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "785f326f-48db-4c81-b934-0ad2bde89f90")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10687,25 +10687,25 @@
 			(uuid "e708ad59-7396-4192-bfc9-7123d61644d6")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "97ec7246-a479-4282-b13f-d436b6b4228f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "cb959f52-d0ea-47e7-8cf1-6e2efdd4adf7")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a0437ca4-4c58-447c-abfe-28be77362b1c")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "66ca7244-4778-4a0b-bc08-c3eceb16f3c2")
@@ -10768,13 +10768,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "81ad3807-e4c5-4259-8b3e-531432f70092")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10789,25 +10789,25 @@
 			(uuid "7470cb4e-74e2-40f8-9b42-f538698be696")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "897ef2ea-41b4-425c-aaf0-39ac3ebfed8c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "5709a806-fa16-4d35-be0f-6c00a023076d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "d886a1ba-dfb5-44a0-8b4d-d4b735bb5b30")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "ed633f59-4b1b-447c-92a3-0f1474d06cda")
@@ -10870,13 +10870,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "7ee482aa-1e81-4d10-861a-758913cfd9a0")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10891,25 +10891,25 @@
 			(uuid "a522e46a-3b6f-4798-a3ac-9aecb12437ab")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "d5ad2a50-141a-40b3-bdd0-13e66200b223")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "dfb375b7-04eb-4cb2-97d3-e5019caa5f93")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6a7edae3-5245-4678-8f32-a80c348b8adc")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "bd3e2f3c-1c4d-4174-b6b5-17c8a947d31c")
@@ -10972,13 +10972,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "682fbc69-1348-4c09-9c52-7eddf3056eea")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -10993,25 +10993,25 @@
 			(uuid "fad21d0a-e221-41d3-bf7f-d5fd95e609ba")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "a5bf4c1a-7ed5-4b82-b547-6efbe9a2b235")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "de1ad49d-f663-4863-b904-d382d86065a4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "87260616-06de-4903-87bc-54c37c3ea5b0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "8b4195f9-f874-440d-a3fa-0b40900987c6")
@@ -11074,13 +11074,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "694cb3c1-b224-4afe-b2f4-1bb34c3e63bf")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11095,25 +11095,25 @@
 			(uuid "1e8d7858-5674-49ac-82e5-72867ebf1aaf")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "3d331657-e525-4fbb-8eb4-e5682a10e742")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "0e5c5cdd-5834-4591-9e23-a9debb6d2af7")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4fa2458f-199b-49b1-8890-9712a2c55bcb")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "341ff679-4c12-46e9-97a0-a56e7e37b71a")
@@ -11176,13 +11176,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a31b5118-338e-4099-a9b6-8c2b083b05ee")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11197,25 +11197,25 @@
 			(uuid "228437bd-9299-413d-aa6b-8b4fd4b515a9")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c0cab9b8-b3a9-4807-9746-55d2e33ec81b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "a0917653-8ad8-4b96-bde2-8ccc7876ed30")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "e01bdc4e-5a0f-41cb-be68-0581c201e2cc")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "c9e352f5-9715-4f5d-bc54-18cb0e6288ce")
@@ -11278,13 +11278,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "7ee9020a-4eca-4f4b-9a54-be66267d9121")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11299,25 +11299,25 @@
 			(uuid "403668f3-0a6d-40ab-bdf0-3c705cc77eaf")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "06116ba0-3366-4fc4-b757-ba2fe06c71a1")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "527287a5-d6a9-4c97-a5bb-b7f316581a14")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "3cbfecee-d40a-4ace-8275-02b3ca25d30f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "c06949b5-4bce-4233-9660-788025814079")
@@ -11380,13 +11380,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "5439a42b-2cb8-41e4-ba42-1b06579cba50")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11401,25 +11401,25 @@
 			(uuid "8edec2db-1ca1-47db-8ef8-88639943d10f")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "c4330af3-7273-4c06-b919-c107ed63a13a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "3a8cb115-07bf-4e3a-a4f6-1b99a48bb2f3")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "a6b76448-5231-43c4-8037-66fa317ebda4")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "80618589-bac1-4326-8af5-48a7a9b1f30a")
@@ -11482,13 +11482,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f1086f5c-13d0-43c6-bd65-e3299a6a7313")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11503,25 +11503,25 @@
 			(uuid "b19fa637-bac9-4f79-b64a-3058eab288dd")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "6ad9efaf-da21-4687-9e5d-c8c364a3f93e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "ca05ff15-2c7a-4a58-b513-7d0d686645c3")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "b2f4d1d3-3693-42be-a934-0365e0eb4d83")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "d996d175-45cd-47e0-b02f-d60986b2ba89")
@@ -11584,13 +11584,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "bcf61a96-a5f3-4724-99d1-f2700ac7d13d")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11605,25 +11605,25 @@
 			(uuid "f8fe2714-ad95-44cc-bbee-cdbd24bbd922")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "5ae97376-9328-49de-a07d-d20051ff8f8b")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "6f23e392-abae-4559-9150-3170bd3d910f")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "2ce9f264-fd28-4916-abf1-60c038c433b6")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "94db567c-48a6-4415-b0f4-90febca618c1")
@@ -11686,13 +11686,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "65e9af6e-069d-4f20-9a18-0ebedb6c8b3e")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11707,25 +11707,25 @@
 			(uuid "6236acd1-9bad-4bee-b251-b15d53f68ffc")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "59062247-489d-4c74-89e0-82fc4a20ac3d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "d18d9e5b-18d6-4dd1-a4e6-4a257a95904b")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "98799865-c5cf-4917-99b0-ae21cce0f321")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "8a56c5ac-b7de-4c1d-b3bf-c7af44903220")
@@ -11788,13 +11788,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "38ef3406-b823-4744-912d-2387306c27e2")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11809,25 +11809,25 @@
 			(uuid "e7022d8c-3a68-4a3d-860a-3be5215a3503")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "e3b54313-9205-445d-a320-d45d8ce2d9d4")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "6285c88c-77f8-4601-9b92-eed5af0cf107")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c4c3eefd-522a-4d59-9058-3ee8416e0c26")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "b4f2cd55-8c6b-47c2-bcaa-6bdc055314e2")
@@ -11890,13 +11890,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "278491c0-4777-4d6a-8eb3-a49793bf638b")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -11911,25 +11911,25 @@
 			(uuid "11039292-16e4-4808-b19d-7cba98f2006a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "af995388-b112-4dab-9063-61a1293ba7d2")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "c2386094-dc31-4d15-82e2-fc5ab76560e0")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "271dfb6c-0100-43af-862d-5d44db724817")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "2659d65b-9c82-491d-bc34-2dcd8630a5f8")
@@ -11992,13 +11992,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "d39b46b7-7ea4-4fbe-bffa-b9cae7555a92")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12013,25 +12013,25 @@
 			(uuid "11827bf3-0cd1-4098-8dc5-6a7d7bb55942")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "8eb72881-126e-456e-b712-889a501e2373")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "fce13b0e-1094-4942-bffa-899838109fed")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "54cd2c55-b9f5-459c-8892-160ea7eacc75")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "b11154c2-dbb6-473d-bcc5-9e9f7eb632c6")
@@ -12094,13 +12094,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "dbac2949-cef3-431c-adec-4e53f134785a")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12115,25 +12115,25 @@
 			(uuid "edc2334f-6caf-4912-9279-aee0ea810979")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "1a473e39-f329-4f45-9315-68d933458d49")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "362a8a08-900b-43ab-b162-e41cd948f07e")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "c21bbaff-22f9-498b-b05a-e5b5d3747618")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "5ff35e62-bb6e-4755-bfef-50122d825593")
@@ -12196,13 +12196,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "53d0d1b1-a019-4674-9721-95078535f37b")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12217,25 +12217,25 @@
 			(uuid "a1f9fcb3-f527-4837-a745-dd2c16272c9a")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7f61fcef-92fa-4a94-933a-db393609028d")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "fec6fac6-e7a4-4220-8c90-13edd8f0f285")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "af5ba5b2-76d4-4fd5-b2b2-c220384eb551")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a6e828bb-d7de-4731-9ee5-b3d8b6c929e5")
@@ -12298,13 +12298,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "4d46acb5-82c0-4d17-b708-91fc20a78774")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12319,25 +12319,25 @@
 			(uuid "72281009-978b-4bcd-9213-a1d46cea54cc")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "bbd84d28-01cc-47b4-b611-a934987c087c")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "66e330fe-f44a-495b-9c18-ee98fecbbb50")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f55d0ec2-d2a1-4463-bfe2-8699a9477c49")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "745f6b27-5d0b-4f8c-88af-5ee1df757ea2")
@@ -12400,13 +12400,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "2beaa2b1-589c-4e39-9071-6f5d81fa7673")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12421,25 +12421,25 @@
 			(uuid "9a919f17-df05-45d3-b875-040755bdc010")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "56531f29-d0b9-41ae-938c-ed583d79efee")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "2b719c0b-2fbe-414a-8ba9-2002876dec28")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f37b0da3-1310-4208-b4b5-e65e6c0a6326")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "a0ffdbec-f5ac-4f9d-8bf0-cf2e8059abc7")
@@ -12502,13 +12502,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "dc16bf4d-4250-4c20-a0c2-48f97350927d")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12523,25 +12523,25 @@
 			(uuid "60be18e8-9f9e-4b8d-88dd-f1c399575a3e")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "7d57c81f-1b5f-41d5-9eec-7e3b084a54a9")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "a7a390bd-52d8-4f64-a59b-a420cd5a7359")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ddd46eea-19ed-48ae-b904-746db5b0021d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "06a760fd-9195-4015-889a-989b556eed34")
@@ -12604,13 +12604,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "f94cad59-04e4-4116-a9ad-42d48be51730")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12625,25 +12625,25 @@
 			(uuid "8c803816-c54d-4da1-894d-5bd841beb7c7")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "248cd532-c190-4379-918a-dfe951e67cc8")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "d918219f-e9dd-45e0-9c74-f88e48d26d0d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "d6d78451-eb2c-4f57-b462-cac63493ec2a")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "08a9bef1-5769-46c5-99e6-e36c215afa4e")
@@ -12706,13 +12706,13 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0 -0.4)
 			(size 1.524 0.8)
 			(layers "B.Cu" "B.Mask")
 			(uuid "ba5e2be5-12fb-4a1f-a3ad-ccf99d2f70be")
 		)
-		(pad "" smd rect
+		(pad "1" smd rect
 			(at 0.4 0)
 			(size 0.8 1.524)
 			(layers "F.Cu" "F.Mask")
@@ -12727,25 +12727,25 @@
 			(uuid "f753a7cc-0537-4e5b-81b3-6ad20e32b696")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 1.524)
 			(layers "F.Cu" "F.Mask")
 			(uuid "0ddff2ab-07e1-4208-ab68-8ecbcdb89359")
 		)
 		(pad "2" smd rect
-			(at 1.2 0)
+			(at 1.25 0)
 			(size 0.6 2.54)
 			(layers "F.Cu")
 			(uuid "b31e9abd-18e7-4b02-9c98-7f2f184d744d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 1.524)
 			(layers "B.Cu" "B.Mask")
 			(uuid "6a1e77cd-0d7f-4e63-a08a-c2736f7d724d")
 		)
 		(pad "3" smd rect
-			(at 0 -1.2 90)
+			(at 0 -1.25 90)
 			(size 0.6 2.54)
 			(layers "B.Cu")
 			(uuid "5c6e6b70-4a2b-4309-a52a-81427b049a44")
@@ -14143,13 +14143,13 @@
 		(uuid "e79648b7-2d24-4742-b995-3d2e87edc739")
 	)
 	(gr_text "C.Brooks \n2025"
-		(at 153.005 91.085 0)
+		(at 152.505 91.485 0)
 		(layer "F.SilkS")
 		(uuid "cc1eb409-9eb6-40a0-a435-89fc81dd0ecb")
 		(effects
 			(font
-				(size 0.4 1)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
