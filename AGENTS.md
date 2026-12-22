@@ -178,7 +178,9 @@ zero). `release.yml` refuses any other tag.
   one board has and the library should not carry takes a `protokit:` lib id, as the
   classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
-  Every widget except conn-rca still carries the libraries it was imported with (#2).
+  A redrawn widget links only to KiCad's stock libraries, KiCad-Master-Lib or a library
+  in its own folder drawn from a datasheet; a widget not yet redrawn still carries the
+  libraries it was imported with (#2).
 - Each board's project folder holds an `fp-lib-table` naming every library the board
   links to: KiCad-Master-Lib's through the submodule, relative to `${KIPRJMOD}`, and
   KiCad's own through `${KICAD10_FOOTPRINT_DIR}`. DRC then compares every copy with its

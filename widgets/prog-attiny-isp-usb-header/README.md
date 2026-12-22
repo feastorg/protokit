@@ -27,8 +27,9 @@ RESET held low).
 | 8 | VCC | 2 | | 1 (VDD) | J3 pin 1, C1 10 µF to GND, D1 (power LED) through R2 300 Ω |
 
 - J1 is the Atmel 6-pin ISP header: 1 MISO, 2 VCC, 3 SCK, 4 MOSI, 5 RESET, 6 GND.
-- J4 (USB) is VDD, D-, D+, ID, GND. ID (pin 4) connects to nothing here. Facing
-  conn-usb-ab-micro-vusb's J2 (GND, ID, two data pins, VDD), GND, ID and VDD line up.
+- J4 (USB) is VDD, D-, D+, ID, GND. ID (pin 4) connects to nothing here.
+  conn-usb-ab-micro-vusb's J2 runs the other way (GND, ID, D+ through R3, D- through R2,
+  VDD), so facing it every pin meets its own: J4 pin k meets its pin 6 - k.
 - J3 (PWR, 2x2) plugs into a breadboard's power rails: pin 1 is VDD (the `+` mark), pin 4
   GND; pins 2 and 3 only hold the board and connect to nothing.
 - SW1 is drawn for the Omron B3F-1000 (6 mm, 6.5 × 4.5 mm terminal pitch): its terminals
