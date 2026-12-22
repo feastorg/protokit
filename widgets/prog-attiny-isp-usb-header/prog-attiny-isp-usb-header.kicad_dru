@@ -1,1 +1,72 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards' margins. Each rule names one pair of
+# footprints by reference, with the reason the parts fit; every other pair keeps the
+# board's courtyard check. tests/test_widget_bodies.py holds each named pair's bodies
+# (their fabrication outlines) 0.05 mm apart, or at the `body gap` a rule states, and
+# keeps either part's SMD pads from under the other's body.
+
+# U1 (DIP-8) and U2 (SOIC-8, 208 mil) are alternatives on one site: one is fitted.
+# one site
+(rule "U1 and U2: one site"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'U2') || (A.Reference == 'U2' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# U1's body ends 1.9 mm before J2's; only U1's leads lie between them.
+(rule "U1 and J2"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# U1's body ends 0.44 mm before J3's at the 8P3 drawing's nominal length (D 0.365 in) and meets it at the maximum (D 0.400 in), which its fabrication outline draws.
+# body gap: 0mm
+(rule "U1 and J3"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# U2's lead tips end 0.93 mm before J3's body at the 8S2 drawing's maximum span (E 8.26 mm).
+(rule "U2 and J3"
+	(severity ignore)
+	(condition "(A.Reference == 'U2' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'U2')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# C1 (0805) and R1 (0603) sit 1.43 mm apart on the back, 0.39 mm between their bodies.
+(rule "C1 and R1"
+	(severity ignore)
+	(condition "(A.Reference == 'C1' && B.Reference == 'R1') || (A.Reference == 'R1' && B.Reference == 'C1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# D1 and D2 (0603 LEDs) sit 1.43 mm apart, 0.63 mm between their bodies.
+(rule "D1 and D2"
+	(severity ignore)
+	(condition "(A.Reference == 'D1' && B.Reference == 'D2') || (A.Reference == 'D2' && B.Reference == 'D1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# J1's and J4's header bodies abut on the 2.54 mm grid, as a longer header's do.
+# body gap: 0mm
+(rule "J1 and J4"
+	(severity ignore)
+	(condition "(A.Reference == 'J1' && B.Reference == 'J4') || (A.Reference == 'J4' && B.Reference == 'J1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# SW1's 6 mm body (Omron B3F) ends 0.49 mm before J4's.
+(rule "SW1 and J4"
+	(severity ignore)
+	(condition "(A.Reference == 'SW1' && B.Reference == 'J4') || (A.Reference == 'J4' && B.Reference == 'SW1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# J1 pad 6 (GND) joins the B.Cu GND zone with at least two spokes. On F.Cu it has one
+# spoke into the main GND zone and one into an island that tracks fence off, which only
+# this pad ties to GND; DRC counts the island spoke apart, so it finds 1 of the 2 spokes
+# the board asks for. KiCad 10 places that marker at the island spoke, not at the pad
+# (`ignoredSpokePos` in drc_test_provider_zone_connections.cpp), so no exclusion key can
+# be derived by hand. This rule lowers the F.Cu spoke count for this pad alone to 0; the
+# pad keeps its F.Cu spoke to the main zone and its B.Cu spokes, and every other pad keeps
+# the board's two.
+(rule "J1 pad 6 on F.Cu: island"
+	(layer "F.Cu")
+	(condition "A.memberOfFootprint('J1') && A.Pad_Number == '6'")
+	(constraint min_resolved_spokes 0))

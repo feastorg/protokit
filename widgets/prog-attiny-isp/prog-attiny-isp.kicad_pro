@@ -52,7 +52,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|149777350|111983600|655f988f-1029-467f-872a-1da25cf5fbc0|bcd2cef0-74ce-5731-b238-1e8d220a157c|B.Cu",
+          "U1 pad 4 (GND) joins the F.Cu GND zone with at least two spokes (DRC finds no starved thermal there); on B.Cu the tracks around it leave room for one."
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
