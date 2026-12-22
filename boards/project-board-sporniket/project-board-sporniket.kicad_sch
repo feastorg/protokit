@@ -1373,12 +1373,15 @@
 			(embedded_fonts no)
 		)
 		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -1414,7 +1417,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 0 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1425,7 +1428,7 @@
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1463,7 +1466,7 @@
 						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1475,19 +1478,7 @@
 					(mid -1.2656 0)
 					(end -0.254 1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1499,19 +1490,7 @@
 					(mid 1.2656 0)
 					(end 0.254 -1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1523,7 +1502,7 @@
 						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1533,8 +1512,8 @@
 			)
 			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -5.08 0 0)
+					(length 3.81)
 					(name "A"
 						(effects
 							(font
@@ -1551,8 +1530,8 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 5.08 0 180)
+					(length 3.81)
 					(name "B"
 						(effects
 							(font
@@ -10512,7 +10491,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 157.48) (xy 307.34 157.48)
+			(xy 295.91 157.48) (xy 306.07 157.48)
 		)
 		(stroke
 			(width 0)
@@ -14722,7 +14701,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 157.48) (xy 243.84 157.48)
+			(xy 232.41 157.48) (xy 242.57 157.48)
 		)
 		(stroke
 			(width 0)
@@ -18292,7 +18271,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 157.48) (xy 314.96 157.48)
+			(xy 321.31 157.48) (xy 316.23 157.48)
 		)
 		(stroke
 			(width 0)
@@ -27482,7 +27461,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 157.48) (xy 251.46 157.48)
+			(xy 257.81 157.48) (xy 252.73 157.48)
 		)
 		(stroke
 			(width 0)
@@ -29840,46 +29819,6 @@
 		)
 		(uuid "fff837ca-4e6a-4b93-aae4-df71eb9e5133")
 	)
-	(label "A[1..34]"
-		(at 33.02 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5dfdca8-9d2f-442e-94c9-4bc74659b4b1")
-	)
-	(label "B[1..34]"
-		(at 120.65 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a50d286-8647-4711-88c8-790f49115a5d")
-	)
-	(label "C[1..34]"
-		(at 33.02 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "03180d62-76f9-45e9-be6f-2b0c0bede976")
-	)
-	(label "D[1..34]"
-		(at 120.65 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9504eee7-bb43-4ec2-a7ff-f238aea57884")
-	)
 	(label "C28"
 		(at 35.56 226.06 180)
 		(effects
@@ -29959,6 +29898,16 @@
 			(justify right bottom)
 		)
 		(uuid "02f89d83-b2a0-4c95-82ad-a4225542d3a6")
+	)
+	(label "C[1..34]"
+		(at 33.02 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "03180d62-76f9-45e9-be6f-2b0c0bede976")
 	)
 	(label "D19"
 		(at 172.72 203.2 180)
@@ -34210,6 +34159,16 @@
 		)
 		(uuid "8a4b8b21-3245-4474-84b7-f27c7bf633a4")
 	)
+	(label "B[1..34]"
+		(at 120.65 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a50d286-8647-4711-88c8-790f49115a5d")
+	)
 	(label "D18"
 		(at 147.32 200.66 180)
 		(effects
@@ -34539,6 +34498,16 @@
 			(justify right bottom)
 		)
 		(uuid "94f713ba-aabe-4ef6-869a-61906ff67b96")
+	)
+	(label "D[1..34]"
+		(at 120.65 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9504eee7-bb43-4ec2-a7ff-f238aea57884")
 	)
 	(label "D32"
 		(at 134.62 236.22 180)
@@ -36009,6 +35978,16 @@
 			(justify right bottom)
 		)
 		(uuid "c59d0bb3-419d-4cbe-a910-06e6ffc8ed23")
+	)
+	(label "A[1..34]"
+		(at 33.02 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5dfdca8-9d2f-442e-94c9-4bc74659b4b1")
 	)
 	(label "B16"
 		(at 172.72 88.9 180)
@@ -42790,7 +42769,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -43396,7 +43375,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

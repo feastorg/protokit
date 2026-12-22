@@ -97,9 +97,7 @@
   "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
    "unconnected": 0
   },
-  "boards/project-board-sporniket/project-board-sporniket.kicad_sch:erc": {
-   "warning:lib_symbol_mismatch": 2
-  },
+  "boards/project-board-sporniket/project-board-sporniket.kicad_sch:erc": {},
   "boards/protoplus/protoplus.kicad_pcb:drc": {
    "unconnected": 0
   },
