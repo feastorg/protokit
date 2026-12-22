@@ -101,8 +101,7 @@
    "warning:text_height": 1
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
-   "unconnected": 0,
-   "warning:isolated_copper": 199
+   "unconnected": 0
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_sch:erc": {
    "warning:lib_symbol_issues": 38
