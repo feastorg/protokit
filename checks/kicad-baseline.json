@@ -97,26 +97,20 @@
    "unconnected": 0
   },
   "widgets/conn-audio35-3p/conn-audio35-3p.kicad_pcb:drc": {
-   "error:solder_mask_bridge": 9,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 5,
-   "warning:silk_overlap": 6
+   "warning:silk_edge_clearance": 2
   },
+  "widgets/conn-audio35-3p/conn-audio35-3p.kicad_sch:erc": {},
   "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:silk_edge_clearance": 7,
-   "warning:silk_over_copper": 10,
-   "warning:silk_overlap": 1,
-   "warning:text_thickness": 1
+   "warning:silk_edge_clearance": 5
   },
   "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_sch:erc": {},
   "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_pcb:drc": {
-   "error:items_not_allowed": 2,
    "unconnected": 0,
-   "warning:lib_footprint_issues": 3,
-   "warning:silk_edge_clearance": 79,
-   "warning:silk_over_copper": 36,
-   "warning:silk_overlap": 43
+   "warning:silk_edge_clearance": 7,
+   "warning:silk_over_copper": 4,
+   "warning:silk_overlap": 2
   },
   "widgets/conn-dsub-db9-da15-de15/conn-dsub-db9-da15-de15.kicad_sch:erc": {},
   "widgets/conn-rca/conn-rca.kicad_pcb:drc": {
