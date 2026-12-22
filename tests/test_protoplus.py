@@ -1,6 +1,6 @@
 """protoplus's node grid, as #48 accepted it. protoplus.kicad_dru ignores clearance
 between two pads of the node footprint, so DRC would pass a node moved close to its
-neighbour without touching it (0.2 mm left leaves 0.078 mm between ring and strip):
+neighbour without touching it (0.2 mm left leaves 0.028 mm between ring and strip):
 this test holds every node to its point on the 2.54 mm grid instead."""
 
 import re
@@ -16,7 +16,7 @@ ROWS, COLS = 14, 9
 CELLS = {(r, c) for r in range(ROWS) for c in range(COLS)
          if r not in (0, ROWS - 1) or 2 <= c <= COLS - 3}
 # Row 0 was drawn 5 um off the grid (y 55.765, x from 149.815). Snapping it would move
-# copper and mask by 5 um for nothing; 0.01 mm is far under the footprint's 0.1 mm gaps.
+# copper and mask by 5 um for nothing; 0.01 mm is far under the footprint's 0.15 mm gaps.
 TOLERANCE = 0.01
 
 

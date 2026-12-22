@@ -1,6 +1,6 @@
 (version 1)
 
-# Each OrthogonalBus_Node_ProtoPlus is one hole whose tab, on each face, sits 0.1 mm
+# Each OrthogonalBus_Node_ProtoPlus is one hole whose tab, on each face, sits 0.15 mm
 # from that face's bus strip: the gap is the solder jumper that joins the hole to the
 # bus. Neighbouring nodes' strips abut and form the bus. None of these pads has a net,
 # so KiCad reads every gap and every abutment as a clearance between two nets, and the
