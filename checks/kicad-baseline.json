@@ -217,44 +217,10 @@
    "warning:silk_overlap": 10
   },
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
-   "error:starved_thermal": 5,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 163,
-   "warning:text_height": 6,
-   "warning:text_thickness": 4
+   "warning:silk_edge_clearance": 6
   },
-  "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:ground_pin_not_ground": 2
-  },
-  "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_pcb:drc": {
-   "error:starved_thermal": 5,
-   "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 163,
-   "warning:text_height": 6,
-   "warning:text_thickness": 4
-  },
-  "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:ground_pin_not_ground": 2
-  },
-  "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_pcb:drc": {
-   "error:starved_thermal": 5,
-   "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 163,
-   "warning:text_height": 6,
-   "warning:text_thickness": 4
-  },
-  "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:ground_pin_not_ground": 2
-  },
+  "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_sch:erc": {},
   "widgets/input-button-led-smd/input-button-led-smd.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:silk_over_copper": 9,
