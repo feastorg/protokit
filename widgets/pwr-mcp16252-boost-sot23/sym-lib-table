@@ -1,4 +1,8 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "MCP16252 v1-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/MCP16252 v1-eagle-import.kicad_sym")(options "")(descr "the project's own library"))
+	(lib (name "Connector_Generic")(type "KiCad")(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")(options "")(descr "KiCad's own library"))
+	(lib (name "Device")(type "KiCad")(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")(options "")(descr "KiCad's own library"))
+	(lib (name "Jumper")(type "KiCad")(uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym")(options "")(descr "KiCad's own library"))
+	(lib (name "KMLib_IC_Power")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/symbols/KMLib_IC_Power.kicad_sym")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "power")(type "KiCad")(uri "${KICAD10_SYMBOL_DIR}/power.kicad_sym")(options "")(descr "KiCad's own library"))
 )
