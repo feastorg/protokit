@@ -40,7 +40,7 @@
 	)
 	(setup
 		(pad_to_mask_clearance 0)
-		(allow_soldermask_bridges_in_footprints no)
+		(allow_soldermask_bridges_in_footprints yes)
 		(tenting
 			(front yes)
 			(back yes)
@@ -14143,13 +14143,13 @@
 		(uuid "e79648b7-2d24-4742-b995-3d2e87edc739")
 	)
 	(gr_text "C.Brooks \n2025"
-		(at 153.005 91.085 0)
+		(at 152.505 91.485 0)
 		(layer "F.SilkS")
 		(uuid "cc1eb409-9eb6-40a0-a435-89fc81dd0ecb")
 		(effects
 			(font
-				(size 0.4 1)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
