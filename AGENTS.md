@@ -124,8 +124,8 @@ board stores.
   (`A.memberOfFootprint('<lib>:<name>') && B.memberOfFootprint(...)`), never to a type
   board-wide, so every other item keeps the board's rules; it lists each constraint the
   pairs trip, since KiCad reports a pair silenced under one constraint under the next
-  it fails (until KiCad-Master-Lib numbered protoplus's tabs, each tab over its hole's
-  ring moved from `clearance` to `hole_clearance`).
+  it fails (until KiCad-Master-Lib numbered protoplus's tabs, the tabs over their holes'
+  rings that KiCad reported as `clearance` moved to `hole_clearance`).
   Every value carries its unit (`0.2mm`): KiCad 10 drops a bare number without a word.
   An ignored violation is not reported at all, so `kicad_check.py` cannot count it as
   `excluded:<type>`: the rule file, with a comment saying why the geometry is no defect,
