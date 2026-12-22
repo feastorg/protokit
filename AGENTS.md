@@ -138,6 +138,25 @@ board stores.
   for every pair the condition matches, so the condition is as narrow as pad properties
   allow (`A.Pad_Number`, `A.Pad_Type`) and a test holds what it cannot
   (`tests/test_olimex_smt.py`: one site per package matched by library id).
+- A `.kicad_dru` rule stands in for a `.kicad_pro` exclusion only where the marker's key
+  cannot be derived by hand. kicad-cli's report gives a marker's items but not the
+  marker's own position, which the key starts with. For a `courtyards_overlap` the
+  report gives only the two footprints' positions, and nothing says where between them
+  the marker sits; a `starved_thermal` one of whose spokes reaches an isolated island is
+  placed at that spoke (`ignoredSpokePos` in KiCad 10's
+  `drc_test_provider_zone_connections.cpp`), not at the pad. Such a rule names its footprints by
+  reference (`A.Reference == 'U1' && B.Reference == 'U2'`, both ways round; a pad as
+  `A.memberOfFootprint('J1') && A.Pad_Number == '6'`), so a renamed part falls back to
+  DRC's check rather than slipping past it, and its comment gives the reason.
+  `tests/test_widget_bodies.py` reads each widget's rule file as s-expressions, however a
+  rule is laid out, and fails one whose `(rule` count it cannot match. It holds every
+  pair a `courtyard_clearance` rule's condition matches: the parts' bodies, read from
+  their fabrication outlines, keep 0.05 mm (or the `# body gap` the rule states, as
+  headers abutting on the 2.54 mm grid do), neither part has an SMD pad under the
+  other's body, `# one site` alternatives share a centre, and a part with no outline
+  fails unless it is only non-plated holes (the programmer widgets, #53). Thermal
+  reliefs stay on through-hole pads: a starved thermal whose key can be written is
+  excluded with its reason instead.
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
@@ -178,7 +197,9 @@ zero). `release.yml` refuses any other tag.
   one board has and the library should not carry takes a `protokit:` lib id, as the
   classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
-  Every widget except conn-rca still carries the libraries it was imported with (#2).
+  A redrawn widget links only to KiCad's stock libraries, KiCad-Master-Lib or a library
+  in its own folder drawn from a datasheet; a widget not yet redrawn still carries the
+  libraries it was imported with (#2).
 - Each board's project folder holds an `fp-lib-table` naming every library the board
   links to: KiCad-Master-Lib's through the submodule, relative to `${KIPRJMOD}`, and
   KiCad's own through `${KICAD10_FOOTPRINT_DIR}`. DRC then compares every copy with its

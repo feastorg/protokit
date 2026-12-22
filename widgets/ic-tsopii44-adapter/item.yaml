@@ -1,6 +1,6 @@
 name: ic-tsopii44-adapter
 kind: widget
-summary: "Adapter for TSOP-II-44 ICs"
+summary: "Adapter for TSOP-II-44 x16 memories (FM22L16 F-RAM, CY7C1021 SRAM)"
 source: kicad
 origin:
   - author: stefan-lochbrunner

@@ -214,44 +214,10 @@
    "warning:silk_overlap": 10
   },
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
-   "error:starved_thermal": 5,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 163,
-   "warning:text_height": 6,
-   "warning:text_thickness": 4
+   "warning:silk_edge_clearance": 6
   },
-  "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:ground_pin_not_ground": 2
-  },
-  "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_pcb:drc": {
-   "error:starved_thermal": 5,
-   "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 163,
-   "warning:text_height": 6,
-   "warning:text_thickness": 4
-  },
-  "widgets/ic-tsopii44-cy7c1021bv33/ic-tsopii44-cy7c1021bv33.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:ground_pin_not_ground": 2
-  },
-  "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_pcb:drc": {
-   "error:starved_thermal": 5,
-   "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 163,
-   "warning:text_height": 6,
-   "warning:text_thickness": 4
-  },
-  "widgets/ic-tsopii44-e6p6/ic-tsopii44-e6p6.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:ground_pin_not_ground": 2
-  },
+  "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_sch:erc": {},
   "widgets/input-button-led-smd/input-button-led-smd.kicad_pcb:drc": {
    "error:courtyards_overlap": 2,
    "unconnected": 0,
@@ -284,45 +250,28 @@
   },
   "widgets/led-ws2812b/led-ws2812b.kicad_sch:erc": {},
   "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_pcb:drc": {
-   "error:starved_thermal": 2,
+   "excluded:starved_thermal": 1,
    "unconnected": 0,
-   "warning:lib_footprint_issues": 9,
-   "warning:silk_edge_clearance": 35,
-   "warning:silk_over_copper": 20,
-   "warning:silk_overlap": 15,
-   "warning:text_height": 1,
-   "warning:text_thickness": 1
+   "warning:silk_edge_clearance": 7,
+   "warning:silk_over_copper": 12,
+   "warning:silk_overlap": 14
   },
-  "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_sch:erc": {
-   "error:pin_not_connected": 2
-  },
+  "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_sch:erc": {},
   "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_pcb:drc": {
-   "error:starved_thermal": 2,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 37,
-   "warning:silk_over_copper": 6,
-   "warning:silk_overlap": 21,
-   "warning:text_height": 6,
-   "warning:text_thickness": 1
+   "warning:silk_edge_clearance": 11,
+   "warning:silk_over_copper": 3,
+   "warning:silk_overlap": 15
   },
-  "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_sch:erc": {
-   "error:pin_not_connected": 2,
-   "error:power_pin_not_driven": 2,
-   "warning:isolated_pin_label": 1
-  },
+  "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_sch:erc": {},
   "widgets/prog-attiny-isp/prog-attiny-isp.kicad_pcb:drc": {
-   "error:starved_thermal": 1,
+   "excluded:starved_thermal": 1,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 21,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 4,
-   "warning:text_height": 2,
-   "warning:text_thickness": 1
+   "warning:silk_edge_clearance": 8,
+   "warning:silk_over_copper": 3,
+   "warning:silk_overlap": 9
   },
-  "widgets/prog-attiny-isp/prog-attiny-isp.kicad_sch:erc": {
-   "error:pin_not_connected": 2,
-   "error:power_pin_not_driven": 2
-  },
+  "widgets/prog-attiny-isp/prog-attiny-isp.kicad_sch:erc": {},
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_pcb:drc": {
    "error:starved_thermal": 4,
    "unconnected": 0,
