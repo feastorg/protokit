@@ -63,6 +63,23 @@ jobs:
           kicad-cli version
           python3 --version
 
+      - name: Stock symbol libraries (temporary diagnostic)
+        run: |
+          env | grep -i kicad || true
+          ls -d /usr/share/kicad/* || true
+          ls /usr/share/kicad/symbols | wc -l || true
+          ls -l /usr/share/kicad/symbols/Connector_Generic.kicad_sym /usr/share/kicad/symbols/Jumper.kicad_sym /usr/share/kicad/symbols/Mechanical.kicad_sym /usr/share/kicad/symbols/Relay.kicad_sym || true
+          find / -name 'Connector_Generic.kicad_sym' -not -path '/proc/*' 2>/dev/null || true
+          ls ~/.config/kicad/*/ 2>/dev/null || true
+          d=$(mktemp -d)
+          cp boards/project-board-sporniket/project-board-sporniket.kicad_sch boards/project-board-sporniket/project-board-sporniket.kicad_pro "$d"/
+          kicad-cli sch erc --format json --severity-all -o "$d/before.json" "$d/project-board-sporniket.kicad_sch" || true
+          for n in Connector_Generic Jumper Mechanical; do echo "  (lib (name \"$n\")(type \"KiCad\")(uri \"\${KICAD10_SYMBOL_DIR}/$n.kicad_sym\")(options \"\")(descr \"\"))"; done > "$d/rows"
+          { echo '(sym_lib_table'; echo '  (version 7)'; cat "$d/rows"; echo ')'; } > "$d/sym-lib-table"
+          cat "$d/sym-lib-table"
+          kicad-cli sch erc --format json --severity-all -o "$d/after.json" "$d/project-board-sporniket.kicad_sch" || true
+          python3 -c "import collections,json,sys; [print(f, dict(collections.Counter(v['type'] for s in json.load(open(f))['sheets'] for v in s['violations']))) for f in sys.argv[1:]]" "$d/before.json" "$d/after.json"
+
       - name: ERC and DRC
         run: just kicad
 
