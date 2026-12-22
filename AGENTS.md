@@ -130,7 +130,14 @@ board stores.
   An ignored violation is not reported at all, so `kicad_check.py` cannot count it as
   `excluded:<type>`: the rule file, with a comment saying why the geometry is no defect,
   is the record. A test of the board then holds what the rule stops DRC seeing
-  (`tests/test_protoplus.py`: every node on its grid point).
+  (`tests/test_protoplus.py`: every node on its grid point). Where the
+  footprint's gap is a fixed land spacing, as on project-board-olimex-smt's fine-pitch
+  packages (and the seams between its SSOP strips, pads of two copies), the rule lowers
+  the constraint to that gap instead of ignoring it (`(constraint clearance (min 0.2mm))`,
+  no `severity`): a gap below it still fails, but one between it and the netclass passes
+  for every pair the condition matches, so the condition is as narrow as pad properties
+  allow (`A.Pad_Number`, `A.Pad_Type`) and a test holds what it cannot
+  (`tests/test_olimex_smt.py`: one site per package matched by library id).
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
