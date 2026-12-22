@@ -4,9 +4,12 @@ Stripboard: 32 x 48 holes at 2.54 mm on copper strips.
 
 ## Checks
 
-The board is drawn, not generated, and has no netlist. Each strip is a row of
-F.Cu tracks drawn with its own solder mask opening, so the strip is bare
-copper, and each hole is an untented via on a strip. KiCad's DRC treats any
+The board is drawn, not generated: pkidl's API has no way yet to write its
+open-mask tracks, silkscreen lines or text with its own width and height
+([feastorg/pkidl#149](https://github.com/feastorg/pkidl/issues/149)). It has
+no netlist. Each strip is a line of F.Cu tracks drawn with its own solder mask
+opening, so the strip is bare copper, and each hole is an untented via on a
+strip. KiCad's DRC treats any
 two no-net items as different nets, so it reports a `solder_mask_bridge`
 wherever a via and its strip, or two tracks of one strip, share that opening.
 There are more of these than the 199 KiCad lists. The mask is left as drawn.
