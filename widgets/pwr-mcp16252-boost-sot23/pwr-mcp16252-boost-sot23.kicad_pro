@@ -52,7 +52,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|140881100|110083600|89a03481-bc38-46b3-9935-b5ef6240ad40|629445cd-223a-596c-a79d-a333e5ebd7b1|F.Cu",
+          "J1 pad 2 (GND) sits on the centre of the board's rounded corner: on F.Cu the edge leaves room for one spoke, and it joins the B.Cu GND zone too."
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2

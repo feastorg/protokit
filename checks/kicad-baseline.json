@@ -246,28 +246,20 @@
   },
   "widgets/prog-attiny-isp/prog-attiny-isp.kicad_sch:erc": {},
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_pcb:drc": {
-   "error:starved_thermal": 4,
+   "excluded:starved_thermal": 1,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 26,
-   "warning:silk_overlap": 13,
-   "warning:text_height": 10,
-   "warning:text_thickness": 3
+   "warning:silk_edge_clearance": 7,
+   "warning:silk_over_copper": 3,
+   "warning:silk_overlap": 3
   },
-  "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_sch:erc": {
-   "error:pin_not_connected": 2,
-   "error:power_pin_not_driven": 3
-  },
+  "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_sch:erc": {},
   "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:mirrored_text_on_front_layer": 2,
-   "warning:silk_edge_clearance": 19,
-   "warning:silk_over_copper": 4,
-   "warning:silk_overlap": 1,
-   "warning:text_thickness": 1
+   "warning:silk_edge_clearance": 2,
+   "warning:silk_over_copper": 2,
+   "warning:silk_overlap": 1
   },
-  "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2
-  },
+  "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_sch:erc": {},
   "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_pcb:drc": {
    "error:invalid_outline": 1,
    "unconnected": 0
@@ -278,17 +270,9 @@
   },
   "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:mirrored_text_on_front_layer": 1,
-   "warning:silk_edge_clearance": 9,
-   "warning:silk_over_copper": 1,
-   "warning:silk_overlap": 1,
-   "warning:text_height": 5,
-   "warning:text_thickness": 1
+   "warning:silk_edge_clearance": 4,
+   "warning:silk_over_copper": 2
   },
-  "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_sch:erc": {
-   "error:pin_not_connected": 2,
-   "error:pin_to_pin": 1,
-   "error:power_pin_not_driven": 3
-  }
+  "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_sch:erc": {}
  }
 }
