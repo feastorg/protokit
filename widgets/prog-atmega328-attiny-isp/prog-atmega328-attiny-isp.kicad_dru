@@ -1,1 +1,21 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards' margins. Each rule names one pair of
+# footprints, by reference, whose courtyards overlap while the parts themselves fit; every
+# other pair keeps the board's courtyard check.
+
+# J1 (2x3) and J3 (1x2) abut on the 2.54 mm grid as one 2x4 block, as in the upstream
+# layout; the break line runs between them.
+(rule "J1 and J3"
+	(severity ignore)
+	(condition "(A.Reference == 'J1' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'J1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# H1-H9 are the break line's 0.5 mm holes. They run along the edge where J1's and J3's
+# header bodies meet, and under J2's body, which is cut between its pins 2 and 3 to
+# break the board there. A header body over a hole's edge does not hinder the break.
+(rule "Break-line holes and the headers"
+	(severity ignore)
+	(condition "(A.Reference == 'H*' && (B.Reference == 'J1' || B.Reference == 'J2' || B.Reference == 'J3')) || (B.Reference == 'H*' && (A.Reference == 'J1' || A.Reference == 'J2' || A.Reference == 'J3'))")
+	(constraint courtyard_clearance (min 0mm)))

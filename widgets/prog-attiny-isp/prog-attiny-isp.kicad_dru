@@ -1,1 +1,32 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards' margins. Each rule names one pair of
+# footprints, by reference, whose courtyards overlap while the parts themselves fit; every
+# other pair keeps the board's courtyard check.
+
+# U1 (DIP-8) and U2 (SOIC-8, 208 mil) share one site: one or the other is fitted.
+(rule "U1 and U2: one site"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'U2') || (A.Reference == 'U2' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# J2's socket body ends 1.27 mm from U1's nearer pin row, which holds only the DIP's
+# leads (0.36-0.56 mm wide, 8P3 b).
+(rule "U1 and J2"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# U1's pin 5 is 2.54 mm from J3's pin 3, in line: the 8P3 body ends 0.83 mm past
+# pin 5 at its nominal length (D 0.365 in), J3's header body 1.27 mm before pin 3.
+(rule "U1 and J3"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# U2's lead tips (8S2 E 8.26 mm at most) end 0.93 mm before J3's header body.
+(rule "U2 and J3"
+	(severity ignore)
+	(condition "(A.Reference == 'U2' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'U2')")
+	(constraint courtyard_clearance (min 0mm)))

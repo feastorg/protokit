@@ -52,7 +52,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|151041100|108813600|7a442e03-7249-499e-94e7-ff87fef83610|e76c7cf9-2e79-57cb-ba5d-c9a711431994|B.Cu",
+          "J1 pad 6 (GND) joins the F.Cu GND zone with at least two spokes (DRC finds no starved thermal there); on B.Cu the break-line holes and a track leave room for one."
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
