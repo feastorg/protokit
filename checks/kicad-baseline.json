@@ -296,8 +296,7 @@
   "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:silk_edge_clearance": 4,
-   "warning:silk_over_copper": 4,
-   "warning:silk_overlap": 5
+   "warning:silk_over_copper": 2
   },
   "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_sch:erc": {}
  }
