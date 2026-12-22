@@ -138,6 +138,19 @@ board stores.
   for every pair the condition matches, so the condition is as narrow as pad properties
   allow (`A.Pad_Number`, `A.Pad_Type`) and a test holds what it cannot
   (`tests/test_olimex_smt.py`: one site per package matched by library id).
+- A `.kicad_dru` rule stands in for a `.kicad_pro` exclusion only where the marker's key
+  cannot be derived by hand: a `courtyards_overlap` marker sits where KiCad's
+  triangulated courtyards collide, and a `starved_thermal` whose spoke reaches an
+  isolated island sits at that spoke's midpoint. Such a rule names its footprints by
+  reference (`A.Reference == 'U1' && B.Reference == 'U2'`, both ways round; a pad as
+  `A.memberOfFootprint('J1') && A.Pad_Number == '6'`), so a renamed part falls back to
+  DRC's check rather than slipping past it, and its comment gives the reason.
+  `tests/test_widget_bodies.py` holds every courtyard pair a widget's rule file names:
+  the parts' bodies, read from their fabrication outlines, keep 0.05 mm (or the
+  `# body gap` the rule states, as headers abutting on the 2.54 mm grid do), neither
+  part has an SMD pad under the other's body, and `# one site` alternatives share a
+  centre (the programmer widgets, #53). Thermal reliefs stay on through-hole pads: a
+  starved thermal whose key can be written is excluded with its reason instead.
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
