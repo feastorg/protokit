@@ -49,10 +49,10 @@ The two footprints share the board and are never fitted together:
   edge, where the drawing's 7.2 mm footprint puts them 7.2 and 10.04 mm behind the
   flange: the connector stands 6.1 mm past the edge. Its holes are on the midline between
   the rows, 33.30 mm apart.
-- **J2 (DE-15) behind it.** Its rows are 8.6, 11.14 and 13.68 mm from the edge, where
-  the drawing puts them 8.89, 11.43 and 13.97 mm behind the flange: it stands 0.29 mm past
+- **J2 (DE-15) behind it.** Its rows are 8.85, 11.39 and 13.93 mm from the edge, where
+  the drawing puts them 8.89, 11.43 and 13.97 mm behind the flange: it stands 0.04 mm past
   the edge. Its holes are on the middle row, 24.99 mm apart (the footprint draws 25.0).
-  Its centre is 1.5 mm from J1's, toward pin 1's end.
+  Its centre is 1.5 mm from J1's, toward pin 15's end.
 
 Both connectors' pins could not stay at the drawings' distances from one edge: their pin
 fields would overlap, on different nets. The holes are KiCad's plated 3.2 mm holes in 4 mm
