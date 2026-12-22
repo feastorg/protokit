@@ -9,6 +9,12 @@ Breakout for a 400 mil TSOP-II-44 parallel memory with a x16 bus, such as the In
 has its own header pin. Two 0603 capacitors on the back decouple the two VDD/VSS pairs
 (pins 11/12 and 33/34).
 
+The adapter does not plug into a solderless breadboard. Each side has two header columns
+2.54 mm apart (J1 at x 137.071 and 139.611 mm, J2 at 157.391 and 159.931 mm), so on a
+breadboard both columns of a side land in one 5-hole strip and short neighbouring
+signals: A0 to GND, A2 to VDD and so on down each side. Connect it with jumper wires, a
+2x11 socket or a ribbon cable.
+
 The nets are named for the FM22L16 (datasheet 001-86188 Rev. *H, Figure 1), and every
 one matches its pin there. The silkscreen's `~RD` and `~WR` are the datasheet's `~OE` and
 `~WE`. With an FM22L16, drive the `~ZZ` header pin or tie it high (to VDD): the part
@@ -66,4 +72,4 @@ J2, right (its square pin 1 is at the bottom):
 
 - 1 × Infineon FM22L16-55-TG, 4-Mbit (256K x 16) F-RAM, TSOP-II-44 ([datasheet](https://www.infineon.com/dgdl/Infineon-FM22L16_4_MBIT_(256K_X_16)_F-RAM-DataSheet-v09_00-EN.pdf)), or a CY7C1021BV33/CV33 SRAM as above
 - 2 × 100 nF X7R 0603 capacitor, e.g. Samsung CL10B104KB8NNNC
-- 2 × 2x11 2.54 mm pin header (or 4 × 1x11)
+- 2 × 2x11 2.54 mm pin header
