@@ -121,6 +121,9 @@ def drawn_tables(root: Path) -> list[Path]:
         if item.get("source") == "pkidl":
             continue
         for sch in sorted(d.rglob("*.kicad_sch")):
+            if "\t(sheet\n" in sch.read_text():
+                raise SystemExit(f"{sch.relative_to(root).as_posix()}: has sub-sheets, whose symbols "
+                                 "the project's table would also have to name; not supported")
             table = sym_table(sch, root)
             if table:
                 (sch.parent / "sym-lib-table").write_text(table)

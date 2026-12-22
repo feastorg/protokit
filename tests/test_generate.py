@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import os
 import re
 import shutil
 import sys
@@ -198,6 +199,14 @@ class GenerateTest(unittest.TestCase):
         self.assertIn("${KIPRJMOD}/wid-import.kicad_sym", (widget / "sym-lib-table").read_text())
         self.assertEqual(out.getvalue(), "wrote boards/hand/sym-lib-table\nwrote widgets/wid/sym-lib-table\n")
 
+    def test_drawn_tables_refuses_a_schematic_with_sub_sheets(self):
+        hand = self.item("hand", source="kicad")
+        (hand / "hand.kicad_sch").write_text(
+            '(kicad_sch\n\t(symbol\n\t\t(lib_id "Relay:G2RL")\n\t)\n\t(sheet\n\t\t(at 0 0)\n\t)\n)')
+        with self.assertRaisesRegex(SystemExit, "boards/hand/hand.kicad_sch: has sub-sheets"):
+            generate.main(self.root, ["--drawn-tables"])
+        self.assertFalse((hand / "sym-lib-table").exists())
+
     def test_an_unknown_argument_is_refused(self):
         with self.assertRaisesRegex(SystemExit, "usage: generate.py \\[--drawn-tables\\], not --tables"):
             generate.main(self.root, ["--tables"])
@@ -235,6 +244,21 @@ class DrawnBoardTablesTest(unittest.TestCase):
                 self.assertEqual(table.read_text(), want, "run `just lib-tables`")
                 for uri in re.findall(r'\(uri "\$\{KIPRJMOD\}/([^"]+)"', want):
                     self.assertTrue((sch.parent / uri).is_file(), f"{uri} is missing")
+
+    def test_each_stock_symbol_library_a_table_names_is_in_kicads_library(self):
+        # KiCad's symbol directory: the variable if set, else where KiCad's Linux packages
+        # (and CI's KiCad image) or its Flatpak put it. CI's `check` job has no KiCad, and
+        # skips; its `kicad` job reports a missing library as lib_symbol_issues.
+        stock = next((Path(p) for p in (os.environ.get("KICAD10_SYMBOL_DIR"), "/usr/share/kicad/symbols",
+                      "/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Symbols/x86_64/stable/active/files/symbols")
+                      if p and Path(p).is_dir()), None)
+        if stock is None:
+            self.skipTest("KiCad's symbol libraries are not installed")
+        root = Path(__file__).resolve().parent.parent
+        for table in sorted([*root.glob("boards/**/sym-lib-table"), *root.glob("widgets/**/sym-lib-table")]):
+            for name in re.findall(r'\(uri "\$\{KICAD10_SYMBOL_DIR\}/([^"]+)"', table.read_text()):
+                with self.subTest(table=table.relative_to(root).as_posix(), library=name):
+                    self.assertTrue((stock / name).is_file(), f"{name} is not in {stock}")
 
 
 if __name__ == "__main__":
