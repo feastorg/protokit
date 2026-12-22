@@ -9,8 +9,9 @@ under the other's body.
 A rule's comment may set its own floor with a line `# body gap: <mm>mm` (pin headers whose
 bodies abut on the 2.54 mm grid, 0 mm), or say `# one site`: two alternative footprints
 on one site, of which one is fitted, whose bodies share a centre instead. A footprint with
-no fabrication outline (a break-line hole) has no body; DRC's hole clearance still holds
-it to the copper."""
+no fabrication outline fails, unless all its pads are non-plated holes (a break-line
+hole): a hole has no body, and DRC's hole clearance still holds it to the copper. A rule
+file whose `(rule` count differs from the rules it parses fails too."""
 
 import fnmatch
 import math
@@ -27,19 +28,66 @@ WIDGETS = Path(__file__).resolve().parent.parent / "widgets"
 MIN_GAP = 0.05  # mm between two bodies a rule lets overlap in courtyard
 ONE_SITE = 0.05  # mm between the centres of two alternatives on one site
 
-RULE = re.compile(r'((?:^#[^\n]*\n)*)^\(rule "([^"]+)"(.*?)^\t\(constraint (\S+)', re.M | re.S)
 NAME = re.compile(r"[AB]\.Reference == '([^']+)'")
 
 
-def rules(dru: Path) -> list[dict]:
-    """The courtyard rules of a rule file: the references each names, and its floor."""
-    out = []
-    for comment, name, body, constraint in RULE.findall(dru.read_text()):
-        if constraint != "courtyard_clearance":
+def forms(text: str) -> list[tuple[str, list]]:
+    """The top-level s-expressions of a rule file, each with the `#` comment lines just
+    before it. A `#` outside a string comments to the end of its line, as KiCad reads it."""
+    out, comments, buf, depth, quoted = [], [], [], 0, False
+    for line in text.splitlines():
+        if depth == 0 and line.strip().startswith("#"):
+            comments.append(line.strip())
             continue
-        cond = re.search(r'\(condition "(.*)"\)', body).group(1)
+        i = 0
+        while i < len(line):
+            ch = line[i]
+            if quoted:
+                buf.append(ch)
+                if ch == "\\":
+                    i += 1
+                    buf.append(line[i] if i < len(line) else "")
+                elif ch == '"':
+                    quoted = False
+            elif ch == "#":
+                break
+            else:
+                if ch == '"':
+                    quoted = True
+                elif ch == "(":
+                    depth += 1
+                elif ch == ")":
+                    depth -= 1
+                if depth > 0 or ch == ")":
+                    buf.append(ch)
+                if depth == 0 and buf:
+                    out.append(("\n".join(comments), parse("".join(buf))))
+                    buf, comments = [], []
+            i += 1
+        if depth > 0:
+            buf.append("\n")
+        elif not line.strip():
+            comments = []
+    if depth or quoted:
+        raise ValueError("unbalanced rule file")
+    return out
+
+
+def rules(dru: Path) -> list[dict]:
+    """The courtyard rules of a rule file: the condition each names, and its floor. A rule
+    with `courtyard_clearance` among any of its constraints counts, however it is laid
+    out; every `(rule` in the file must parse as one."""
+    text = dru.read_text()
+    parsed = [(c, f) for c, f in forms(text) if isinstance(f, list) and f and f[0] == "rule"]
+    stripped = "\n".join(l for l in text.splitlines() if not l.strip().startswith("#"))
+    if len(re.findall(r"\(\s*rule\b", stripped)) != len(parsed):
+        raise ValueError(f"{dru}: {len(parsed)} rules parsed of the file's `(rule`")
+    out = []
+    for comment, rule in parsed:
+        if not any(c[1] == "courtyard_clearance" for c in find_all(rule, "constraint")):
+            continue
         gap = re.search(r"^# body gap: ([\d.]+)mm$", comment, re.M)
-        out.append({"name": name, "cond": cond,
+        out.append({"name": str(rule[1]), "cond": str(find(rule, "condition")[1]),
                     "one_site": "# one site" in comment,
                     "min": float(gap.group(1)) if gap else MIN_GAP})
     return out
@@ -78,6 +126,12 @@ def gap(a, b) -> float:
     gx = max(a[0] - b[2], b[0] - a[2])
     gy = max(a[1] - b[3], b[1] - a[3])
     return math.hypot(gx, gy) if gx > 0 and gy > 0 else max(gx, gy)
+
+
+def holes_only(fp) -> bool:
+    """Whether every pad of the footprint is a bare non-plated hole."""
+    pads = find_all(fp, "pad")
+    return bool(pads) and all(str(p[2]) == "np_thru_hole" for p in pads)
 
 
 def smd_pads(fp):
@@ -128,6 +182,9 @@ def problems(widget: Path) -> list[str]:
             if str(find(fa, "layer")[1]) != str(find(fb, "layer")[1]):
                 continue
             ba, bb = body(fa), body(fb)
+            for x, fx, bx in ((a, fa, ba), (b, fb, bb)):
+                if bx is None and not holes_only(fx):
+                    found.append(f"{widget.name}: {x} has no fabrication outline to check")
             if ba is None or bb is None:
                 continue
             if rule["one_site"]:
@@ -168,6 +225,31 @@ class WidgetBodiesTest(unittest.TestCase):
             found = problems(w)
         self.assertIn(f"{name}: D1 and D2 bodies -0.271 mm apart, the rule allows 0.05 mm", found)
         self.assertTrue(any("SMD pad of D1 lies under D2" in f for f in found), found)
+
+    def test_a_rule_laid_out_otherwise_is_still_checked(self):
+        """The U1/J3 rule on one line, spaces for tabs, another constraint first and the
+        severity last: KiCad still ignores the courtyard, so the test must still hold U1
+        and J3 apart when J3 moves 4 mm onto U1."""
+        name = "prog-attiny-isp"
+        with tempfile.TemporaryDirectory() as tmp:
+            w = Path(tmp) / name
+            shutil.copytree(WIDGETS / name, w)
+            dru, pcb = w / f"{name}.kicad_dru", w / f"{name}.kicad_pcb"
+            text = dru.read_text()
+            start = text.index('(rule "U1 and J3"')
+            end = text.index("(min 0mm)))", start) + len("(min 0mm)))")
+            cond = re.search(r'\(condition "[^"]*"\)', text[start:end]).group(0)
+            dru.write_text(text[:start] + '(rule "U1 and J3"  (constraint clearance (min 0.1mm))'
+                           f"    {cond}  (constraint courtyard_clearance (min 0mm)) (severity ignore))"
+                           + text[end:])
+            self.assertEqual(len(rules(dru)), 4)
+            self.assertEqual(problems(w), [])
+            board = pcb.read_text()
+            moved = board.replace("(at 154.85735 104.3636 -90)", "(at 150.85735 104.3636 -90)", 1)
+            self.assertNotEqual(moved, board)
+            pcb.write_text(moved)
+            found = problems(w)
+        self.assertTrue(any(f.startswith(f"{name}: J3 and U1 bodies") for f in found), found)
 
 if __name__ == "__main__":
     unittest.main()

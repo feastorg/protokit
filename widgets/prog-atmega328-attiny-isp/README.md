@@ -35,8 +35,9 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
 - J2 pin 7 (RST) lands in pin 21's row, AREF, not RESET (pin 1). J2 is one straight
   1x08 header, so plugged in as drawn it joins AREF to RESET, and with the internal 1.1 V
   reference selected AREF would hold the chip in reset. Fit J2 without its pin 7 (or cut
-  that pin off) and take RST to the ATmega's pin 1 with a wire from J2's pad 7 or J1
-  pin 5. The board is kept as upstream drew it; the defect is tracked in its own issue.
+  that pin off) and take RST to the ATmega's pin 1 with a wire from J2's pad 7 (J1 is
+  under the programmer's plug). The board is kept as upstream drew it; the defect is
+  tracked in #72.
 - On an ATtiny, J2 pins 3–6 meet pins 5–8; RST and GND need wires to pins 1 and 4.
 - J4 (PWR, 2x2) plugs into a breadboard's power rails: pin 1 is GND, pin 4 VCC (the `+`
   mark); pins 2 and 3 only hold the board and connect to nothing.
