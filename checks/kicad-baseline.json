@@ -86,7 +86,6 @@
    "warning:pin_to_pin": 276
   },
   "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
-   "error:clearance": 201,
    "error:solder_mask_bridge": 201,
    "unconnected": 0,
    "warning:silk_edge_clearance": 5,
