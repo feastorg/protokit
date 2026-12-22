@@ -1,1 +1,21 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards allow. Each rule names one pair of
+# footprints, by reference, whose courtyards overlap while the parts themselves fit;
+# every other pair keeps the board's courtyard check.
+
+# The EN pin and the 3.3 V jumper are headers on the front, 2.54 mm apart in one column:
+# their bodies abut, as those of a longer header do; their courtyards overlap by 1.0 mm.
+# body gap: 0mm
+(rule "J2 and JP1: abutting pin headers"
+	(severity ignore)
+	(condition "(A.Reference == 'J2' && B.Reference == 'JP1') || (A.Reference == 'JP1' && B.Reference == 'J2')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# L1's 2520 body ends 0.44 mm from C1's 0805 body, its pads 0.34 mm; the courtyards
+# overlap by 0.27 mm.
+(rule "L1 and C1"
+	(severity ignore)
+	(condition "(A.Reference == 'L1' && B.Reference == 'C1') || (A.Reference == 'C1' && B.Reference == 'L1')")
+	(constraint courtyard_clearance (min 0mm)))

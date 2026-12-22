@@ -1,6 +1,6 @@
 name: pwr-voltage-inverter-icl7660
 kind: widget
-summary: "ICL7660 charge-pump breakout that makes a negative supply"
+summary: "ICL7660 charge-pump inverter for a negative supply, with an LM1117 regulator for a positive one"
 source: kicad
 origin:
   - author: sufzoli

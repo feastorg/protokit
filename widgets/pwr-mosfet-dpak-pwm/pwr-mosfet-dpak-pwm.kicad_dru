@@ -1,1 +1,20 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards allow. Each rule names one pair of
+# footprints, by reference, whose courtyards overlap while the parts themselves fit;
+# every other pair keeps the board's courtyard check.
+
+# R1 and R2's 0603 bodies end 1.1 mm from the body of J1, the control header on the back,
+# their pads 0.68 mm; the courtyards overlap by 0.075 mm.
+(rule "J1 with R1 and R2"
+	(severity ignore)
+	(condition "(A.Reference == 'J1' && B.Reference == 'R1') || (A.Reference == 'R1' && B.Reference == 'J1') || (A.Reference == 'J1' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'J1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# Q1's DPAK body ends 0.64 mm from the body of J2, the load header, its tab 0.29 mm; the
+# courtyards overlap by 0.46 mm.
+(rule "Q1 and J2"
+	(severity ignore)
+	(condition "(A.Reference == 'Q1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'Q1')")
+	(constraint courtyard_clearance (min 0mm)))

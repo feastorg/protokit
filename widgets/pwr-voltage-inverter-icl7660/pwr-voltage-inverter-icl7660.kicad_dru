@@ -1,1 +1,22 @@
 (version 1)
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards allow. Each rule names one pair of
+# footprints, by reference, whose courtyards overlap while the parts themselves fit;
+# every other pair keeps the board's courtyard check.
+
+# R2's 0805 body ends 0.31 mm from the body of J2, the output header, 0.96 mm from J1's,
+# the rails header, and 0.17 mm from U2's SOT-223 body; the courtyards overlap by 0.52,
+# 0.29 and 0.41 mm.
+(rule "R2 with J1, J2 and U2"
+	(severity ignore)
+	(condition "(A.Reference == 'R2' && B.Reference == 'J1') || (A.Reference == 'J1' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'U2') || (A.Reference == 'U2' && B.Reference == 'R2')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# C4, the regulator's tantalum output capacitor, is on the front between U1 and J2's
+# pins: its A-case body ends 0.42 mm from U1's SOIC body at the nominal 1.60 mm width,
+# 0.32 mm at the TAJ series' widest (1.80 mm); the courtyards overlap by 0.08 mm.
+(rule "C4 and U1"
+	(severity ignore)
+	(condition "(A.Reference == 'C4' && B.Reference == 'U1') || (A.Reference == 'U1' && B.Reference == 'C4')")
+	(constraint courtyard_clearance (min 0mm)))
