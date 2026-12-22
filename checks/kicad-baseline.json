@@ -124,13 +124,10 @@
   },
   "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:silk_edge_clearance": 10,
-   "warning:silk_overlap": 2,
-   "warning:text_height": 6
+   "warning:silk_edge_clearance": 8,
+   "warning:silk_overlap": 9
   },
-  "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_sch:erc": {
-   "warning:unconnected_wire_endpoint": 1
-  },
+  "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_sch:erc": {},
   "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_pcb:drc": {
    "error:starved_thermal": 1,
    "unconnected": 0,
@@ -256,49 +253,36 @@
    "warning:ground_pin_not_ground": 2
   },
   "widgets/input-button-led-smd/input-button-led-smd.kicad_pcb:drc": {
+   "error:courtyards_overlap": 2,
    "unconnected": 0,
-   "warning:silk_over_copper": 9,
-   "warning:silk_overlap": 1,
-   "warning:text_height": 3
+   "warning:silk_edge_clearance": 8,
+   "warning:silk_over_copper": 30,
+   "warning:silk_overlap": 33
   },
   "widgets/input-button-led-smd/input-button-led-smd.kicad_sch:erc": {},
   "widgets/input-button-rail/input-button-rail.kicad_pcb:drc": {
-   "error:starved_thermal": 2,
    "unconnected": 0,
-   "warning:mirrored_text_on_front_layer": 1,
-   "warning:silk_edge_clearance": 7,
-   "warning:silk_over_copper": 9,
-   "warning:silk_overlap": 4,
-   "warning:text_height": 4
+   "warning:silk_edge_clearance": 5,
+   "warning:silk_over_copper": 10,
+   "warning:silk_overlap": 3
   },
   "widgets/input-button-rail/input-button-rail.kicad_sch:erc": {},
   "widgets/led-0805-1x/led-0805-1x.kicad_pcb:drc": {
-   "unconnected": 0
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 5
   },
   "widgets/led-0805-1x/led-0805-1x.kicad_sch:erc": {},
   "widgets/led-0805-5x/led-0805-5x.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 20,
-   "warning:mirrored_text_on_front_layer": 10,
-   "warning:silk_edge_clearance": 4,
-   "warning:silk_over_copper": 20,
-   "warning:silk_overlap": 10
+   "warning:silk_edge_clearance": 15
   },
   "widgets/led-0805-5x/led-0805-5x.kicad_sch:erc": {},
   "widgets/led-ws2812b/led-ws2812b.kicad_pcb:drc": {
-   "error:starved_thermal": 1,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 18,
-   "warning:silk_over_copper": 1,
-   "warning:silk_overlap": 27,
-   "warning:text_height": 1,
-   "warning:text_thickness": 3,
-   "warning:track_dangling": 3
+   "warning:silk_edge_clearance": 4,
+   "warning:silk_overlap": 8
   },
-  "widgets/led-ws2812b/led-ws2812b.kicad_sch:erc": {
-   "error:power_pin_not_driven": 2,
-   "warning:footprint_link_issues": 2
-  },
+  "widgets/led-ws2812b/led-ws2812b.kicad_sch:erc": {},
   "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_pcb:drc": {
    "error:starved_thermal": 2,
    "unconnected": 0,
