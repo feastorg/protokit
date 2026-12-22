@@ -639,7 +639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+		(property "Footprint" "KMLib_Connectors:PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm"
 			(at 30.48 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -837,7 +837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+		(property "Footprint" "KMLib_Connectors:PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm"
 			(at 71.12 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)

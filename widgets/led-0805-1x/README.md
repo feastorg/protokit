@@ -20,8 +20,10 @@ KiCad's `Device:LED` and `LED_SMD:LED_0805_2012Metric` number it pin 1, the anod
 The LED takes at most 25 mA DC, at 1.5-2.4 V forward. R1 is 1 kOhm, about 3 mA from 5 V;
 choose it for the rail and the LED fitted.
 
-The pins are 1x01 pin headers on the back, their plastic under the board. The header's silk
-outline is wider than the strip, so the fab clips it at the edges.
+The pins are 1x01 pin headers on the back, their plastic under the board, on
+KiCad-Master-Lib's `PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm`: a round 1.4 mm pad on a
+1.0 mm hole keeps 0.56 mm of board to the rounded strip end, where KiCad's square 1.7 mm
+pad 1 came within 0.06 mm.
 
 ## parts dump
 

@@ -87,17 +87,18 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+	(footprint "KMLib_Connectors:PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm"
 		(layer "B.Cu")
 		(uuid "ae406b24-4758-5242-b9ad-00d9e25db391")
 		(at 143.2686 99.9236 180)
-		(descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x05 2.54mm single row")
+		(descr "Through-hole straight pin header, 1x05, 2.54 mm pitch, single row, round 1.4 mm pads on 1.0 mm holes for 0.64 mm square pins: pad 1 round too, so a pad 0.95 mm from a routed edge keeps 0.25 mm of board to it; no silkscreen outline")
+		(tags "Through hole pin header THT 1x05 2.54mm single row round pad")
 		(property "Reference" "J1"
 			(at -1.5875 1.27 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "2dbba2f4-2f5b-584f-b0e5-099a9ea31a1e")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -109,18 +110,7 @@
 		(property "Value" "OUT"
 			(at 0 -12.54)
 			(layer "B.Fab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0)
-			(layer "B.SilkS")
-			(hide yes)
+			(uuid "dec54f7c-08fa-55de-bdf4-e9ff443097ab")
 			(effects
 				(font
 					(size 1 1)
@@ -130,10 +120,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2dbba2f4-2f5b-584f-b0e5-099a9ea31a1e")
+			(uuid "8054a621-64d9-5d19-a31f-e5db4feb4baf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -143,10 +133,10 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
+			(at 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "dec54f7c-08fa-55de-bdf4-e9ff443097ab")
+			(uuid "629445cd-223a-596c-a79d-a333e5ebd7b1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -161,58 +151,54 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.38 1.38)
-			(end 0 1.38)
+			(start -0.635 1.27)
+			(end 1.27 1.27)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "adc7501c-4e92-5cf3-b8f4-7bf64d251ed8")
 		)
 		(fp_line
-			(start -1.38 0)
-			(end -1.38 1.38)
+			(start 1.27 1.27)
+			(end 1.27 -11.43)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "8fa8d926-42d6-574b-88a4-04db9f114d7b")
 		)
 		(fp_line
-			(start -1.38 -1.27)
-			(end -1.38 -11.54)
+			(start 1.27 -11.43)
+			(end -1.27 -11.43)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "63cf74f6-6cd9-5de9-abdd-ba3d7b729e22")
 		)
 		(fp_line
-			(start -1.38 -1.27)
-			(end 1.38 -1.27)
+			(start -1.27 -11.43)
+			(end -1.27 0.635)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "6fd04d37-0c19-57bf-89fb-a3b92cdb0c63")
 		)
 		(fp_line
-			(start -1.38 -11.54)
-			(end 1.38 -11.54)
+			(start -1.27 0.635)
+			(end -0.635 1.27)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
-		)
-		(fp_line
-			(start 1.38 -1.27)
-			(end 1.38 -11.54)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "88029914-2018-5582-b131-1248c2e2f29f")
 		)
 		(fp_rect
 			(start -1.77 1.77)
@@ -223,55 +209,12 @@
 			)
 			(fill no)
 			(layer "B.CrtYd")
-		)
-		(fp_line
-			(start -1.27 0.635)
-			(end -0.635 1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start -1.27 -11.43)
-			(end -1.27 0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start -0.635 1.27)
-			(end 1.27 1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start 1.27 1.27)
-			(end 1.27 -11.43)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start 1.27 -11.43)
-			(end -1.27 -11.43)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
+			(uuid "47dcea34-b307-5222-9db1-ed97c423d9e5")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 -5.08 90)
 			(layer "B.Fab")
+			(uuid "656ef9d5-6472-54bd-a259-8258e9bf28c5")
 			(effects
 				(font
 					(size 1 1)
@@ -280,50 +223,50 @@
 				(justify mirror)
 			)
 		)
-		(pad "1" thru_hole rect
+		(pad "1" thru_hole circle
 			(at 0 0 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT1")
-			(uuid "8054a621-64d9-5d19-a31f-e5db4feb4baf")
+			(uuid "655f1f03-9ae5-5733-a630-5f719fc1f4dc")
 		)
 		(pad "2" thru_hole circle
 			(at 0 -2.54 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT2")
-			(uuid "629445cd-223a-596c-a79d-a333e5ebd7b1")
+			(uuid "6b06a64c-b10e-525b-b832-418bd37cdebb")
 		)
 		(pad "3" thru_hole circle
 			(at 0 -5.08 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT3")
-			(uuid "adc7501c-4e92-5cf3-b8f4-7bf64d251ed8")
+			(uuid "b9c4dc0c-d0d0-5bc8-9e87-88a471555c7a")
 		)
 		(pad "4" thru_hole circle
 			(at 0 -7.62 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT4")
-			(uuid "8fa8d926-42d6-574b-88a4-04db9f114d7b")
+			(uuid "a6f6e942-1f63-5d21-afe0-43f48dcf62f9")
 		)
 		(pad "5" thru_hole circle
 			(at 0 -10.16 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT5")
-			(uuid "63cf74f6-6cd9-5de9-abdd-ba3d7b729e22")
+			(uuid "f63eb0ba-e1e5-5f9b-ad28-4db1b88fff66")
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
@@ -338,17 +281,18 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+	(footprint "KMLib_Connectors:PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm"
 		(layer "B.Cu")
 		(uuid "4b25724a-342b-5dd0-ac81-d7b8408db62f")
 		(at 153.4286 99.9236 180)
-		(descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x05 2.54mm single row")
+		(descr "Through-hole straight pin header, 1x05, 2.54 mm pitch, single row, round 1.4 mm pads on 1.0 mm holes for 0.64 mm square pins: pad 1 round too, so a pad 0.95 mm from a routed edge keeps 0.25 mm of board to it; no silkscreen outline")
+		(tags "Through hole pin header THT 1x05 2.54mm single row round pad")
 		(property "Reference" "J2"
 			(at -1.5875 1.27 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "d000fabd-8a0c-5ea1-90cd-431636155003")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -360,18 +304,7 @@
 		(property "Value" "IN"
 			(at 0 -12.54)
 			(layer "B.Fab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0)
-			(layer "B.SilkS")
-			(hide yes)
+			(uuid "ba872829-cb84-5c16-9629-a5d43264a97b")
 			(effects
 				(font
 					(size 1 1)
@@ -381,10 +314,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d000fabd-8a0c-5ea1-90cd-431636155003")
+			(uuid "f8a61696-57cf-51d3-aeec-29b56731ceb1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -394,10 +327,10 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
+			(at 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ba872829-cb84-5c16-9629-a5d43264a97b")
+			(uuid "3696af62-f132-5ab9-bc23-32254c0921ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -412,58 +345,54 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.38 1.38)
-			(end 0 1.38)
+			(start -0.635 1.27)
+			(end 1.27 1.27)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "0043bd4c-568b-553c-ba8b-fe5b6ed0ea45")
 		)
 		(fp_line
-			(start -1.38 0)
-			(end -1.38 1.38)
+			(start 1.27 1.27)
+			(end 1.27 -11.43)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "e2f28679-7ca3-5d85-b03c-cc4ac6e33dcf")
 		)
 		(fp_line
-			(start -1.38 -1.27)
-			(end -1.38 -11.54)
+			(start 1.27 -11.43)
+			(end -1.27 -11.43)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "f8ed12d3-93a6-56d5-9141-b353073cd309")
 		)
 		(fp_line
-			(start -1.38 -1.27)
-			(end 1.38 -1.27)
+			(start -1.27 -11.43)
+			(end -1.27 0.635)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "86111998-8c7f-5b72-b6df-451633765af2")
 		)
 		(fp_line
-			(start -1.38 -11.54)
-			(end 1.38 -11.54)
+			(start -1.27 0.635)
+			(end -0.635 1.27)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.SilkS")
-		)
-		(fp_line
-			(start 1.38 -1.27)
-			(end 1.38 -11.54)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.Fab")
+			(uuid "df66eedf-7c32-559b-8360-e8b7b6313824")
 		)
 		(fp_rect
 			(start -1.77 1.77)
@@ -474,55 +403,12 @@
 			)
 			(fill no)
 			(layer "B.CrtYd")
-		)
-		(fp_line
-			(start -1.27 0.635)
-			(end -0.635 1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start -1.27 -11.43)
-			(end -1.27 0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start -0.635 1.27)
-			(end 1.27 1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start 1.27 1.27)
-			(end 1.27 -11.43)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-		)
-		(fp_line
-			(start 1.27 -11.43)
-			(end -1.27 -11.43)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
+			(uuid "fa6d00d7-c8c3-510b-9a4a-1cacf3f3b639")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 -5.08 90)
 			(layer "B.Fab")
+			(uuid "273cd71e-d65c-52dc-af14-62c31f31f910")
 			(effects
 				(font
 					(size 1 1)
@@ -531,50 +417,50 @@
 				(justify mirror)
 			)
 		)
-		(pad "1" thru_hole rect
+		(pad "1" thru_hole circle
 			(at 0 0 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IN1")
-			(uuid "f8a61696-57cf-51d3-aeec-29b56731ceb1")
+			(uuid "de7e6b98-5198-5899-b1a0-6dfc1a7a2419")
 		)
 		(pad "2" thru_hole circle
 			(at 0 -2.54 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IN2")
-			(uuid "3696af62-f132-5ab9-bc23-32254c0921ca")
+			(uuid "024b71d1-c00d-5ba7-ae4e-22d19bdd8f87")
 		)
 		(pad "3" thru_hole circle
 			(at 0 -5.08 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IN3")
-			(uuid "0043bd4c-568b-553c-ba8b-fe5b6ed0ea45")
+			(uuid "5dd584a9-b606-5fb7-ade0-983489ee4eed")
 		)
 		(pad "4" thru_hole circle
 			(at 0 -7.62 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IN4")
-			(uuid "e2f28679-7ca3-5d85-b03c-cc4ac6e33dcf")
+			(uuid "363a5ac4-6560-5b53-a4a1-29dec0ada265")
 		)
 		(pad "5" thru_hole circle
 			(at 0 -10.16 180)
-			(size 1.7 1.7)
+			(size 1.4 1.4)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IN5")
-			(uuid "f8ed12d3-93a6-56d5-9141-b353073cd309")
+			(uuid "3d9a7a70-f4c4-557b-bb72-3446270bfad0")
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"

@@ -30,7 +30,9 @@ The LEDs are Lite-On LTST-C171KRKT (datasheet spec DS22-2000-109, rev. I, which 
 below serves although its path names DS22-2000-073); KiCad numbers the cathode pin 1.
 
 The pins are 1x01 headers on the back, their plastic under the board where a breadboard
-header has it; the upstream board drew them on the front.
+header has it (the upstream board drew them on the front), on KiCad-Master-Lib's
+`PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm`, whose round 1.4 mm pads keep at least 0.5575 mm
+from the board's rounded corner.
 
 The B3F has no stand-off: Omron's drawing seats its body on the board. J3 and J5 come up
 under it, and J4's solder ring reaches 0.36 mm under its edge, so solder the five pins
