@@ -8,7 +8,9 @@ under the other's body.
 
 A rule's comment may set its own floor with a line `# body gap: <mm>mm` (pin headers whose
 bodies abut on the 2.54 mm grid, 0 mm), or say `# one site`: two alternative footprints
-on one site, of which one is fitted, whose bodies share a centre instead. A footprint with
+on one site, of which one is fitted, whose bodies share a centre instead, or keep the
+distance between centres that `# one site, centres <mm>mm apart` states (alternatives of
+different depths at one board edge, as the D-sub widget's DA-15 and DE-15 are). A footprint with
 no fabrication outline fails, unless all its pads are non-plated holes (a break-line
 hole): a hole has no body, and DRC's hole clearance still holds it to the copper. A rule
 file whose `(rule` count differs from the rules it parses fails too."""
@@ -91,8 +93,10 @@ def rules(dru: Path) -> list[dict]:
             # KiCad applies a rule's last condition; this test reads one
             raise ValueError(f"{dru}: rule {rule[1]!r} has {len(conds)} conditions, not one")
         gap = re.search(r"^# body gap: ([\d.]+)mm$", comment, re.M)
+        apart = re.search(r"^# one site, centres ([\d.]+)mm apart$", comment, re.M)
         out.append({"name": str(rule[1]), "cond": str(conds[0][1]),
                     "one_site": "# one site" in comment,
+                    "apart": float(apart.group(1)) if apart else 0.0,
                     "min": float(gap.group(1)) if gap else MIN_GAP})
     return out
 
@@ -194,7 +198,7 @@ def problems(widget: Path) -> list[str]:
             if rule["one_site"]:
                 ca = ((ba[0] + ba[2]) / 2, (ba[1] + ba[3]) / 2)
                 cb = ((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2)
-                if math.dist(ca, cb) > ONE_SITE:
+                if abs(math.dist(ca, cb) - rule["apart"]) > ONE_SITE:
                     found.append(f"{widget.name}: {a} and {b} are one site but their centres are {math.dist(ca, cb):.3f} mm apart")
                 continue
             g = gap(ba, bb)
@@ -229,6 +233,22 @@ class WidgetBodiesTest(unittest.TestCase):
             found = problems(w)
         self.assertIn(f"{name}: D1 and D2 bodies -0.271 mm apart, the rule allows 0.05 mm", found)
         self.assertTrue(any("SMD pad of D1 lies under D2" in f for f in found), found)
+
+    def test_alternatives_a_stated_distance_apart_are_held_there(self):
+        """J1 (DA-15) and J2 (DE-15) share the D-sub widget's site at centres 8.745 mm
+        apart; J2 moved 0.5 mm along the edge fails."""
+        name = "conn-dsub-db9-da15-de15"
+        with tempfile.TemporaryDirectory() as tmp:
+            w = Path(tmp) / name
+            shutil.copytree(WIDGETS / name, w)
+            pcb = w / f"{name}.kicad_pcb"
+            text = pcb.read_text()
+            moved = text.replace("(at 152.9061 107.8186 270)", "(at 152.9061 108.3186 270)", 1)
+            self.assertNotEqual(moved, text)
+            self.assertEqual(problems(w), [])
+            pcb.write_text(moved)
+            found = problems(w)
+        self.assertTrue(any(f.startswith(f"{name}: J1 and J2 are one site") for f in found), found)
 
     def test_a_rule_laid_out_otherwise_is_still_checked(self):
         """The U1/J3 rule on one line, spaces for tabs, another constraint first and the

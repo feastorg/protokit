@@ -153,7 +153,9 @@ board stores.
   pair a `courtyard_clearance` rule's condition matches: the parts' bodies, read from
   their fabrication outlines, keep 0.05 mm (or the `# body gap` the rule states, as
   headers abutting on the 2.54 mm grid do), neither part has an SMD pad under the
-  other's body, `# one site` alternatives share a centre, and a part with no outline
+  other's body, `# one site` alternatives share a centre (or keep the distance a
+  `# one site, centres <mm>mm apart` comment states, as the D-sub widget's DA-15 and
+  DE-15 do, set at different depths from one edge), and a part with no outline
   fails unless it is only non-plated holes (the programmer widgets, #53). Thermal
   reliefs stay on through-hole pads: a starved thermal whose key can be written is
   excluded with its reason instead.
