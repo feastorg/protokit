@@ -1,0 +1,24 @@
+# classic-stripboard
+
+Stripboard: 32 x 48 holes at 2.54 mm on copper strips.
+
+## Checks
+
+The board is drawn, not generated, and has no netlist. Each strip is a row of
+F.Cu tracks drawn with its own solder mask opening, so the strip is bare
+copper, and each hole is an untented via on a strip. KiCad's DRC treats any
+two no-net items as different nets, so it reports a `solder_mask_bridge`
+wherever a via and its strip, or two tracks of one strip, share that opening.
+There are more of these than the 199 KiCad lists. The mask is left as drawn.
+
+Every via joins only its F.Cu strip, which is how a stripboard is built, so
+DRC also reports each as `via_dangling`, again more than it lists.
+
+The OSHW logo on the back copper is a footprint only this board has
+(`protokit:OSHW_Logo_6mm_BackCopper`), so KiCad reports its library as
+missing (`lib_footprint_issues`). The logo is drawn unmirrored, but its
+artwork is left-right symmetric, so it reads correctly from the back.
+
+## Acknowledgement
+
+Derived from [github.com/Grant-Giesbrecht/KiCad_Protoboard](https://github.com/Grant-Giesbrecht/KiCad_Protoboard)
