@@ -52,7 +52,16 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|153581100|96113600|0ab64114-0bfb-41c0-8ee3-0ce9469d17dc|f8a61696-57cf-51d3-aeec-29b56731ceb1|F.Cu",
+          "J2 pin 1 (GND) sits in the board's corner, where the edge, the VUSB track and pin 2 leave room for one spoke on each side; it joins both GND pours, two spokes in all."
+        ],
+        [
+          "starved_thermal|153581100|96113600|3e7f4879-fbfb-4dbb-aa1e-7a6c30247ac5|f8a61696-57cf-51d3-aeec-29b56731ceb1|B.Cu",
+          "J2 pin 1 (GND) sits in the board's corner, where the edge, the VUSB track and pin 2 leave room for one spoke on each side; it joins both GND pours, two spokes in all."
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
