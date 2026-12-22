@@ -1,1 +1,20 @@
 (version 1)
+
+# GCT's USB4105 land pattern (drawing USB4105 rev. B4) puts the outer GND lands A1/B12
+# and A12/B1 0.194 mm from the locating pegs' 0.65 mm holes, under the board's 0.25 mm
+# hole clearance. The rule lowers the hole clearance to 0.19 mm for those four lands and
+# the pegs only, so a closer gap still fails; every other pad keeps 0.25 mm.
+(rule "USB4105 GND lands beside the pegs"
+	(condition "A.memberOfFootprint('Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal') && B.memberOfFootprint('Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal') && (((A.Pad_Number == 'A1' || A.Pad_Number == 'A12' || A.Pad_Number == 'B1' || A.Pad_Number == 'B12') && B.Pad_Type == 'NPTH, mechanical') || (A.Pad_Type == 'NPTH, mechanical' && (B.Pad_Number == 'A1' || B.Pad_Number == 'A12' || B.Pad_Number == 'B1' || B.Pad_Number == 'B12')))")
+	(constraint hole_clearance (min 0.19mm)))
+
+# KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
+# layout puts some parts closer than the courtyards allow. Each rule below names one pair
+# of footprints, by reference, whose courtyards overlap while the parts themselves fit;
+# every other pair keeps the board's courtyard check.
+
+# R3 and the LED sit side by side 1.40 mm apart, as upstream; their 0603 bodies keep 0.58 mm.
+(rule "R3 beside D1"
+	(severity ignore)
+	(condition "(A.Reference == 'R3' && B.Reference == 'D1') || (A.Reference == 'D1' && B.Reference == 'R3')")
+	(constraint courtyard_clearance (min 0mm)))
