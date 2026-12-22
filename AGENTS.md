@@ -138,6 +138,13 @@ board stores.
   for every pair the condition matches, so the condition is as narrow as pad properties
   allow (`A.Pad_Number`, `A.Pad_Type`) and a test holds what it cannot
   (`tests/test_olimex_smt.py`: one site per package matched by library id).
+- kicad-cli's report gives no marker position for `courtyards_overlap`, so no exclusion key
+  can be written for one. Two library courtyards that overlap only in their assembly
+  margins are ignored by a rule naming the pair of footprints by library id
+  (`A.Library_Link == '<lib>:<name>' && B.Library_Link == ...`, both ways round), and
+  `tests/test_widget_bodies.py` holds the parts' bodies, read from their fabrication
+  outlines, apart (led-0805-5x and the button widgets, #55). An overlap of real bodies is
+  fixed, not ignored.
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
@@ -178,7 +185,8 @@ zero). `release.yml` refuses any other tag.
   one board has and the library should not carry takes a `protokit:` lib id, as the
   classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
   stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
-  Every widget except conn-rca still carries the libraries it was imported with (#2).
+  Every widget except conn-rca and the LED, button and UART widgets (#55) still carries the
+  libraries it was imported with (#2).
 - Each board's project folder holds an `fp-lib-table` naming every library the board
   links to: KiCad-Master-Lib's through the submodule, relative to `${KIPRJMOD}`, and
   KiCad's own through `${KICAD10_FOOTPRINT_DIR}`. DRC then compares every copy with its

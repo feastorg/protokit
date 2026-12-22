@@ -1,1 +1,13 @@
 (version 1)
+
+# The four break lines between the five LED strips run 1.27 mm from each LED's centre, where
+# the upstream board drilled its mouse bites. Their 0.5 mm holes clear each LED's pads by
+# 0.32 mm and its body by 0.42 mm, but the two library courtyards, each with KiCad's 0.25 mm
+# assembly margin, overlap by 0.03 mm. KiCad reports no position for a courtyard marker, so
+# no exclusion can name it: the overlap is ignored for the pairs of a break line and an
+# 0805 LED only, and tests/test_widget_bodies.py holds what DRC no longer sees, every
+# hole's clearance to every LED pad and body.
+(rule "break line beside an LED"
+	(condition "(A.Library_Link == 'Panelization:BreakLine_5h_D0.5mm_P0.85mm' && B.Library_Link == 'LED_SMD:LED_0805_2012Metric') || (A.Library_Link == 'LED_SMD:LED_0805_2012Metric' && B.Library_Link == 'Panelization:BreakLine_5h_D0.5mm_P0.85mm')")
+	(constraint courtyard_clearance)
+	(severity ignore))

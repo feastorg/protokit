@@ -1,1 +1,13 @@
 (version 1)
+
+# The rail header J2 sits on the back, its plastic body under the board, beside the 0805
+# pull resistor R1 and capacitor C1 there, as on the upstream board. The bodies clear each
+# other (R1 by 0.16 mm, C1 by 0.59 mm), but the library courtyards, each with KiCad's
+# 0.25 mm assembly margin, overlap. KiCad reports no position for a courtyard marker, so no
+# exclusion can name it: the overlap is ignored for pairs of this header and an 0805 part
+# only, and tests/test_widget_bodies.py holds what DRC no longer sees, the gap between the
+# header's body and each 0805 body.
+(rule "rail header beside an 0805 part"
+	(condition "(A.Library_Link == 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical' && (B.Library_Link == 'Resistor_SMD:R_0805_2012Metric' || B.Library_Link == 'Capacitor_SMD:C_0805_2012Metric')) || (B.Library_Link == 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical' && (A.Library_Link == 'Resistor_SMD:R_0805_2012Metric' || A.Library_Link == 'Capacitor_SMD:C_0805_2012Metric'))")
+	(constraint courtyard_clearance)
+	(severity ignore))

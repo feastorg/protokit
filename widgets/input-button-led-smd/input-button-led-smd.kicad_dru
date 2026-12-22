@@ -1,1 +1,25 @@
 (version 1)
+
+# KiCad reports no position for a courtyard marker, so no exclusion can name one. Where two
+# library courtyards overlap only in their 0.25 mm assembly margins, the overlap is ignored
+# for that pair of footprints only, and tests/test_widget_bodies.py holds what DRC no longer
+# sees: the gap between the two parts' bodies.
+
+# The five breadboard pins sit on the back, their plastic bodies under the board, as on the
+# upstream board: beside the 0805 parts there (R1 and C2 0.08 mm away, R2 0.59 mm), and
+# abutting each other where two pins are 2.54 mm apart, as the bodies of a longer header do.
+(rule "pin header beside an 0805 part"
+	(condition "(A.Library_Link == 'Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical' && (B.Library_Link == 'Resistor_SMD:R_0805_2012Metric' || B.Library_Link == 'Capacitor_SMD:C_0805_2012Metric')) || (B.Library_Link == 'Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical' && (A.Library_Link == 'Resistor_SMD:R_0805_2012Metric' || A.Library_Link == 'Capacitor_SMD:C_0805_2012Metric'))")
+	(constraint courtyard_clearance)
+	(severity ignore))
+
+(rule "pin header beside a pin header"
+	(condition "A.Library_Link == 'Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical' && B.Library_Link == 'Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical'")
+	(constraint courtyard_clearance)
+	(severity ignore))
+
+# The two LEDs sit beside the switch's left pins, their bodies 1.32 mm from the switch body.
+(rule "LED beside the switch"
+	(condition "(A.Library_Link == 'Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x' && B.Library_Link == 'LED_SMD:LED_0805_2012Metric') || (B.Library_Link == 'Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x' && A.Library_Link == 'LED_SMD:LED_0805_2012Metric')")
+	(constraint courtyard_clearance)
+	(severity ignore))

@@ -1,4 +1,6 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "WS2812B breakout")(type "KiCad")(uri "$(KIPRJMOD)/led-ws2812b.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "Capacitor_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_SMD.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "Connector_PinHeader_2.54mm")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Connector_PinHeader_2.54mm.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "LED_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/LED_SMD.pretty")(options "")(descr "KiCad's own library"))
 )
