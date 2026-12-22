@@ -6,18 +6,19 @@
 # rule lowers the clearance, for the pad pairs its condition matches, to the gap the
 # package draws, so a closer gap still fails; every other pad pair keeps 0.254 mm. A gap
 # between the package's and 0.254 mm passes for every matched pair, so each condition
-# is as narrow as pad properties allow. KiCad 10 has no condition for "the same
-# footprint instance", so the TQFP, LQFP and SD rules match by library id, and
+# is as narrow as pad properties allow. KiCad 10.0.8 compares `A.Parent` by
+# reference, not by instance, and these footprints share blank or REF** references, so
+# the TQFP, LQFP and SD rules match by library id, and
 # tests/test_olimex_smt.py holds the board to one site of each.
 
-# TQFP 0.5 mm pitch: 0.3 mm lands, 0.2 mm apart.
+# TQFP 0.5 mm pitch: 0.3 mm lands, 0.2 mm apart; its thru-hole breakout pads keep 0.254 mm.
 (rule "TQFP 0.5 mm lands"
-	(condition "A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad') && B.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad')")
+	(condition "A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad') && B.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad') && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
 	(constraint clearance (min 0.2mm)))
 
 # LQFP 0.8 mm pitch: 0.6 mm lands, 0.2 mm apart.
 (rule "LQFP 0.8 mm lands"
-	(condition "A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') && B.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64')")
+	(condition "A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') && B.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
 	(constraint clearance (min 0.2mm)))
 
 # SSOP 0.65 mm: 23 strips sit side by side at 2.54 mm and their lands continue across
