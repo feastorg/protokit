@@ -83,7 +83,6 @@
    "warning:text_height": 24
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_sch:erc": {
-   "warning:lib_symbol_issues": 1755,
    "warning:pin_to_pin": 276
   },
   "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
@@ -99,7 +98,7 @@
    "unconnected": 0
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_sch:erc": {
-   "warning:lib_symbol_issues": 38
+   "warning:lib_symbol_mismatch": 2
   },
   "boards/protoplus/protoplus.kicad_pcb:drc": {
    "unconnected": 0
@@ -376,8 +375,7 @@
   },
   "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_sch:erc": {
    "error:pin_not_connected": 9,
-   "warning:footprint_link_issues": 2,
-   "warning:lib_symbol_issues": 2
+   "warning:footprint_link_issues": 2
   },
   "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_pcb:drc": {
    "unconnected": 0,
