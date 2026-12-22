@@ -120,15 +120,15 @@ board stores.
 - A violation a footprint's designed geometry makes on every copy, too many to exclude
   key by key, is ignored instead by a rule in the board's `<project>.kicad_dru`, beside
   its `.kicad_pro`, as protoplus's node pads are (#48). The rule is `(severity ignore)`
-  and scoped to pairs within that footprint (`A.memberOfFootprint('<lib>:<name>') &&
-  B.memberOfFootprint(...)`), never to a type board-wide, so every other item keeps the
-  board's rules; it lists each constraint the pairs trip (silencing `clearance` alone
-  moves protoplus's pairs to `hole_clearance`). Every value carries its unit (`0.2mm`):
-  KiCad 10 drops a bare number without a word. An ignored violation is not reported at
-  all, so `kicad_check.py` cannot count it as `excluded:<type>`: the rule file, with a
-  comment saying why the geometry is no defect, is the record. A test of the board then
-  holds what the rule stops DRC seeing (`tests/test_protoplus.py`: every node on the
-  grid).
+  and scoped to pairs between pads of that footprint
+  (`A.memberOfFootprint('<lib>:<name>') && B.memberOfFootprint(...)`), never to a type
+  board-wide, so every other item keeps the board's rules; it lists each constraint the
+  pairs trip (silencing `clearance` alone moves protoplus's pairs to `hole_clearance`).
+  Every value carries its unit (`0.2mm`): KiCad 10 drops a bare number without a word.
+  An ignored violation is not reported at all, so `kicad_check.py` cannot count it as
+  `excluded:<type>`: the rule file, with a comment saying why the geometry is no defect,
+  is the record. A test of the board then holds what the rule stops DRC seeing
+  (`tests/test_protoplus.py`: every node on its grid point).
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
