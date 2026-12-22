@@ -34,14 +34,16 @@ board also fitted a SOT-223 MOSFET whose pin 2 is on the tab; the stock TO-252 l
 not, and only DPAK parts fit now.
 
 D1 is a flyback diode across the load, cathode to VLOAD, anode to DRAIN, on the back.
-Requirement: a Schottky rated above the load supply in reverse voltage (the FDD8780 itself
-stops at 25 V) and for the load current forward (it carries the load's current while an
-inductor discharges). Candidate: Diodes Incorporated
-B340A (datasheet DS30891 Rev. 20-2: 40 V, 3 A, SMA), on KiCad's `Diode_SMD:D_SMA`. For a
-resistive load (LEDs, heaters) D1 can stay off. D1 is under the board, at most 2.40 mm
-tall (DS30891, SMA dimension J). On a breadboard the board stands on J1's plastic, about
-2.5 mm on a common pin header, so D1 clears the breadboard by about 0.1 mm; a header with
-thinner plastic puts D1 on it.
+It carries the load's current while an inductor discharges and blocks the load supply
+otherwise. Requirement: a Schottky rated at least 40 V reverse (above the FDD8780's own
+25 V, so above any load supply the MOSFET can switch), at least 2 A forward, and at most
+about 1.2 mm tall: on a breadboard the board stands on J1's plastic, about 2.5 mm on a
+common pin header, with D1 underneath. Candidate: Diodes Incorporated DFLS240L (datasheet
+DS30516 Rev. 11-2: 40 V, 2.0 A average, PowerDI-123, 0.93-1.00 mm tall, cathode the large
+terminal), on KiCad's `Diode_SMD:D_PowerDI-123`, whose large pad 1 is the cathode and
+matches the datasheet's land (2.40 and 1.05 mm pads). It clears the breadboard by about
+1.5 mm. For a resistive load (LEDs, heaters) D1 can stay off; for a load above 2 A, choose
+a larger diode and mount it at the load.
 
 J1 is on the back, its plastic under the board; its three pins are in one column, so each
 goes into its own breadboard strip. J2 sits half a pitch (1.27 mm) off J1's grid, so it
@@ -53,6 +55,6 @@ its pads are round, 1.4 mm (KiCad-Master-Lib's
 ## parts dump
 
 - Q1: onsemi [FDD8780](https://www.onsemi.com/download/data-sheet/pdf/fdd8780-d.pdf), N-MOSFET, D-PAK (TO-252)
-- D1: Diodes Incorporated [B340A](https://www.diodes.com/assets/Datasheets/ds30891.pdf), 40 V 3 A Schottky, SMA
+- D1: Diodes Incorporated [DFLS240L](https://www.diodes.com/assets/Datasheets/DFLS240L.pdf), 40 V 2 A Schottky, PowerDI-123
 - R1: 1 kΩ 0603; R2: 10 kΩ 0603
 - J1: 1x03 (round pads), J2: 1x02, 2.54 mm pin headers
