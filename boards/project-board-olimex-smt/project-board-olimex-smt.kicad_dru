@@ -3,11 +3,12 @@
 # The fine-pitch package lands from KiCad-Master-Lib sit closer than the board's 0.254 mm
 # netclass clearance by design: the gaps are the packages' own land patterns. None of
 # these pads has a net, so KiCad reads every gap as a clearance between two nets. Each
-# rule lowers the clearance only between pads of one package, to the gap the package
-# draws, so a closer gap still fails; every other pair (pads of two different packages,
-# tracks, the grid) keeps 0.254 mm. KiCad 10 has no condition for "the same footprint
-# instance" (a pad's Parent is its footprint's reference, blank on this board), so the
-# scope is the library id: the board has one TQFP, one LQFP and one SD socket site.
+# rule lowers the clearance, for the pad pairs its condition matches, to the gap the
+# package draws, so a closer gap still fails; every other pad pair keeps 0.254 mm. A gap
+# between the package's and 0.254 mm passes for every matched pair, so each condition
+# is as narrow as pad properties allow. KiCad 10 has no condition for "the same
+# footprint instance", so the TQFP, LQFP and SD rules match by library id, and
+# tests/test_olimex_smt.py holds the board to one site of each.
 
 # TQFP 0.5 mm pitch: 0.3 mm lands, 0.2 mm apart.
 (rule "TQFP 0.5 mm lands"
@@ -19,13 +20,14 @@
 	(condition "A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') && B.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64')")
 	(constraint clearance (min 0.2mm)))
 
-# SSOP 0.65 mm: the strips sit side by side at 2.54 mm and their lands continue across
-# each seam, 0.24 mm from the neighbour's.
+# SSOP 0.65 mm: 23 strips sit side by side at 2.54 mm and their lands continue across
+# each of the 22 seams, pad 1 of one strip 0.24 mm from pad 4 of the next (pad 8 from
+# pad 5). Only those seam pairs are relaxed; lands within a strip keep 0.254 mm.
 (rule "SSOP 0.65 mm strip seams"
-	(condition "A.memberOfFootprint('KMLib_Proto:SSOP_0.65mm_TH_AnnularPad') && B.memberOfFootprint('KMLib_Proto:SSOP_0.65mm_TH_AnnularPad')")
+	(condition "A.memberOfFootprint('KMLib_Proto:SSOP_0.65mm_TH_AnnularPad') && B.memberOfFootprint('KMLib_Proto:SSOP_0.65mm_TH_AnnularPad') && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && ((A.Pad_Number == '1' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '1') || (A.Pad_Number == '5' && B.Pad_Number == '8') || (A.Pad_Number == '8' && B.Pad_Number == '5'))")
 	(constraint clearance (min 0.24mm)))
 
-# SD socket: pads 9 and 10 are 0.2527 mm apart.
-(rule "SD socket pads"
-	(condition "A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') && B.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad')")
+# SD socket: lands 9 and 10 are 0.2527 mm apart.
+(rule "SD socket pads 9 and 10"
+	(condition "A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') && B.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && ((A.Pad_Number == '9' && B.Pad_Number == '10') || (A.Pad_Number == '10' && B.Pad_Number == '9'))")
 	(constraint clearance (min 0.25mm)))
