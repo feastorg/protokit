@@ -76,11 +76,7 @@
    "unconnected": 0
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_pcb:drc": {
-   "error:clearance": 72,
-   "unconnected": 0,
-   "warning:silk_over_copper": 168,
-   "warning:silk_overlap": 199,
-   "warning:text_height": 24
+   "unconnected": 0
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_sch:erc": {
    "warning:pin_to_pin": 276
