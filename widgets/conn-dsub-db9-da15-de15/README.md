@@ -35,37 +35,46 @@ Fit one of these, female, right angle:
 
 - **DA-15**: Assmann WSW A-DF 15 A/KG-T2S, on KiCad's
   `DSUB-15_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm`.
-- **DE-15**: Assmann WSW A-HDF 15 A-KG/T, on KiCad's
+- **DE-15**: Assmann WSW A-HDF 15 A-KG/T3, on KiCad's
   `DSUB-15-HD_Socket_Horizontal_P2.29x2.54mm_EdgePinOffset8.35mm_Housed_MountingHolesOffset10.89mm`.
 - **DE-9**: Assmann WSW A-DF 09 A/KG-T2S, on J1's pins (see below).
 
 The part numbers are from Assmann's drawings ASS 4888 CO rev10 (A-Dx xx A/KG-T2/T2S/...,
 T2S: locking bolts, selective gold) and ASS 4897 CO rev15 (A-HDx xx A-KG/x; since rev 13,
-T is the version with screwlock and clinch nut, T3 the one without).
+T is the version with screwlock and clinch nut, T3 the one without screwlock, with clinch
+nut).
 
 The two footprints share the board and are never fitted together:
 
 - **J1 (DA-15) at the front.** Its pin rows are 1.1 and 3.94 mm from the board's left
   edge, where the drawing's 7.2 mm footprint puts them 7.2 and 10.04 mm behind the
   flange: the connector stands 6.1 mm past the edge. Its holes are on the midline between
-  the rows, 33.30 mm apart.
-- **J2 (DE-15) behind it.** Its rows are 8.85, 11.39 and 13.93 mm from the edge, where
-  the drawing puts them 8.89, 11.43 and 13.97 mm behind the flange: it stands 0.04 mm past
-  the edge. Its holes are on the middle row, 24.99 mm apart (the footprint draws 25.0).
-  Its centre is 1.5 mm from J1's, toward pin 15's end.
+  the rows, 33.30 mm apart. KiCad's footprint is drawn for a 7.70 mm offset, so its
+  fabrication outline lies 0.5 mm further forward than the Assmann part's body.
+- **J2 (DE-15) behind it, flush.** Its rows are 8.85, 11.39 and 13.93 mm from the edge,
+  where ASS 4897 CO puts them 8.89, 11.43 and 13.97 mm from the PCB edge: it is mounted at
+  the edge as the drawing mounts it, 0.04 mm past it. Its holes are on the middle row,
+  24.99 mm apart (the footprint draws 25.0), and it is centred on J1. Its steel bracket
+  feet run from its holes to the edge, 0.405 mm clear of J1's pads 1 and 8 and 0.29 mm
+  clear of J4's and J5's pins (which are SHIELD too).
 
 Both connectors' pins could not stay at the drawings' distances from one edge: their pin
-fields would overlap, on different nets. The holes are KiCad's plated 3.2 mm holes in 4 mm
-pads, where the drawings ask for 3.05 mm (A-DF) and 3.4 mm (A-HDF with screwlock); the
-4-40 board-lock studs (2.84 mm) pass either.
+fields would overlap, on different nets. The mounting holes are KiCad's plated 3.2 mm holes
+in 4 mm pads. The drawings give the brass board locks a 3.05 mm hole (A-DF, and A-HDF
+without screwlock, T3) and 3.4 mm for the A-HDF with screwlock (T); 3.2 mm is 0.15 mm over
+the first and 0.2 mm under the second, so the A-HDF named here is the T3. The 4-40 jack
+screws of a mating cable go into the clinch nuts in the flange, not through the board.
 
 ### DE-9 on J1
 
 A DE-9 has the DA-15's pitch and row spacing, so it fits J1's pins 1-5 and 9-12, its pin 1
 in J1's pin 1. Its board-lock peg at the pin 1 end goes into J1's hole there (0.005 mm
 off); the peg at the other end would land on J1's pins 7, 8 and 15, so cut that peg off
-before fitting it. No board hole takes a DE-9's second peg, and the upstream 0.8 mm pilot
-hole meant for it matched no DE-9 hole; it is gone.
+before fitting it. That end's steel bracket foot still lies on J1's pad 15 and 0.62 mm
+from pads 7 and 8: fitted bare, it ties header pin 15 (and, through a solder fillet, 7 or
+8) to SHIELD. Put insulating tape (polyimide) under the foot, or leave those header pins
+unused. No board hole takes a DE-9's second peg, and the upstream 0.8 mm pilot hole meant
+for it matched no DE-9 hole; it is gone.
 
 ## breadboard
 
@@ -77,6 +86,6 @@ All three headers are on the back, their plastic under the board.
 
 ## parts dump
 
-- 1 × Assmann WSW A-DF 15 A/KG-T2S, or A-HDF 15 A-KG/T, or A-DF 09 A/KG-T2S
+- 1 × Assmann WSW A-DF 15 A/KG-T2S, or A-HDF 15 A-KG/T3, or A-DF 09 A/KG-T2S
 - 1 × 1x15 2.54 mm pin header
 - 2 × 1x02 2.54 mm pin header

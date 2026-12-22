@@ -11,9 +11,9 @@ of the log it came from (audio breakouts), the board works for composite video t
 
 | Header pin | Net | Jack contact |
 |---|---|---|
-| 1 (square pad, by the TIP label) | TIP | tip (left channel) |
+| 1 (square pad, by the RING label) | RING | ring (right channel) |
 | 2 | GND | sleeve |
-| 3 | RING | ring (right channel) |
+| 3 | TIP | tip (left channel) |
 
 The jack is the Same Sky SJ1-3533NG, on KiCad's `Jack_3.5mm_CUI_SJ1-3533NG_Horizontal`.
 Its datasheet (SJ1-353XNG series, rev 1.06, 03/10/2025) numbers the pins 1 sleeve, 2 tip
@@ -23,9 +23,11 @@ recommended layout places them. The housing front
 sits on the board's left edge, and the bushing stands 4 mm past it.
 
 The header is on the back, its plastic under the board, and the labels are on the back
-too. The upstream board's labels read RIGHT, LEFT, GND from pin 3 to pin 1, but its copper
-took the jack's doubled sleeve pin to the middle pin, and its jack is not named; the pinout
-above is the copper's, with tip and ring by the SJ1-3533NG's numbering.
+too. The upstream board's labels read RIGHT, LEFT, GND from pin 3 to pin 1, which its copper
+contradicts: the copper took the jack's doubled sleeve pin to header pin 2, its jack pin 2
+to header pin 3 and its pin 3 to header pin 1. The silkscreen was wrong; the copper's
+pinout is kept, so a board built from an earlier release plugs in the same way, with the
+upstream jack's pin 2 read as the tip.
 
 ## parts dump
 

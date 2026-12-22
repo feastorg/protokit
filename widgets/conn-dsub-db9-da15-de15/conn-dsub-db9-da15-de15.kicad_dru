@@ -1,12 +1,12 @@
 (version 1)
 
 # J1 (DA-15, or a DE-9 on its pins) and J2 (DE-15) are alternatives on one site: one is
-# fitted. J1 stands 6.1 mm past the board edge and J2 sits behind it, so their bodies and
-# courtyards overlap; their pads keep the board's clearances. tests/test_widget_bodies.py
-# holds the two bodies' centres (their fabrication outlines' boxes) where the layout puts
-# them, so a moved part fails.
+# fitted. J1 stands 6.1 mm past the board edge and J2 sits behind it, flush with the edge
+# and centred on J1, so their bodies and courtyards overlap; their pads keep the board's
+# clearances. tests/test_widget_bodies.py holds J2's body centre (its fabrication outline's
+# box) at the offset below from J1's, so a part moved either way fails.
 
-# one site, centres 8.745mm apart
+# one site, offset 8.615mm 0mm
 (rule "J1 and J2: one site"
 	(severity ignore)
 	(condition "(A.Reference == 'J1' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'J1')")

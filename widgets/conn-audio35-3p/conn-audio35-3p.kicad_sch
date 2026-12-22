@@ -956,7 +956,7 @@
 		)
 		(uuid "d39725bb-1505-5e45-90b8-ee688884e201")
 	)
-	(label "TIP"
+	(label "RING"
 		(at 106.68 60.96 180)
 		(fields_autoplaced yes)
 		(effects
@@ -1067,7 +1067,7 @@
 		)
 		(uuid "43367b27-4522-504b-83e4-784a1244af3b")
 	)
-	(label "RING"
+	(label "TIP"
 		(at 106.68 66.04 180)
 		(fields_autoplaced yes)
 		(effects

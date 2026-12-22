@@ -602,7 +602,7 @@
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
-			(net "/TIP")
+			(net "/RING")
 			(remove_unused_layers no)
 			(uuid "4f4b6ad2-45f4-5d8c-90f6-8d1db6f9168d")
 		)
@@ -620,7 +620,7 @@
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
-			(net "/RING")
+			(net "/TIP")
 			(remove_unused_layers no)
 			(uuid "1caaaa1a-c711-5765-a4a2-21e926eb112f")
 		)
@@ -680,19 +680,35 @@
 	(embedded_fonts no)
 	(segment
 		(start 53.6 53.1)
-		(end 53.6 57.54)
+		(end 53.6 51)
 		(width 0.8)
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(net "/TIP")
 		(uuid "21f7acf9-c840-5852-929b-681ea8c7aa42")
 	)
 	(segment
-		(start 53.6 57.54)
-		(end 65.5 57.54)
+		(start 53.6 51)
+		(end 64.9 51)
 		(width 0.8)
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(net "/TIP")
 		(uuid "272806eb-aeba-5180-95e2-8d891090e8e7")
+	)
+	(segment
+		(start 64.9 51)
+		(end 65.5 51.6)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "/TIP")
+		(uuid "04e0dd2e-e4da-5cbd-8833-d8c24c8171f3")
+	)
+	(segment
+		(start 65.5 51.6)
+		(end 65.5 52.46)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "/TIP")
+		(uuid "9beccdd9-5199-5903-836a-e5210f73bf69")
 	)
 	(segment
 		(start 51.2 55.1)
@@ -700,7 +716,7 @@
 		(width 0.8)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "04e0dd2e-e4da-5cbd-8833-d8c24c8171f3")
+		(uuid "bd972310-30e7-5b1a-9539-ee89fda3880a")
 	)
 	(segment
 		(start 51.7 55.6)
@@ -708,7 +724,7 @@
 		(width 0.8)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "9beccdd9-5199-5903-836a-e5210f73bf69")
+		(uuid "07b4e13d-91c7-5992-a27a-0a973f62a475")
 	)
 	(segment
 		(start 64.9 55.6)
@@ -716,28 +732,28 @@
 		(width 0.8)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "bd972310-30e7-5b1a-9539-ee89fda3880a")
+		(uuid "a867ffbf-a036-5316-bd3b-6df22996c88f")
 	)
 	(segment
 		(start 59.1 53.1)
-		(end 59.74 52.46)
+		(end 59.1 57.54)
 		(width 0.8)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "/RING")
-		(uuid "07b4e13d-91c7-5992-a27a-0a973f62a475")
+		(uuid "b9427c27-199c-55fa-9e97-29231910b8ff")
 	)
 	(segment
-		(start 59.74 52.46)
-		(end 65.5 52.46)
+		(start 59.1 57.54)
+		(end 65.5 57.54)
 		(width 0.8)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "/RING")
-		(uuid "a867ffbf-a036-5316-bd3b-6df22996c88f")
+		(uuid "c4803860-dc43-54db-a44d-1f151ec438f2")
 	)
-	(gr_text "RING"
+	(gr_text "TIP"
 		(at 62.2 52.46 0)
 		(layer "B.SilkS")
-		(uuid "b9427c27-199c-55fa-9e97-29231910b8ff")
+		(uuid "65182b7b-5b0f-5603-a888-a35d1265f8f3")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -749,7 +765,7 @@
 	(gr_text "GND"
 		(at 62.2 55 0)
 		(layer "B.SilkS")
-		(uuid "c4803860-dc43-54db-a44d-1f151ec438f2")
+		(uuid "77b9f118-c9a6-5fa9-95f2-bf4fbc937a52")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -758,10 +774,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "TIP"
+	(gr_text "RING"
 		(at 62.2 57.54 0)
 		(layer "B.SilkS")
-		(uuid "65182b7b-5b0f-5603-a888-a35d1265f8f3")
+		(uuid "0003b74b-2407-546c-8631-ca2fe8068a62")
 		(effects
 			(font
 				(size 0.8 0.8)
