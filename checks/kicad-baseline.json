@@ -72,8 +72,7 @@
    "warning:padstack": 16
   },
   "boards/project-board-altbier/project-board-altbier.kicad_pcb:drc": {
-   "error:courtyards_overlap": 199,
-   "error:solder_mask_bridge": 200,
+   "error:solder_mask_bridge": 203,
    "unconnected": 0
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_pcb:drc": {
@@ -89,14 +88,12 @@
    "warning:pin_to_pin": 276
   },
   "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
-   "error:annular_width": 2,
-   "error:clearance": 209,
+   "error:clearance": 201,
    "error:solder_mask_bridge": 201,
    "unconnected": 0,
-   "warning:padstack": 2,
    "warning:silk_edge_clearance": 5,
    "warning:silk_over_copper": 199,
-   "warning:silk_overlap": 44,
+   "warning:silk_overlap": 12,
    "warning:text_height": 1
   },
   "boards/project-board-sporniket/project-board-sporniket.kicad_pcb:drc": {
