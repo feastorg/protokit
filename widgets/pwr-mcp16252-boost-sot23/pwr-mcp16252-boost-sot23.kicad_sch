@@ -694,7 +694,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "MCP16252T-I/CH"
+			(property "Value" "MCP16252T-I-CH_Boost_Regulator"
 				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
