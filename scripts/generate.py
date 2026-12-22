@@ -116,14 +116,15 @@ def drawn_tables(root: Path) -> list[Path]:
     items, errors = load(root)
     if errors:
         raise SystemExit("item.yaml errors; run `just check`:\n" + "\n".join(errors))
+    drawn = [(d, item) for d, item in items if item.get("source") != "pkidl"]
+    hierarchical = [sch.relative_to(root).as_posix() for d, _ in drawn for sch in sorted(d.rglob("*.kicad_sch"))
+                    if re.search(r"^\s*\(sheet\s", sch.read_text(), re.MULTILINE)]
+    if hierarchical:
+        raise SystemExit("schematics with sub-sheets, whose symbols the project's table would also "
+                         "have to name; not supported:\n" + "\n".join(hierarchical))
     written = []
-    for d, item in items:
-        if item.get("source") == "pkidl":
-            continue
+    for d, item in drawn:
         for sch in sorted(d.rglob("*.kicad_sch")):
-            if "\t(sheet\n" in sch.read_text():
-                raise SystemExit(f"{sch.relative_to(root).as_posix()}: has sub-sheets, whose symbols "
-                                 "the project's table would also have to name; not supported")
             table = sym_table(sch, root)
             if table:
                 (sch.parent / "sym-lib-table").write_text(table)

@@ -175,6 +175,11 @@ zero). `release.yml` refuses any other tag.
   too, whose KiCad has no global table. Every schematic is drawn, so each commits its
   table, and `tests/test_generate.py` holds it to `generate.sym_table`; `just lib-tables`
   rewrites them.
+- `just lib-tables` refuses a hierarchical schematic (one with sub-sheets), whose project
+  table would also have to name its sub-sheets' libraries.
+- The test that each `${KICAD10_SYMBOL_DIR}` library exists runs only where KiCad's symbols
+  are in `/usr/share/kicad/symbols` or named by `KICAD10_SYMBOL_DIR`, so CI's `check` job
+  skips it; CI's `kicad` job reports a missing library as `lib_symbol_issues`.
 - `kicad-cli` rewrites a project's `.kicad_prl` whenever it opens the board or
   schematic. `.kicad_prl` files are git-ignored.
 - An untented via is written `(tenting (front no) (back no))`. KiCad 10 ignores the

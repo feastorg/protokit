@@ -199,13 +199,25 @@ class GenerateTest(unittest.TestCase):
         self.assertIn("${KIPRJMOD}/wid-import.kicad_sym", (widget / "sym-lib-table").read_text())
         self.assertEqual(out.getvalue(), "wrote boards/hand/sym-lib-table\nwrote widgets/wid/sym-lib-table\n")
 
-    def test_drawn_tables_refuses_a_schematic_with_sub_sheets(self):
+    def test_drawn_tables_refuses_a_schematic_with_sub_sheets_before_writing_any_table(self):
+        hand = self.item("hand", source="kicad")
+        # The sub-sheet sorts before its root, and would be written first.
+        (hand / "amp.kicad_sch").write_text('(kicad_sch\n\t(symbol\n\t\t(lib_id "Amp:Op")\n\t)\n)')
+        for root_sheet in ('(kicad_sch\n\t(symbol\n\t\t(lib_id "Relay:G2RL")\n\t)\n\t(sheet\n\t\t(at 0 0)\n\t)\n)',
+                           '(kicad_sch\r\n  (sheet (at 0 0))\r\n)\r\n'):
+            with self.subTest(root_sheet=root_sheet):
+                (hand / "hand.kicad_sch").write_text(root_sheet)
+                with self.assertRaisesRegex(SystemExit, "sub-sheets.*\n.*boards/hand/hand.kicad_sch"):
+                    generate.main(self.root, ["--drawn-tables"])
+                self.assertFalse((hand / "sym-lib-table").exists())
+
+    def test_drawn_tables_takes_sheet_instances_for_no_sub_sheet(self):
         hand = self.item("hand", source="kicad")
         (hand / "hand.kicad_sch").write_text(
-            '(kicad_sch\n\t(symbol\n\t\t(lib_id "Relay:G2RL")\n\t)\n\t(sheet\n\t\t(at 0 0)\n\t)\n)')
-        with self.assertRaisesRegex(SystemExit, "boards/hand/hand.kicad_sch: has sub-sheets"):
+            '(kicad_sch\n\t(symbol\n\t\t(lib_id "Relay:G2RL")\n\t)\n\t(sheet_instances\n\t\t(path "/")\n\t)\n)')
+        with contextlib.redirect_stdout(io.StringIO()):
             generate.main(self.root, ["--drawn-tables"])
-        self.assertFalse((hand / "sym-lib-table").exists())
+        self.assertTrue((hand / "sym-lib-table").exists())
 
     def test_an_unknown_argument_is_refused(self):
         with self.assertRaisesRegex(SystemExit, "usage: generate.py \\[--drawn-tables\\], not --tables"):
