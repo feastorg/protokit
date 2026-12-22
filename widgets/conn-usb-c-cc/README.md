@@ -45,9 +45,9 @@ J3 needs a header that reaches both ways. Like J2, it sits on the back with its 
 under the board, so the board stands on the plastic and the long pins go into the rails.
 KiCad's stock 2.54 mm header model has 2.54 mm of plastic, 6 mm of pin on one side and
 3 mm on the other: its short side rises 1.4 mm above a 1.6 mm board, too little for a
-jumper. Use an extra-long 2x02 header whose short side rises at least 5 mm above the
-board (about 8.5 mm of pin above the plastic), cut pins 1 and 4 below the plastic, or
-solder wire bridges on top instead of jumpers.
+jumper. Use an extra-long 2x02 header whose upper side rises at least 5 mm above the
+board (about 6.6 mm of pin above the plastic, through the 1.6 mm board), or solder wire
+bridges on top instead of jumpers. Either way, cut pins 1 and 4 off below the plastic.
 
 The receptacle is the GCT USB4105-GF-A, drawn from GCT's USB4105 drawing (rev. B4): A1/B12
 and A12/B1 GND, A4/B9 and A9/B4 VBUS, A5 CC1, B5 CC2, A6/B6 D+, A7/B7 D-, A8 SBU1, B8 SBU2,
