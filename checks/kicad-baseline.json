@@ -221,9 +221,8 @@
   "widgets/input-button-led-smd/input-button-led-smd.kicad_pcb:drc": {
    "error:courtyards_overlap": 2,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 8,
-   "warning:silk_over_copper": 30,
-   "warning:silk_overlap": 33
+   "warning:silk_over_copper": 9,
+   "warning:silk_overlap": 5
   },
   "widgets/input-button-led-smd/input-button-led-smd.kicad_sch:erc": {},
   "widgets/input-button-rail/input-button-rail.kicad_pcb:drc": {
@@ -234,13 +233,12 @@
   },
   "widgets/input-button-rail/input-button-rail.kicad_sch:erc": {},
   "widgets/led-0805-1x/led-0805-1x.kicad_pcb:drc": {
-   "unconnected": 0,
-   "warning:silk_edge_clearance": 5
+   "unconnected": 0
   },
   "widgets/led-0805-1x/led-0805-1x.kicad_sch:erc": {},
   "widgets/led-0805-5x/led-0805-5x.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:silk_edge_clearance": 15
+   "warning:silk_edge_clearance": 12
   },
   "widgets/led-0805-5x/led-0805-5x.kicad_sch:erc": {},
   "widgets/led-ws2812b/led-ws2812b.kicad_pcb:drc": {
