@@ -106,11 +106,7 @@
    "warning:lib_symbol_issues": 38
   },
   "boards/protoplus/protoplus.kicad_pcb:drc": {
-   "error:clearance": 500,
-   "error:hole_clearance": 144,
-   "error:solder_mask_bridge": 200,
-   "unconnected": 0,
-   "warning:text_height": 1
+   "unconnected": 0
   },
   "widgets/conn-audio35-3p/conn-audio35-3p.kicad_pcb:drc": {
    "error:solder_mask_bridge": 9,
