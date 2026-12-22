@@ -17,8 +17,9 @@ of the log it came from (audio breakouts), the board works for composite video t
 
 The jack is the Same Sky SJ1-3533NG, on KiCad's `Jack_3.5mm_CUI_SJ1-3533NG_Horizontal`.
 Its datasheet (SJ1-353XNG series, rev 1.06, 03/10/2025) numbers the pins 1 sleeve, 2 tip
-and 3 ring, which the footprint names S, T and R; the pads are its recommended 1.5 x 0.3 mm
-terminal slots, 1.2 (S), 3.6 (T) and 9.1 mm (R) behind the housing front. The housing front
+and 3 ring, which the footprint names S, T and R: 2.0 x 1.0 mm slots for the 1.5 mm wide
+terminals, 1.2 (S), 3.6 (T) and 9.1 mm (R) behind the housing front, as the datasheet's
+recommended layout places them. The housing front
 sits on the board's left edge, and the bushing stands 4 mm past it.
 
 The header is on the back, its plastic under the board, and the labels are on the back
