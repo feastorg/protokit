@@ -37,9 +37,17 @@ breadboard's power rails either way round.
 | 4 | GND |
 
 A jumper on J3 joins pin 2 or pin 3 to VUSB (pin 1) or GND (pin 4). Pins 2 and 3 go down
-into the two rails; pins 1 and 4 sit over the same two rail lines (pin 1 over pin 3's,
-pin 4 over pin 2's), so they must stop short of the breadboard, or they join those rails
+into the two rails; pins 1 and 4 sit over the same two rail lines (pin 1 over pin 2's,
+pin 4 over pin 3's), so they must stop short of the breadboard, or they join those rails
 whatever the jumpers say.
+
+J3 needs a header that reaches both ways. Like J2, it sits on the back with its plastic
+under the board, so the board stands on the plastic and the long pins go into the rails.
+KiCad's stock 2.54 mm header model has 2.54 mm of plastic, 6 mm of pin on one side and
+3 mm on the other: its short side rises 1.4 mm above a 1.6 mm board, too little for a
+jumper. Use an extra-long 2x02 header whose short side rises at least 5 mm above the
+board (about 8.5 mm of pin above the plastic), cut pins 1 and 4 below the plastic, or
+solder wire bridges on top instead of jumpers.
 
 The receptacle is the GCT USB4105-GF-A, drawn from GCT's USB4105 drawing (rev. B4): A1/B12
 and A12/B1 GND, A4/B9 and A9/B4 VBUS, A5 CC1, B5 CC2, A6/B6 D+, A7/B7 D-, A8 SBU1, B8 SBU2,
@@ -50,7 +58,10 @@ standard 0.95 mm; Würth recommends a 0.8 mm board for its part. Both D+ and bot
 contacts are joined, so the plug works either way up.
 
 J2 is on the back, its plastic under the board, and is one row, so each pin lands in its
-own breadboard row. J3 stays on the front, as upstream drew it, for the jumpers.
+own breadboard row. J3 is on the back too (upstream drew it on the front, where a stock
+header's 1.4 mm of pin below the board stops short of a breadboard that J2 holds 2.54 mm
+below it). On the back the stock numbering puts pin 2 where upstream's pin 3 was: pin 2
+is now beside pin 1 (VUSB) and pin 3 beside pin 4 (GND).
 
 ## parts dump
 

@@ -21,8 +21,9 @@ In the third mode the rail is also joined to USB VBUS, so a plugged-in cable fee
   and R1 (1.5 kOhm) pulls USB_D- up to VBUS: the low-speed signalling V-USB uses.
 - U1, on the back, is a MIC2920A in SOT-223. Microchip's (Micrel) MIC2920A datasheet
   (M9999-021505, February 2005) gives its SOT-223 pins as 1 input, 2 ground, 3 output, tab
-  ground: VBUS, GND and VDD here. It requires 10 uF or more on the output (C2) and
-  advises 0.1 uF on the input (C1). KiCad has no MIC2920A symbol; U1 uses
+  ground: VBUS, GND and VDD here. It requires 10 uF or more on the output (C2),
+  advises 0.1 uF on the input (C1), and stays in regulation down to a 1 mA load: with
+  nothing on VDD, the output is not specified. KiCad has no MIC2920A symbol; U1 uses
   `Regulator_Linear:SPX2920M3-3.3_SOT223`, the pin-compatible SPX2920, with the MIC2920A
   as its value.
 - JP1 is the solder jumper of the modes above: pad 1 VDD (top), 2 VRAIL (centre),
@@ -44,8 +45,8 @@ J2, each of its pins k meets J2's pin 6 - k, the same signal.
 | J3 pin | Net |
 |---|---|
 | 1 | GND |
-| 2 | none (beside pin 1, in the GND rail) |
-| 3 | none (beside pin 4, in the rail VRAIL feeds) |
+| 2 | none (beside pin 4, in the rail VRAIL feeds) |
+| 3 | none (beside pin 1, in the GND rail) |
 | 4 | VRAIL |
 
 The receptacle is a Micro-AB, Amphenol 10104111-0001LF, the part named on the upstream
@@ -53,7 +54,10 @@ board: five contacts at 0.65 mm, pin 1 VBUS, 2 D-, 3 D+, 4 ID, 5 GND, and four S
 pads. The land is KiCad's `Connector_USB:USB_Micro-B_Amphenol_10104110_Horizontal`, drawn
 for Amphenol's Micro-B of the same family; its contacts sit exactly on the upstream
 board's, its shell pads within 0.25 mm. I have not checked it against Amphenol's
-10104111 drawing. The shell pads are tied to GND; upstream left them unconnected.
+10104111 drawing. The shell pads are tied to GND; upstream left them unconnected. The
+board edge is 0.52 mm in front of the 10104110 footprint's PCB-edge line, so its outline
+overhangs the edge by 0.78 mm instead of the footprint's 1.30 mm; the 10104111 drawing
+would say where its front should sit.
 
 The zeners are Vishay TZMC3V6 (MiniMELF), from Vishay's TZM datasheet (doc. 84122,
 rev. 1.8), which lists the TZMC (5 %) and TZMB (2 %) series.

@@ -18,7 +18,8 @@
 	(constraint courtyard_clearance (min 0mm)))
 
 # On the back, C1 and C2 sit between the regulator and J3: their bodies keep 2.50 mm from
-# U1's and 0.13 mm from J3's plastic.
+# U1's and 0.13 mm from J3's plastic. Their lands come within 0.094 mm of U1's, each on
+# the same net (VBUS, GND, VDD) as the U1 land beside it.
 (rule "C1 and C2 between U1 and J3"
 	(severity ignore)
 	(condition "(A.Reference == 'U1' && B.Reference == 'C1') || (A.Reference == 'C1' && B.Reference == 'U1') || (A.Reference == 'U1' && B.Reference == 'C2') || (A.Reference == 'C2' && B.Reference == 'U1') || (A.Reference == 'J3' && B.Reference == 'C1') || (A.Reference == 'C1' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'C2') || (A.Reference == 'C2' && B.Reference == 'J3')")
