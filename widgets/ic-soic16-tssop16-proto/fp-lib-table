@@ -1,4 +1,7 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "SOIC_TSSOP-16 proto")(type "KiCad")(uri "$(KIPRJMOD)/ic-soic16-tssop16-proto.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "KMLib_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_Connectors.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "KMLib_IC_SMD")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_IC_SMD.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "KMLib_Proto")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_Proto.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "Package_SO")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Package_SO.pretty")(options "")(descr "KiCad's own library"))
 )

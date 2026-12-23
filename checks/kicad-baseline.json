@@ -153,35 +153,27 @@
   },
   "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {},
   "widgets/ic-soic16-tssop16-adapter/ic-soic16-tssop16-adapter.kicad_pcb:drc": {
-   "unconnected": 0,
-   "warning:isolated_copper": 24,
-   "warning:silk_edge_clearance": 56
+   "unconnected": 0
   },
+  "widgets/ic-soic16-tssop16-adapter/ic-soic16-tssop16-adapter.kicad_sch:erc": {},
   "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_pcb:drc": {
-   "error:starved_thermal": 4,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 86,
-   "warning:silk_over_copper": 21,
-   "warning:silk_overlap": 34
+   "warning:silk_over_copper": 17
   },
+  "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_sch:erc": {},
   "widgets/ic-soic16-tssop16-proto/ic-soic16-tssop16-proto.kicad_pcb:drc": {
-   "unconnected": 0,
-   "warning:silk_edge_clearance": 56,
-   "warning:silk_overlap": 1
+   "unconnected": 0
   },
+  "widgets/ic-soic16-tssop16-proto/ic-soic16-tssop16-proto.kicad_sch:erc": {},
   "widgets/ic-soic20-tssop20-adapter/ic-soic20-tssop20-adapter.kicad_pcb:drc": {
-   "unconnected": 0,
-   "warning:isolated_copper": 32,
-   "warning:silk_edge_clearance": 68,
-   "warning:silk_overlap": 4
+   "unconnected": 0
   },
+  "widgets/ic-soic20-tssop20-adapter/ic-soic20-tssop20-adapter.kicad_sch:erc": {},
   "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:isolated_copper": 22,
-   "warning:silk_edge_clearance": 68,
-   "warning:silk_over_copper": 22,
-   "warning:silk_overlap": 10
+   "warning:silk_over_copper": 12
   },
+  "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_sch:erc": {},
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
    "unconnected": 0
   },
