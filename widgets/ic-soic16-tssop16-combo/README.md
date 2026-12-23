@@ -25,7 +25,7 @@ Around and under the chip, 97 1.0 mm square SMD pads (KiCad-Master-Lib's `Pad_SM
 - H1 and H3, the 2x5 block at the top (upstream's `AVR_ICSP`), take N$1-N$5 and N$6-N$10; each hole has a track to one back pad.
 - H2, the row at the bottom, carries VDD, D-, D+, ID and GND, each to a pad on both faces.
 - RAIL1 and RAIL2 are two columns of pads between the SOIC's rows (5 front, 3 back each), joined through a via each.
-- GND is H2 pin 5, its two pads and the ground pours on both faces, which take the unused copper. It reaches no SOIC pin: wire it to the chip's ground pin.
+- The board has no ground pour. GND is H2 pin 5 and its two pads, joined by a track on each face.
 
 Four of the IC's pins (1, 2, 15 and 16) reach the TSSOP through vias between the SOIC's rows. The rails and those vias sit 1.27 mm either side of the centre, which is why the SOIC land starts 2.0 mm out: KiCad's narrow SOIC-16 land starts at 1.5 mm and would cover them. The holes H1-H3 are not breadboard pins: in a breadboard they would share strips with J1 and J2's end pins. The grid leaves out the back pad beside TSSOP pin 1, which would cover the land's pin-1 mark.
 
