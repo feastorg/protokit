@@ -16,10 +16,10 @@ from pkidl.footprint import Placement, place
 KMLIB = Path(__file__).resolve().parents[2] / "lib" / "KiCad-Master-Lib" / "kmlib-local" / "footprints"
 EDGE_PAD = ("KMLib_Proto:Oblong_EdgePad_SMD_3.0x1.5mm",
             KMLIB / "KMLib_Proto.pretty" / "Oblong_EdgePad_SMD_3.0x1.5mm.kicad_mod")
-# KiCad's MountingHole_2.2mm_M2, with its reference hidden. Its library is protokit's
-# own: under KiCad's name, DRC would compare it with KiCad's footprint and report the
-# hidden reference as a difference.
-HOLE = ("protokit:MountingHole_2.2mm_M2", """\
+# KiCad's MountingHole_2.2mm_M2, with its reference hidden, under KiCad's name so that DRC
+# compares it with KiCad's footprint. The comparison skips text, so the hidden reference
+# is no difference.
+HOLE = ("MountingHole:MountingHole_2.2mm_M2", """\
 (footprint "MountingHole_2.2mm_M2" (layer "F.Cu")
   (descr "Mounting Hole 2.2mm, no annular, M2")
   (tags "mounting hole 2.2mm no annular m2")
