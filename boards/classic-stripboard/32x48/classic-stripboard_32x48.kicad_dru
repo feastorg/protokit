@@ -14,3 +14,17 @@
 	(severity ignore)
 	(condition "(A.Type == 'Track' && A.Width == 0.75mm && A.Soldermask) || (A.Type == 'Via' && A.Diameter == 1.524mm && A.Hole == 0.9144mm)")
 	(constraint bridged_mask))
+
+# Every hole is a via joined to its strip on F.Cu only: the back has the plated ring and
+# nothing else, as a stripboard's holes do. DRC reports a via connected on one layer as
+# `via_dangling`, so it reported all 1536, and stopped listing them at its limit of 199
+# a type. KiCad 10 looks up `via_dangling` for each via on its own
+# (drc_test_provider_connectivity.cpp) and skips a via whose rule says ignore, so this
+# rule names the hole vias by size; a via of any other size joined on one layer still
+# fails. KiCad does not report a no-net via that touches nothing at all
+# (connectivity_data.cpp), with or without this rule, so
+# tests/test_classic_stripboard.py holds every hole via to a strip.
+(rule "Stripboard holes join their strip on the front only"
+	(severity ignore)
+	(condition "A.Type == 'Via' && A.Diameter == 1.524mm && A.Hole == 0.9144mm")
+	(constraint via_dangling))

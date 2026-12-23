@@ -21,7 +21,10 @@ two strips: it passes DRC and the test, and touching no-net copper raises no
 clearance error either.
 
 Every via joins only its F.Cu strip, which is how a stripboard is built, so
-DRC also reports each as `via_dangling`, again more than it lists.
+DRC would report each of the 1536 as `via_dangling`. The rule file ignores
+`via_dangling` for the 1.524 mm hole vias; a via of another size joined on one
+layer still fails. KiCad never reports a no-net via that touches nothing, so
+`tests/test_classic_stripboard.py` holds every hole via to a strip.
 
 The OSHW logo on the back copper is a footprint only this board has
 (`protokit:OSHW_Logo_6mm_BackCopper`), so KiCad reports its library as
