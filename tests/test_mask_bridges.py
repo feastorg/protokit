@@ -9,7 +9,9 @@ two apart, so this test finds every pair KiCad 10 would check for a bridge, as
 drc_test_provider_solder_mask.cpp does (mask opening to mask opening within the web plus
 both openings' expansion; copper to an opening within the opening's expansion), and
 holds each such pair to touching copper, apart from the fine-pitch lands and the short
-track ends a board lists."""
+track ends a board lists. Nothing guards new copper that touches named copper (an
+open-mask track joining two strips, a track under mask joining two bus pads): it passes
+DRC and this test, and touching no-net copper raises no clearance error either."""
 
 import math
 import unittest

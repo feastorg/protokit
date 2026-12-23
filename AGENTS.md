@@ -122,7 +122,8 @@ board stores.
   its `.kicad_pro`, as protoplus's node pads are (#48). The rule is `(severity ignore)`
   and scoped to pairs between pads of that footprint
   (`A.memberOfFootprint('<lib>:<name>') && B.memberOfFootprint(...)`), never to a type
-  board-wide, so every other item keeps the board's rules; it lists each constraint the
+  board-wide (except `bridged_mask`, which cannot be scoped to pairs: see below), so
+  every other item keeps the board's rules; it lists each constraint the
   pairs trip, since KiCad reports a pair silenced under one constraint under the next
   it fails (until KiCad-Master-Lib numbered protoplus's tabs, the tabs over their holes'
   rings that KiCad reported as `clearance` moved to `hole_clearance`).
@@ -146,7 +147,7 @@ board stores.
   every drawn joint shares a mask opening between two no-net items, are ignored by a
   rule naming the items those joints use (the tracks under mask and the pads of each
   footprint a track joins; the stripboard's strips and holes by width and size), so a
-  bridge to any other item still fails. `tests/test_mask_bridges.py` holds what such a
+  bridge to an item outside those sets still fails. `tests/test_mask_bridges.py` holds what such a
   rule hides: every pair KiCad would check for a bridge is copper that touches, apart
   from the fine-pitch lands and the short track ends it lists (#86).
 - A `.kicad_dru` rule stands in for a `.kicad_pro` exclusion only where the marker's key
