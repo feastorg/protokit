@@ -16,7 +16,7 @@ the import into KiCad did not keep.
 Checked against Microchip ATmega48A/PA/88A/PA/168A/PA/328/P datasheet DS40002061B (28-pin
 SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
 
-| J2 (BB) pin | Net | J1 ISP pin | ATmega328P DIP pin beside it | ATtiny25/45/85 pin beside it |
+| J2 (BB) pin, or J5 | Net | J1 ISP pin | ATmega328P DIP pin beside it | ATtiny25/45/85 pin beside it |
 |---|---|---|---|---|
 | 1 (square pad) | AUX2 | | 15 (PB1) | |
 | 2 | AUX1 | | 16 (PB2) | |
@@ -26,6 +26,7 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
 | 6 | VCC | 2 | 20 (AVCC) | 8 (VCC) |
 | 7 | not connected | | 21 (AREF) | |
 | 8 | GND | 6 | 22 (GND) | |
+| J5 | RST | 5 | wire to pin 1 (RESET) | wire to pin 1 (RESET) |
 
 - J1 is the Atmel 6-pin ISP header: 1 MISO, 2 VCC, 3 SCK, 4 MOSI, 5 RESET, 6 GND.
 - J3 (AUX, 1x2) carries AUX1 and AUX2 beside J1 pins 5 and 6, making a 2x4 header with
@@ -34,22 +35,27 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
   corners of its 2x4, so it may not plug straight on.
 - RESET is the ATmega's pin 1, across the chip from J2, so no J2 pin can reach it. J2
   pin 7 lands in pin 21's row (AREF) and connects to nothing on the board, so it only
-  holds the board. RST is on J5, a single pin beside J2's pin 7, fitted pointing up like
-  J1 and 2.54 mm clear of J1's body, so the programmer's plug leaves it free: take a
-  jumper wire from J5 to the ATmega's pin 1.
+  holds the board. RST is on J5, a single pin beside J4 at the top of the board: take a
+  jumper wire from J5 to the ATmega's pin 1. A jumper's 2.54 mm housing on J5 ends
+  2.44 mm before the space a 2x3 IDC plug on J1 can take (KiCad's
+  `IDC-Header_2x03_P2.54mm_Vertical` shroud cavity, 12.9 x 6.5 mm, reaching 3.91 mm
+  past J1's outer pin centre).
 - On an ATtiny, J2 pins 3–6 meet pins 5–8, and J2 pins 7 and 8 land in the empty rows
   past the chip. Take a wire from J5 to pin 1 (RESET) and one from J2 pin 8's row to
   pin 4 (GND).
-- J4 (PWR, 2x2) plugs into a breadboard's power rails: pin 1 is GND, pin 4 VCC (the `+`
+- J4 (PWR, 2x2) plugs into the power rails of a breadboard whose rails lie 7.62 and
+  10.16 mm from J2's column: pin 1 is GND (outer rail), pin 4 VCC (inner rail, the `+`
   mark); pins 2 and 3 only hold the board and connect to nothing.
+- J2 and J4 are fitted from the back, their plastic under the board, pins down into the
+  breadboard. J1, J3 and J5 are fitted from the front, pointing up.
 
 ## breadboard check
 
 J2's eight pins lie in one column, so each lands in its own 5-hole strip, and beside an
 ATmega328P each meets the pin the table gives: MOSI, MISO, SCK, VCC and GND meet pins
-17–20 and 22, and pin 7, in AREF's row, connects to nothing. J4's two columns, 7.62 and
-10.16 mm from J2's, are the two power rails' (GND outer, VCC inner). J1, J3 and J5 point
-up and plug into nothing.
+17–20 and 22, and pin 7, in AREF's row, connects to nothing. J4's two columns land on
+the rails of a breadboard whose rails lie 7.62 and 10.16 mm from J2's column. J1, J3 and
+J5 point up and plug into nothing.
 
 ## parts dump
 

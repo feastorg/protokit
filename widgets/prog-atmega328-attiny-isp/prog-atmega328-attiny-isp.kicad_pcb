@@ -1779,7 +1779,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "443514e8-5a1d-42d3-8d61-c1dbb01d6e38")
-		(at 145.9611 98.6536)
+		(at 148.5011 96.1136)
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "J5"
@@ -2682,11 +2682,19 @@
 	)
 	(segment
 		(start 149.7711 102.4636)
-		(end 145.9611 98.6536)
+		(end 149.7711 97.3836)
 		(width 0.4064)
 		(layer "B.Cu")
 		(net "/RST")
 		(uuid "cb5855b2-0f6c-4ac8-82ca-ddaf05e53863")
+	)
+	(segment
+		(start 149.7711 97.3836)
+		(end 148.5011 96.1136)
+		(width 0.4064)
+		(layer "B.Cu")
+		(net "/RST")
+		(uuid "5d3c8a2e-4b8f-4f0e-9c61-2a7e0b1f9d47")
 	)
 	(segment
 		(start 149.7711 107.5436)
@@ -2765,6 +2773,24 @@
 		(filling no)
 		(net "GND")
 		(uuid "9e82bac5-f333-43af-ac14-0b207af084fd")
+	)
+	(via
+		(at 144.6911 99.9236)
+		(size 0.9048)
+		(drill 0.6)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "abac38f6-a145-47c4-b243-4496d91f49d4")
 	)
 	(via
 		(at 148.5011 98.6536)
