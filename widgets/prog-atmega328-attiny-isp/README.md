@@ -2,7 +2,7 @@
 
 ## info
 
-Simple ISP breakout. Order of pins corresponds to ATmega328 DIP so breakout can be plugged in next to it. Jumper wire required for RST. Also fits ATtiny45/85 with additional jumper for GND.
+Simple ISP breakout. Order of pins corresponds to ATmega328 DIP so breakout can be plugged in next to it. Jumper wire required for RST, from J5. Also fits ATtiny45/85 with additional jumper for GND.
 
 Has two additional pins to ISP & breadboard headers to allow this board to be used as breakout for e.g. ESP-01's.
 
@@ -24,7 +24,7 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
 | 4 | MISO | 1 | 18 (PB4 / MISO) | 6 (PB1 / MISO) |
 | 5 | SCK | 3 | 19 (PB5 / SCK) | 7 (PB2 / SCK) |
 | 6 | VCC | 2 | 20 (AVCC) | 8 (VCC) |
-| 7 | RST | 5 | 21 (AREF) | |
+| 7 | not connected | | 21 (AREF) | |
 | 8 | GND | 6 | 22 (GND) | |
 
 - J1 is the Atmel 6-pin ISP header: 1 MISO, 2 VCC, 3 SCK, 4 MOSI, 5 RESET, 6 GND.
@@ -32,16 +32,25 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
   J1, as upstream drew it for an ESP-01; J2 pins 2 and 1 bring them to the breadboard. I
   have not checked an ESP-01's pinout against it: an ESP-01 has VCC and GND on diagonal
   corners of its 2x4, so it may not plug straight on.
-- J2 pin 7 (RST) lands in pin 21's row, AREF, not RESET (pin 1). J2 is one straight
-  1x08 header, so plugged in as drawn it joins AREF to RESET, and with the internal 1.1 V
-  reference selected AREF would hold the chip in reset. Fit J2 without its pin 7 (or cut
-  that pin off) and take RST to the ATmega's pin 1 with a wire from J2's pad 7 (J1 is
-  under the programmer's plug). The board is kept as upstream drew it; the defect is
-  tracked in #72.
-- On an ATtiny, J2 pins 3–6 meet pins 5–8; RST and GND need wires to pins 1 and 4.
+- RESET is the ATmega's pin 1, across the chip from J2, so no J2 pin can reach it. J2
+  pin 7 lands in pin 21's row (AREF) and connects to nothing on the board, so it only
+  holds the board. RST is on J5, a single pin beside J2's pin 7, fitted pointing up like
+  J1 and 2.54 mm clear of J1's body, so the programmer's plug leaves it free: take a
+  jumper wire from J5 to the ATmega's pin 1.
+- On an ATtiny, J2 pins 3–6 meet pins 5–8, and J2 pins 7 and 8 land in the empty rows
+  past the chip. Take a wire from J5 to pin 1 (RESET) and one from J2 pin 8's row to
+  pin 4 (GND).
 - J4 (PWR, 2x2) plugs into a breadboard's power rails: pin 1 is GND, pin 4 VCC (the `+`
   mark); pins 2 and 3 only hold the board and connect to nothing.
 
+## breadboard check
+
+J2's eight pins lie in one column, so each lands in its own 5-hole strip, and beside an
+ATmega328P each meets the pin the table gives: MOSI, MISO, SCK, VCC and GND meet pins
+17–20 and 22, and pin 7, in AREF's row, connects to nothing. J4's two columns, 7.62 and
+10.16 mm from J2's, are the two power rails' (GND outer, VCC inner). J1, J3 and J5 point
+up and plug into nothing.
+
 ## parts dump
 
-- J1: 2x03 2.54 mm pin header; J2: 1x08 2.54 mm pin header; J3: 1x02 2.54 mm pin header; J4: 2x02 2.54 mm pin header
+- J1: 2x03 2.54 mm pin header; J2: 1x08 2.54 mm pin header; J3: 1x02 2.54 mm pin header; J4: 2x02 2.54 mm pin header; J5: 1x01 2.54 mm pin header
