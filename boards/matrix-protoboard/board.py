@@ -40,7 +40,7 @@ PADS = {  # hole, pad between two holes, pad at the centre of four
                   kml("KMLib_Proto", "Matrix_CenterPad_Spiked_OneSide")),
 }
 # KiCad's MountingHole_2.2mm_M2, with its reference hidden, as on the classic boards.
-HOLE = ("protokit:MountingHole_2.2mm_M2", """\
+HOLE = ("MountingHole:MountingHole_2.2mm_M2", """\
 (footprint "MountingHole_2.2mm_M2" (layer "F.Cu")
   (descr "Mounting Hole 2.2mm, no annular, M2")
   (tags "mounting hole 2.2mm no annular m2")
