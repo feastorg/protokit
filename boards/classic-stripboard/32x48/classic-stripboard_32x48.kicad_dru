@@ -1,0 +1,16 @@
+(version 1)
+
+# The strips are 0.75 mm F.Cu tracks drawn with their own mask opening (bare copper),
+# and every hole is an untented 1.524 mm via on a strip. The board has no netlist, so
+# KiCad reads each track and each via as its own net and reports every via in its
+# strip's opening, and every two tracks of one strip, as a solder mask bridge. That is
+# how a stripboard is built: the copper the opening exposes is one strip.
+# KiCad 10 evaluates `bridged_mask` for each item of a pair on its own (B is absent)
+# and ignores the bridge only when both items match, so a bridge to anything else (a
+# pad, a track under mask or of another width, a via of another size) still fails.
+# tests/test_mask_bridges.py holds what the rule hides: every strip or via in another's
+# opening touches it.
+(rule "Stripboard strips and holes"
+	(severity ignore)
+	(condition "(A.Type == 'Track' && A.Width == 0.75mm && A.Soldermask) || (A.Type == 'Via' && A.Diameter == 1.524mm && A.Hole == 0.9144mm)")
+	(constraint bridged_mask))

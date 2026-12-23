@@ -9,8 +9,13 @@ on no net, and KiCad's DRC treats any two such items as different nets. Where
 a track and a pad share a solder mask opening, DRC reports a
 `solder_mask_bridge`: a track leaving a pad inside the pad's own opening, a
 track ending at a pad's edge, and the bus strips that run through a row of
-pads. Those joins are drawn on purpose. There are more of these than the 199
-KiCad lists. The mask is left as drawn.
+pads. Those joins are drawn on purpose. The mask is left as drawn.
+`project-board-olimex-smt.kicad_dru` ignores these bridges between the tracks
+and the pads of the footprints they join, and `tests/test_mask_bridges.py`
+holds what DRC then no longer sees: every track inside a pad's opening touches
+the pad. A bridge to any other item still fails DRC. Thirteen track ends stop
+0.013 to 0.050 mm short of their pad, inside its opening (at the TQFP, LQFP,
+SD socket and SOT-89 sites); the test lists them, and they are left as drawn.
 
 ## Acknowledgement
 
