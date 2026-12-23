@@ -158,7 +158,7 @@
   "widgets/ic-soic16-tssop16-adapter/ic-soic16-tssop16-adapter.kicad_sch:erc": {},
   "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:silk_over_copper": 18
+   "warning:silk_over_copper": 17
   },
   "widgets/ic-soic16-tssop16-combo/ic-soic16-tssop16-combo.kicad_sch:erc": {},
   "widgets/ic-soic16-tssop16-proto/ic-soic16-tssop16-proto.kicad_pcb:drc": {
@@ -171,7 +171,7 @@
   "widgets/ic-soic20-tssop20-adapter/ic-soic20-tssop20-adapter.kicad_sch:erc": {},
   "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:silk_over_copper": 13
+   "warning:silk_over_copper": 12
   },
   "widgets/ic-soic20-tssop20-proto/ic-soic20-tssop20-proto.kicad_sch:erc": {},
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_pcb:drc": {
