@@ -8,8 +8,9 @@ already joins is no defect; one between items it keeps apart is. DRC no longer t
 two apart, so this test finds every pair KiCad 10 would check for a bridge, as
 drc_test_provider_solder_mask.cpp does (mask opening to mask opening within the web plus
 both openings' expansion; copper to an opening within the opening's expansion), and
-holds each such pair to touching copper, apart from the fine-pitch lands and the short
-track ends a board lists. Nothing guards new copper that touches named copper (an
+holds each such pair to copper that touches, directly or through a track that touches
+both (a track that turns into a pad: the segment before the turn ends just short of the
+pad), apart from the fine-pitch lands a board lists. Nothing guards new copper that touches named copper (an
 open-mask track joining two strips, a track under mask joining two bus pads): it passes
 DRC and this test, and touching no-net copper raises no clearance error either."""
 
@@ -23,35 +24,16 @@ from pkidl.sexpr import find, find_all, parse
 
 BOARDS = Path(__file__).resolve().parent.parent / "boards"
 # Per board: the fine-pitch lands whose neighbouring pads leave less than the mask web
-# (pairs, by library id), and the track ends drawn short of the pad they run to, inside
-# its opening (0.013-0.050 mm of copper gap, in the boards since their import). The
-# short ends are listed so a new one fails; closing them moves copper, which #86 does
-# not.
+# (pairs, by library id).
 CASES = {
-    "classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb": ({}, set()),
+    "classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb": {},
     # The TSSOP-20's and the Micro-B's neighbouring lands, 0.25 mm apart, leave less
     # than the board's 0.25 mm mask web: 18 and 4 pairs.
-    "project-board-altbier/project-board-altbier.kicad_pcb": ({
+    "project-board-altbier/project-board-altbier.kicad_pcb": {
         "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm": 18,
         "KMLib_Proto:Micro-B_TH_AnnularPad": 4,
-    }, {
-        "KMLib_Proto:Micro-B_TH_AnnularPad pad 6 (137.870, 126.640) / track (137.045, 129.310)",
-    }),
-    "project-board-olimex-smt/project-board-olimex-smt.kicad_pcb": ({}, {
-        "KMLib_Proto:LQFP_0.8mm_32-64 pad 17 (155.635, 61.053) / track (155.635, 56.426)",
-        "KMLib_Proto:LQFP_0.8mm_32-64 pad 18 (156.435, 61.053) / track (156.435, 56.413)",
-        "KMLib_Proto:LQFP_0.8mm_32-64 pad 33 (169.535, 59.753) / track (170.988, 59.753)",
-        "KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad pad 1 (113.737, 42.478) / track (113.737, 43.423)",
-        "KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad pad 5 (117.255, 45.264) / track (118.134, 43.344)",
-        "KMLib_Proto:SOT89-3_TH_AnnularPad pad 1 (207.355, 70.833) / track (210.083, 71.872)",
-        "KMLib_Proto:SOT89-3_TH_AnnularPad pad 1 (207.355, 80.993) / track (210.083, 82.032)",
-        "KMLib_Proto:SOT89-3_TH_AnnularPad pad 3 (207.355, 75.913) / track (210.083, 74.874)",
-        "KMLib_Proto:SOT89-3_TH_AnnularPad pad 3 (207.355, 86.073) / track (210.083, 85.034)",
-        "KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad pad 100 (146.395, 45.433) / track (145.658, 47.872)",
-        "KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad pad 2 (143.855, 51.783) / track (144.871, 51.783)",
-        "KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad pad 22 (143.855, 77.183) / track (145.887, 76.193)",
-        "KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad pad 22 (143.855, 77.183) / track (146.014, 76.040)",
-    }),
+    },
+    "project-board-olimex-smt/project-board-olimex-smt.kicad_pcb": {},
 }
 
 
@@ -188,8 +170,8 @@ def items(board):
 
 
 def bridges(path):
-    """Every pair KiCad would check for a bridge whose copper does not touch:
-    (library id or None, gap, the two items)."""
+    """Every pair KiCad would check for a bridge whose copper does not touch, directly or
+    through a track that touches both: (library id or None, gap, the two items)."""
     found = []
     all_items, web = items(parse(path.read_text()))
     reach = max(i.expansion for i in all_items) * 2 + web
@@ -220,10 +202,17 @@ def bridges(path):
                     else:
                         continue
                     d = gap(a.shape, b.shape)
-                    if 1e-6 < d < limit:
+                    if 1e-6 < d < limit and not joined(a, b, on):
                         lib = a.lib if a.fp is not None and a.fp == b.fp else None
                         found.append((lib, round(d, 4), a, b))
     return found
+
+
+def joined(a, b, on):
+    """Whether a track other than a and b touches both."""
+    return any(c is not a and c is not b and c.fp is None and len(c.shape[0]) == 2
+               and gap(c.shape, a.shape) <= 1e-6 and gap(c.shape, b.shape) <= 1e-6
+               for c in on)
 
 
 def where(it):
@@ -237,7 +226,7 @@ def where(it):
 
 class MaskBridgesTest(unittest.TestCase):
     def test_every_hidden_bridge_joins_copper_that_already_touches(self):
-        for rel, (lands, short) in CASES.items():
+        for rel, lands in CASES.items():
             with self.subTest(board=rel):
                 counts = defaultdict(int)
                 stray = set()
@@ -246,8 +235,7 @@ class MaskBridgesTest(unittest.TestCase):
                         counts[lib] += 1
                     else:
                         stray.add(" / ".join(sorted((where(a), where(b)), key=lambda s: s.startswith(("track", "via")))))
-                self.assertEqual(sorted(stray - short), [], "copper apart inside a mask opening")
-                self.assertEqual(sorted(short - stray), [], "a listed short track end has gone")
+                self.assertEqual(sorted(stray), [], "copper apart inside a mask opening")
                 self.assertEqual(dict(counts), lands)
 
 

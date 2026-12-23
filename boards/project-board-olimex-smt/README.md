@@ -13,12 +13,10 @@ pads. Those joins are drawn on purpose. The mask is left as drawn.
 `project-board-olimex-smt.kicad_dru` ignores these bridges between the tracks
 and the pads of the footprints they join, and `tests/test_mask_bridges.py`
 holds what DRC then no longer sees: every track inside a pad's opening touches
-the pad. A bridge to an item outside the named tracks and pads still fails DRC.
-Nothing guards new copper that touches named copper, such as a track under mask
-joining two bus pads of one footprint: it passes DRC and the test, and touching
-no-net copper raises no clearance error either. Thirteen track ends stop
-0.013 to 0.050 mm short of their pad, inside its opening (at the TQFP, LQFP,
-SD socket and SOT-89 sites); the test lists them, and they are left as drawn.
+the pad, or a track that does. A bridge to an item outside the named tracks and
+pads still fails DRC. Nothing guards new copper that touches named copper, such
+as a track under mask joining two bus pads of one footprint: it passes DRC and
+the test, and touching no-net copper raises no clearance error either.
 
 ## Acknowledgement
 

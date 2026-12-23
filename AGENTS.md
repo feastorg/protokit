@@ -148,8 +148,8 @@ board stores.
   rule naming the items those joints use (the tracks under mask and the pads of each
   footprint a track joins; the stripboard's strips and holes by width and size), so a
   bridge to an item outside those sets still fails. `tests/test_mask_bridges.py` holds what such a
-  rule hides: every pair KiCad would check for a bridge is copper that touches, apart
-  from the fine-pitch lands and the short track ends it lists (#86).
+  rule hides: every pair KiCad would check for a bridge is copper that touches, directly
+  or through a track touching both, apart from the fine-pitch lands it lists (#86, #90).
 - A `.kicad_dru` rule stands in for a `.kicad_pro` exclusion only where the marker's key
   cannot be derived by hand. kicad-cli's report gives a marker's items but not the
   marker's own position, which the key starts with. For a `courtyards_overlap` the
