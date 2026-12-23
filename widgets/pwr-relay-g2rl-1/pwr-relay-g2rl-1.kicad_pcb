@@ -1337,7 +1337,7 @@
 				)
 			)
 		)
-		(property "Value" "1N5819WS"
+		(property "Value" "1N4148WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "fb99f72a-eb22-5f5c-8456-7dc37d27c803")
@@ -1348,7 +1348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2204281430_Guangdong-Hottech-1N5819WS_C191023.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1361,12 +1361,36 @@
 				)
 			)
 		)
-		(property "Description" "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323"
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "718ec1aa-02af-5fff-bf78-260853143072")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9de75495-2258-5bae-a791-a076bd1e6f50")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77ba2839-e001-56a3-bdfb-207499c67d72")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1387,7 +1411,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9de75495-2258-5bae-a791-a076bd1e6f50")
+			(uuid "0e714a33-ca01-590d-a0df-42b8b55c9231")
 		)
 		(fp_line
 			(start -1.61 -0.85)
@@ -1397,7 +1421,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "77ba2839-e001-56a3-bdfb-207499c67d72")
+			(uuid "c5f0bd51-404c-514b-b7a3-bf521a212085")
 		)
 		(fp_line
 			(start -1.61 0.85)
@@ -1407,7 +1431,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "0e714a33-ca01-590d-a0df-42b8b55c9231")
+			(uuid "f8528793-fbb1-56cc-a229-267daa391c13")
 		)
 		(fp_line
 			(start -1.6 -0.95)
@@ -1417,7 +1441,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "c5f0bd51-404c-514b-b7a3-bf521a212085")
+			(uuid "64dc811f-e52a-54da-b3ba-79fd78b7faaa")
 		)
 		(fp_line
 			(start -1.6 -0.95)
@@ -1427,7 +1451,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "f8528793-fbb1-56cc-a229-267daa391c13")
+			(uuid "cb447701-a8e8-546c-a72f-65e7867e7d82")
 		)
 		(fp_line
 			(start -1.6 0.95)
@@ -1437,7 +1461,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "64dc811f-e52a-54da-b3ba-79fd78b7faaa")
+			(uuid "441d734d-f353-5437-82ab-51d6877d5f32")
 		)
 		(fp_line
 			(start 1.6 -0.95)
@@ -1447,7 +1471,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "cb447701-a8e8-546c-a72f-65e7867e7d82")
+			(uuid "b27b4b1b-5ed9-528b-a876-39d8fb1ee2f7")
 		)
 		(fp_line
 			(start -0.9 -0.7)
@@ -1457,7 +1481,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "441d734d-f353-5437-82ab-51d6877d5f32")
+			(uuid "5c7fb483-11fb-5f45-9e19-6f53db41ae98")
 		)
 		(fp_line
 			(start -0.9 0.7)
@@ -1467,7 +1491,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "b27b4b1b-5ed9-528b-a876-39d8fb1ee2f7")
+			(uuid "032c7f5b-9676-5483-9300-c3704ed8365a")
 		)
 		(fp_line
 			(start -0.3 -0.35)
@@ -1477,7 +1501,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5c7fb483-11fb-5f45-9e19-6f53db41ae98")
+			(uuid "5f424bfb-9a4d-5266-aed7-1b7e5b132a59")
 		)
 		(fp_line
 			(start -0.3 0)
@@ -1487,7 +1511,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "032c7f5b-9676-5483-9300-c3704ed8365a")
+			(uuid "be91aa89-be16-52d8-b454-c7dca27d632e")
 		)
 		(fp_line
 			(start -0.3 0)
@@ -1497,7 +1521,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5f424bfb-9a4d-5266-aed7-1b7e5b132a59")
+			(uuid "3cd9d1d3-d62c-566c-b53e-9d2a7f434c56")
 		)
 		(fp_line
 			(start 0.2 -0.35)
@@ -1507,7 +1531,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "be91aa89-be16-52d8-b454-c7dca27d632e")
+			(uuid "2d2bd1d0-2199-5a10-abc2-f181f490da41")
 		)
 		(fp_line
 			(start 0.2 0)
@@ -1517,7 +1541,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "3cd9d1d3-d62c-566c-b53e-9d2a7f434c56")
+			(uuid "e033e9ec-15d1-59f6-b2bd-9a637e00f4a9")
 		)
 		(fp_line
 			(start 0.2 0.35)
@@ -1527,7 +1551,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "2d2bd1d0-2199-5a10-abc2-f181f490da41")
+			(uuid "dbdd7829-bc82-520d-a2e0-865c3a25edbd")
 		)
 		(fp_line
 			(start 0.9 -0.7)
@@ -1537,7 +1561,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "e033e9ec-15d1-59f6-b2bd-9a637e00f4a9")
+			(uuid "9ed13a3c-551e-5021-9028-7fac2bd9fbae")
 		)
 		(fp_line
 			(start 0.9 0.7)
@@ -1547,12 +1571,12 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "dbdd7829-bc82-520d-a2e0-865c3a25edbd")
+			(uuid "6ee025ee-ccca-5a83-bbda-030d25ff6e7c")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 -1.85 90)
 			(layer "F.Fab")
-			(uuid "9ed13a3c-551e-5021-9028-7fac2bd9fbae")
+			(uuid "86ac1b15-f76f-5764-9cb9-4403b9db26ff")
 			(effects
 				(font
 					(size 1 1)
@@ -1566,7 +1590,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VCOIL")
-			(uuid "6ee025ee-ccca-5a83-bbda-030d25ff6e7c")
+			(uuid "23468896-38a8-5bb5-a7ee-e7f34221e5f3")
 		)
 		(pad "2" smd roundrect
 			(at 1.05 0 90)
@@ -1574,7 +1598,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/COIL")
-			(uuid "86ac1b15-f76f-5764-9cb9-4403b9db26ff")
+			(uuid "efaf9bf8-1ca3-50ee-afa7-0e22cfa884d2")
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"

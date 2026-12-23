@@ -55,9 +55,11 @@ rigid or 26 to 14 AWG, 7 mm stripped, 0.5 to 0.6 Nm.
 The board is drawn for the relay's 12 A. Each contact net runs as a copper pour on both
 layers, 4.0 mm wide on each layer between K1 and J2 at its narrowest (NO; NC 4.5 mm, COM
 6.5 mm, measured on KiCad's zone fill); by IPC-2221's formula for outer layers, two 4.0 mm
-conductors of 35 µm (1 oz) copper carry 12 A at about 13 °C rise. The pours join the
-through-hole pads through 1.5 mm thermal spokes, so the narrowest copper is where a pad
-meets its pour.
+conductors of 35 µm (1 oz) copper carry 12 A at about 13 °C rise. The six contact pads
+(K1 pins 11, 12 and 14, J2 pins 1 to 3) join their pours solid, an exception to the
+thermal reliefs the repository keeps on through-hole pads: spokes would narrow the 12 A
+path to their own width, at J2's NO pad two spokes of about 1.1 mm on each layer. A rule
+in `pwr-relay-g2rl-1.kicad_dru` makes the exception, for those six pads only.
 
 ## creepage and clearance
 
@@ -69,10 +71,23 @@ meets its pour.
   brings them closer.
 - **Between contacts**: the pours keep 2.5 mm apart; K1's NC and NO pads are 5.0 mm apart.
   At J2 the stock land leaves 2.48 mm between neighbouring pads (5.08 mm pitch, 2.6 mm
-  pads), the terminal block's own spacing.
+  pads), the terminal block's own spacing. A second rule holds the contact nets at least
+  2.4 mm from each other.
+- **Contact copper to the board edge**: 0.5 mm, the project's copper-to-edge minimum.
 
-This is a prototyping widget, not a certified mains assembly. Switching mains needs it
-off the breadboard, in an enclosure, with the wiring and fusing that the load requires.
+IEC 60664-1's table of creepage distances to avoid failure due to tracking (Table F.4 of
+the 2007 edition; Table F.5 of the third edition's committee draft 109/166/CD, from which
+these figures are read) asks, for 250 V r.m.s.: 2.5 mm at pollution degree 2 in material
+group III (1.25 mm in group I, 1.8 mm in group II), 4.0 mm at pollution degree 3 in group
+III, and 1.0 mm in its column for printed wiring material at pollution degree 2. The
+contact nets' spacing meets the 250 V figure for general material only at pollution
+degree 2 in material group III, and only at its limit: the pours are 2.5 mm apart, and
+J2's land, at 2.48 mm, falls 0.02 mm short of it and meets only the printed-wiring figure.
+It does not meet pollution degree 3.
+
+This is not a mains-rated assembly: no part of the board has been assessed against a
+safety standard. Switching mains needs it off the breadboard, in an enclosure, with the
+wiring and fusing that the load requires.
 
 ## breadboard
 
@@ -87,8 +102,8 @@ breadboard, switch only low voltage through J2.
 
 Each part, its requirement and the candidate it is drawn for:
 
-- **K1**: SPDT power relay, 5 VDC coil, 12 A contacts (the G2RL-1, chosen over the 16 A
-  G2RL-1-E, whose eight-pin land differs). Candidate: Omron G2RL-1 DC5
+- **K1**: SPDT power relay, 5 VDC coil, 12 A contacts (the G2RL-1; the 16 A G2RL-1-E has
+  a different, eight-pin land). Candidate: Omron G2RL-1 DC5
   ([datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf)).
 - **Q1**: N-MOSFET, SOT-23, drain-source rating above the 6.5 V coil maximum with margin,
   drain current well above the coil's 88 mA (80 mA + 10 %), RDS(on) specified at 2.5 V
@@ -97,10 +112,12 @@ Each part, its requirement and the candidate it is drawn for:
   5.7 A, RDS(on) 48 mΩ maximum at VGS 2.5 V, VGS(th) 0.65 to 1.45 V, VGS ±12 V. At the coil
   current it drops under 5 mV. KiCad's `Transistor_FET:AO3400A` and
   `Package_TO_SOT_SMD:SOT-23`: 1 gate, 2 source, 3 drain, as AOS numbers it.
-- **D1**: coil surge diode, reverse rating above the coil supply with margin, forward
-  current above the coil's 88 mA, SOD-323. Candidate: 1N5819WS Schottky, 40 V, 1 A average,
-  9 A surge (SLKOR 1N5819WS datasheet, Rev. 1, 18 September 2019). KiCad's
-  `Diode:1N5819WS` on `Diode_SMD:D_SOD-323`, pad 1 the cathode, on VCOIL. A plain diode
+- **D1**: coil surge diode, reverse rating above the 6.5 V coil maximum with margin,
+  forward rating above the coil's 88 mA, which it carries only while the coil current
+  decays at turn-off, SOD-323. Candidate: 1N4148WS
+  ([Vishay datasheet](https://www.vishay.com/docs/85751/1n4148ws.pdf), document 85751,
+  Rev. 2.3, 6 July 2017): 75 V, 150 mA average, 350 mA surge for under 1 s. KiCad's
+  `Diode:1N4148WS` on `Diode_SMD:D_SOD-323`, pad 1 the cathode, on VCOIL. A plain diode
   across the coil lengthens the relay's release time.
 - **R1** 1 kΩ and **R2** 100 kΩ, 0603.
 - **J2**: three-way screw terminal, at least 12 A and 250 V, 5.0 or 5.08 mm pitch. Candidate:

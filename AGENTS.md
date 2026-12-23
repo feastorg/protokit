@@ -179,8 +179,8 @@ the mask opens. A missing gerber or drill file, an outline that draws nothing, o
 boards with the same file name stops the build. Pushing a CalVer tag on a commit of
 main publishes that commit's artifact, the zips as the release's assets and
 MANIFEST.txt as its notes (`release.yml`); it never rebuilds. Running `release.yml` by
-hand is a dry run. An item with `release: false` in its `item.yaml` is left out; no
-item has it today. `unreleased: [<folder>, ...]` leaves out a
+hand is a dry run. An item with `release: false` in its `item.yaml` is left out.
+`unreleased: [<folder>, ...]` leaves out a
 released item's folders: the matrix protoboard's unit cell.
 
 A tag is `YEAR.MONTH.PATCH` with no leading zeros. PATCH counts the month's releases
