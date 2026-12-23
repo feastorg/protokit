@@ -21,7 +21,7 @@ two strips: it passes DRC and the test, and touching no-net copper raises no
 clearance error either.
 
 Every via joins only its F.Cu strip, which is how a stripboard is built, so
-DRC also reports each of the 1536 as `via_dangling`. The rule file ignores
+DRC would report each of the 1536 as `via_dangling`. The rule file ignores
 `via_dangling` for the 1.524 mm hole vias; a via of another size joined on one
 layer still fails. KiCad never reports a no-net via that touches nothing, so
 `tests/test_classic_stripboard.py` holds every hole via to a strip.

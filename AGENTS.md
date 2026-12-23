@@ -123,8 +123,10 @@ board stores.
   and scoped to pairs between pads of that footprint
   (`A.memberOfFootprint('<lib>:<name>') && B.memberOfFootprint(...)`), never to a type
   board-wide (except `bridged_mask`, which cannot be scoped to pairs: see below), so
-  every other item keeps the board's rules; it lists each constraint the
-  pairs trip, since KiCad reports a pair silenced under one constraint under the next
+  every other item keeps the board's rules. `via_dangling` has no `B` either, so
+  classic-stripboard's rule names its hole vias by size and drill, and
+  `tests/test_classic_stripboard.py` holds what it hides (#92). A pair rule lists each
+  constraint the pairs trip, since KiCad reports a pair silenced under one constraint under the next
   it fails (until KiCad-Master-Lib numbered protoplus's tabs, the tabs over their holes'
   rings that KiCad reported as `clearance` moved to `hole_clearance`).
   Every value carries its unit (`0.2mm`): KiCad 10 drops a bare number without a word.
