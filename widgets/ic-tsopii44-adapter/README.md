@@ -5,15 +5,17 @@
 Based on @stefan-lochbrunner 's https://github.com/stefan-lochbrunner/breadboard-widgets
 
 Breakout for a 400 mil TSOP-II-44 parallel memory with a x16 bus, such as the Infineon
-(formerly Cypress) FM22L16 F-RAM, to two 2x11 2.54 mm headers, one each side. Every IC pin
-has its own header pin. Two 0603 capacitors on the back decouple the two VDD/VSS pairs
-(pins 11/12 and 33/34).
+(formerly Cypress) FM22L16 F-RAM, to two 1x22 2.54 mm headers, one each side, in the
+order of a DIP-44: J1 pin n is U1 pin n, and J2 pin n is U1 pin 22 + n. Two 0603
+capacitors on the back decouple the two VDD/VSS pairs (pins 11/12 and 33/34).
 
-The adapter does not plug into a solderless breadboard. Each side has two header columns
-2.54 mm apart (J1 at x 137.071 and 139.611 mm, J2 at 157.391 and 159.931 mm), so on a
-breadboard both columns of a side land in one 5-hole strip and short neighbouring
-signals: A0 to GND, A2 to VDD and so on down each side. Connect it with jumper wires, a
-2x11 socket or a ribbon cable.
+The board is 21.0 x 56.8 mm. J1 and J2 are on the back, their plastic under the board,
+in two rows 17.78 mm (0.7 in) apart, each pad 0.76 mm or more from the board edge. On a
+solderless breadboard the rows straddle the centre channel, J1 in column c and J2 in
+column h, so each of the 44 pins has its own 5-hole strip and columns a-b and i-j stay
+free for wires. Every signal runs from its IC pad to a via under the IC and on the back
+to its header pin; the front carries the IC, VDD between pins 11 and 33, and each header
+pin's net printed beside it.
 
 The nets are named for the FM22L16 (datasheet 001-86188 Rev. *H, Figure 1), and every
 one matches its pin there. The silkscreen's `~RD` and `~WR` are the datasheet's `~OE` and
@@ -33,43 +35,36 @@ bus pins, but differ from the FM22L16 in pins 18-23 and 28 as well as in names:
 
 ## pinout
 
-Rows run from the top of the board, the side with J1's square pin 1. Each header's odd
-pins are its outer column, its even pins the inner column next to the IC.
+Rows run from the top of the board, the end with J1's square pin 1; J2's square pin 1 is
+at the bottom, so its pins count up the right-hand side as a DIP's do.
 
-J1, left:
-
-| Row | J1 pin (outer) | Net | U1 pin | J1 pin (inner) | Net | U1 pin |
+| Row | J1 pin | Net | U1 pin | J2 pin | Net | U1 pin |
 |---|---|---|---|---|---|---|
-| 1 | 1 | A0 | 5 | 2 | GND | 12, 34 |
-| 2 | 3 | A1 | 4 | 4 | GND | 12, 34 |
-| 3 | 5 | A2 | 3 | 6 | VDD | 11, 33 |
-| 4 | 7 | A3 | 2 | 8 | VDD | 11, 33 |
-| 5 | 9 | A4 | 1 | 10 | A17 | 18 |
-| 6 | 11 | A5 | 44 | 12 | A16 | 19 |
-| 7 | 13 | A6 | 43 | 14 | A15 | 20 |
-| 8 | 15 | A7 | 42 | 16 | A14 | 21 |
-| 9 | 17 | A8 | 27 | 18 | A13 | 22 |
-| 10 | 19 | A9 | 26 | 20 | A12 | 23 |
-| 11 | 21 | A10 | 25 | 22 | A11 | 24 |
-
-J2, right (its square pin 1 is at the bottom):
-
-| Row | J2 pin (inner) | Net | U1 pin | J2 pin (outer) | Net | U1 pin |
-|---|---|---|---|---|---|---|
-| 1 | 22 | ~CE | 6 | 21 | D0 | 7 |
-| 2 | 20 | ~RD (~OE) | 41 | 19 | D1 | 8 |
-| 3 | 18 | ~UB | 40 | 17 | D2 | 9 |
-| 4 | 16 | ~LB | 39 | 15 | D3 | 10 |
-| 5 | 14 | ~WR (~WE) | 17 | 13 | D4 | 13 |
-| 6 | 12 | ~ZZ | 28 | 11 | D5 | 14 |
-| 7 | 10 | D15 | 38 | 9 | D6 | 15 |
-| 8 | 8 | D14 | 37 | 7 | D7 | 16 |
-| 9 | 6 | D13 | 36 | 5 | D8 | 29 |
-| 10 | 4 | D12 | 35 | 3 | D9 | 30 |
-| 11 | 2 | D11 | 32 | 1 | D10 | 31 |
+| 1 | 1 | A4 | 1 | 22 | A5 | 44 |
+| 2 | 2 | A3 | 2 | 21 | A6 | 43 |
+| 3 | 3 | A2 | 3 | 20 | A7 | 42 |
+| 4 | 4 | A1 | 4 | 19 | ~RD (~OE) | 41 |
+| 5 | 5 | A0 | 5 | 18 | ~UB | 40 |
+| 6 | 6 | ~CE | 6 | 17 | ~LB | 39 |
+| 7 | 7 | D0 | 7 | 16 | D15 | 38 |
+| 8 | 8 | D1 | 8 | 15 | D14 | 37 |
+| 9 | 9 | D2 | 9 | 14 | D13 | 36 |
+| 10 | 10 | D3 | 10 | 13 | D12 | 35 |
+| 11 | 11 | VDD | 11 | 12 | GND | 34 |
+| 12 | 12 | GND | 12 | 11 | VDD | 33 |
+| 13 | 13 | D4 | 13 | 10 | D11 | 32 |
+| 14 | 14 | D5 | 14 | 9 | D10 | 31 |
+| 15 | 15 | D6 | 15 | 8 | D9 | 30 |
+| 16 | 16 | D7 | 16 | 7 | D8 | 29 |
+| 17 | 17 | ~WR (~WE) | 17 | 6 | ~ZZ | 28 |
+| 18 | 18 | A17 | 18 | 5 | A8 | 27 |
+| 19 | 19 | A16 | 19 | 4 | A9 | 26 |
+| 20 | 20 | A15 | 20 | 3 | A10 | 25 |
+| 21 | 21 | A14 | 21 | 2 | A11 | 24 |
+| 22 | 22 | A13 | 22 | 1 | A12 | 23 |
 
 ## parts dump
 
 - 1 × Infineon FM22L16-55-TG, 4-Mbit (256K x 16) F-RAM, TSOP-II-44 ([datasheet](https://www.infineon.com/dgdl/Infineon-FM22L16_4_MBIT_(256K_X_16)_F-RAM-DataSheet-v09_00-EN.pdf)), or a CY7C1021BV33/CV33 SRAM as above
 - 2 × 100 nF X7R 0603 capacitor, e.g. Samsung CL10B104KB8NNNC
-- 2 × 2x11 2.54 mm pin header
+- 2 × 1x22 2.54 mm pin header
