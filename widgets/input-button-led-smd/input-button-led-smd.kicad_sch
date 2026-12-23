@@ -1901,7 +1901,7 @@
 		)
 		(uuid "bc521fa4-a02c-53e0-aa70-2ed6b0e8b66f")
 	)
-	(label "K3"
+	(label "INNER2"
 		(at 146.05 55.88 180)
 		(fields_autoplaced yes)
 		(effects
@@ -1923,7 +1923,7 @@
 		)
 		(uuid "02c04dda-2766-5e55-bb24-e57a8453049e")
 	)
-	(label "SIG1"
+	(label "A3"
 		(at 158.75 55.88 0)
 		(fields_autoplaced yes)
 		(effects
@@ -1965,7 +1965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 191.262 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2024,7 +2024,7 @@
 		)
 		(uuid "321ad1f5-837c-5675-aa8e-3a19b9ae7409")
 	)
-	(label "INNER2"
+	(label "SIG1"
 		(at 193.04 49.53 90)
 		(fields_autoplaced yes)
 		(effects
@@ -2046,7 +2046,7 @@
 		)
 		(uuid "956a282b-c760-5f3b-a3cc-0e8746c31322")
 	)
-	(label "K3"
+	(label "A3"
 		(at 193.04 62.23 270)
 		(fields_autoplaced yes)
 		(effects
@@ -2158,7 +2158,7 @@
 		)
 		(uuid "8f638df7-8835-5847-b8c1-bcb199f825c7")
 	)
-	(label "K4"
+	(label "INNER"
 		(at 227.33 55.88 180)
 		(fields_autoplaced yes)
 		(effects
@@ -2180,7 +2180,7 @@
 		)
 		(uuid "52f033ff-1690-5f3b-88ce-7417efd9cf48")
 	)
-	(label "SIG2"
+	(label "A4"
 		(at 240.03 55.88 0)
 		(fields_autoplaced yes)
 		(effects
@@ -2222,7 +2222,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 28.702 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2281,7 +2281,7 @@
 		)
 		(uuid "844c3126-342c-5669-b36e-01012bfe94cf")
 	)
-	(label "INNER"
+	(label "SIG2"
 		(at 30.48 74.93 90)
 		(fields_autoplaced yes)
 		(effects
@@ -2303,7 +2303,7 @@
 		)
 		(uuid "d5a8f762-531d-551e-ada0-f76c7c7409cd")
 	)
-	(label "K4"
+	(label "A4"
 		(at 30.48 87.63 270)
 		(fields_autoplaced yes)
 		(effects
