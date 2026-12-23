@@ -180,6 +180,8 @@ class MatrixProtoboardTest(unittest.TestCase):
                 holes = [b for b in blocks(text, "footprint") if "MountingHole_2.2mm_M2" in b]
                 self.assertEqual(sorted(at(h)[:2] for h in holes),
                                  sorted((x, y) for x in (2.6, width - 2.6) for y in (2.6, height - 2.6)))
+                for h in holes:  # under KiCad's name, so DRC compares it with KiCad's library
+                    self.assertIn('(footprint "MountingHole:MountingHole_2.2mm_M2"', h)
 
     def test_row_numbers_sit_between_the_edge_pads_and_the_grid_on_the_front(self):
         for folder, text, _, rows, _, width, _, xs, ys in self.each():
