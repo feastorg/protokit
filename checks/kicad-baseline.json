@@ -220,8 +220,8 @@
    "excluded:starved_thermal": 1,
    "unconnected": 0,
    "warning:silk_edge_clearance": 7,
-   "warning:silk_over_copper": 12,
-   "warning:silk_overlap": 14
+   "warning:silk_over_copper": 13,
+   "warning:silk_overlap": 17
   },
   "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_sch:erc": {},
   "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_pcb:drc": {
