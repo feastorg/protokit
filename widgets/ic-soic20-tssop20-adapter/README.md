@@ -25,7 +25,7 @@ The board has no ground pour. Upstream's pours on both faces were connected to n
 The headers are on the back, their plastic under the board, on KiCad-Master-Lib's
 `PinHeader_1x10_P2.54mm_Vertical_RoundPad1.4mm`: the end pins sit on the centres of the
 board's rounded corners, and round 1.4 mm pads keep 0.57 mm of board to the edge there,
-where a square pad 1 would come within 0.07 mm. On a solderless breadboard the two
+where KiCad's 1.7 mm square pad 1 would come within 0.07 mm. On a solderless breadboard the two
 headers straddle the centre channel (columns c and g, say), and each pin has its own 5-hole strip: no two pins share one. A TSSOP on the
 back is at most 1.2 mm thick, under the header's 2.5 mm plastic.
 

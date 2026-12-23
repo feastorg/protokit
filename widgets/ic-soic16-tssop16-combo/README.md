@@ -20,19 +20,19 @@ on the header pin that carries SOIC pin 17-k (U2 pin 1 is on J2's top pin,
 SOIC pin 16). The front silkscreen numbers the corner header pins for the SOIC, the back
 for the TSSOP; the table below gives every pin.
 
-Around and under the chip, 98 1.0 mm square SMD pads (KiCad-Master-Lib's `Pad_SMD_1.0mm_Square`, 36 on the front, 62 on the back) on a 1.27 mm grid, and three rows of five 2.54 mm holes (H1, H3 and H2, KiCad-Master-Lib's `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`, which need no parts fitted) are for wiring parts to its pins. The nets are upstream's:
+Around and under the chip, 97 1.0 mm square SMD pads (KiCad-Master-Lib's `Pad_SMD_1.0mm_Square_NoPaste`, no solder paste, 37 on the front, 60 on the back) on a 1.27 mm grid, and three rows of five 2.54 mm holes (H1, H3 and H2, KiCad-Master-Lib's `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`, which need no parts fitted) are for wiring parts to its pins. The nets are upstream's:
 
 - H1 and H3, the 2x5 block at the top (upstream's `AVR_ICSP`), take N$1-N$5 and N$6-N$10; each hole has a track to one back pad.
 - H2, the row at the bottom, carries VDD, D-, D+, ID and GND, each to a pad on both faces.
 - RAIL1 and RAIL2 are two columns of pads between the SOIC's rows (5 front, 3 back each), joined through a via each.
 - GND is H2 pin 5, its two pads and the ground pours on both faces, which take the unused copper. It reaches no SOIC pin: wire it to the chip's ground pin.
 
-Four of the IC's pins (1, 2, 15 and 16) reach the TSSOP through vias between the SOIC's rows. The rails and those vias sit 1.27 mm either side of the centre, which is why the SOIC land starts 2.0 mm out: KiCad's narrow SOIC-16 land starts at 1.5 mm and would cover them. The holes H1-H3 are not breadboard pins: in a breadboard they would share strips with J1 and J2's end pins.
+Four of the IC's pins (1, 2, 15 and 16) reach the TSSOP through vias between the SOIC's rows. The rails and those vias sit 1.27 mm either side of the centre, which is why the SOIC land starts 2.0 mm out: KiCad's narrow SOIC-16 land starts at 1.5 mm and would cover them. The holes H1-H3 are not breadboard pins: in a breadboard they would share strips with J1 and J2's end pins. The grid leaves out the back pad beside TSSOP pin 1, which would cover the land's pin-1 mark.
 
 The headers are on the back, their plastic under the board, on KiCad-Master-Lib's
 `PinHeader_1x08_P2.54mm_Vertical_RoundPad1.4mm`: the end pins sit on the centres of the
 board's rounded corners, and round 1.4 mm pads keep 0.57 mm of board to the edge there,
-where a square pad 1 would come within 0.07 mm. On a solderless breadboard the two
+where KiCad's 1.7 mm square pad 1 would come within 0.07 mm. On a solderless breadboard the two
 headers straddle the centre channel (columns c and g, say), and each pin has its own 5-hole strip: no two pins share one. A TSSOP on the
 back is at most 1.2 mm thick, under the header's 2.5 mm plastic.
 

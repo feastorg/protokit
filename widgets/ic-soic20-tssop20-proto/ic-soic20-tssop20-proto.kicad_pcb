@@ -87,12 +87,12 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "04b2e80d-d630-50ee-80d2-7278123af330")
 		(at 146.5961 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP71"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP70"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -104,7 +104,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -145,17 +145,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "066d7374-b3a8-5ffe-9cb5-00df882c8bdc")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "06100462-0979-5127-beac-3003179d4de3")
 		(at 145.3261 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP154"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP153"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -167,7 +167,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -208,16 +208,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "dadcf20f-b606-58c5-9bc0-3aacfe14da3e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "0683aa27-73cf-5e35-aa6e-99c16b8531b0")
 		(at 145.3261 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP54"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -230,7 +230,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -271,16 +271,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "e6b4b1f9-4e2e-5a5c-85f4-4c18f71cf022")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "072984c5-85d5-5775-99ed-359aa6be1a23")
 		(at 152.9461 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP66"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -293,7 +293,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -334,17 +334,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "597e689a-b858-5ffe-98eb-a20a1f5fd3b8")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "089ef416-65b8-5343-b72f-a46e4dc57fb3")
 		(at 151.6761 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP148"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP147"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -356,7 +356,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -397,16 +397,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "4b50b3db-028a-560a-ab6b-0dc0d90c353d")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "09b19157-ae65-54b4-8bca-45dc6a4536ea")
 		(at 149.1361 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP60"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -419,7 +419,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -460,16 +460,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "686238ad-7382-5acb-8057-885c04f8dec1")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "0d27dee6-e57b-5c99-b61b-2e3d62eb871a")
 		(at 150.4061 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP31"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -482,7 +482,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -523,17 +523,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "95d091eb-628c-5735-8887-0537aea4d640")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "1233f015-0d85-5638-abbe-57444a3656d9")
 		(at 145.3261 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP69"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP68"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -545,7 +545,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -586,17 +586,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "587d6509-b246-51f6-9db6-c917136f16f3")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "14f054c4-70ca-5e6c-aa76-e737832f0032")
 		(at 147.8661 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP158"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP157"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -608,7 +608,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -649,17 +649,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "4b84c6f4-ab8d-5908-bce9-50401cdc1daf")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "1891cac5-aae0-58ed-87e0-0a5b90bb8043")
 		(at 152.9461 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP120"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP119"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -671,7 +671,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -712,17 +712,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "31994425-d1e6-5cd5-9671-cad6d25ce915")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "1c2b8d4a-49e6-5476-ac5f-cd148650ab13")
 		(at 150.4061 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP180"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP179"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -734,7 +734,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -775,17 +775,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "d7735836-3243-5774-9afb-4f171a7f06f6")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "214f4d12-aa4b-53ce-b832-9c68e63de828")
 		(at 151.6761 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP133"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP132"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -797,7 +797,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -838,17 +838,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "1c2007bf-28e5-5ffb-82c7-cff9cf669c7b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "22b1a414-be80-547a-b97e-615e889efd52")
 		(at 147.8661 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP142"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP141"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -860,7 +860,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -901,17 +901,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "268b7e78-54d5-500f-93f6-8186f5487402")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "27fc930a-9919-5658-b4b3-814ed0464554")
 		(at 144.0561 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP152"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP151"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -923,7 +923,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -964,16 +964,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "6104d4a9-636e-5b98-8b17-b1453c170c8b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "2c641484-785c-56f8-a56b-46437cd57bd0")
 		(at 152.9461 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP51"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -986,7 +986,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1027,16 +1027,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "e0e8e8b6-bb3f-506e-aaaf-e7c1b69d18dd")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "2db4e25f-34f5-573b-b67b-200edf099776")
 		(at 150.4061 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP47"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -1049,7 +1049,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1090,7 +1090,7 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "6fccb56a-557b-52bf-b836-5429aff69861")
 		)
 		(embedded_fonts no)
@@ -1105,7 +1105,7 @@
 			(at 0 -7.35 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d35885f5-3923-4a0e-8308-a809f8fda368")
+			(uuid "d2852646-9e34-4ce2-9f40-a873c8a0078f")
 			(effects
 				(font
 					(size 1 1)
@@ -1116,7 +1116,7 @@
 		(property "Value" "SOIC-20W (7.5 mm body)"
 			(at 0 7.35 0)
 			(layer "F.Fab")
-			(uuid "4136e5f6-1559-43d2-843b-f7bb43dd38bd")
+			(uuid "4bb99c99-88a7-4ab0-88a7-7de3a0612399")
 			(effects
 				(font
 					(size 1 1)
@@ -1152,7 +1152,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "50aad077-b549-4fa2-88eb-cd21ec8c741a")
+			(uuid "ad99ac36-5861-4e56-b5af-e2d1aba5afb7")
 			(effects
 				(font
 					(size 1 1)
@@ -1173,7 +1173,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "bdecfeca-60ea-4074-8e08-e544eaa18468")
+			(uuid "166d701c-392d-4417-bdff-a701f0aef7a3")
 		)
 		(fp_line
 			(start -3.86 -6.275)
@@ -1183,7 +1183,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "bc59e3b1-3a2a-4201-84e4-91443a977d6c")
+			(uuid "039d5f8f-e512-4f92-8a28-f754e35051c8")
 		)
 		(fp_line
 			(start -3.86 6.51)
@@ -1193,7 +1193,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "5ad63430-e91f-4162-b48b-d7cfb0fd0778")
+			(uuid "c68bda77-6c1f-4fd5-85aa-9bdb9aaefce2")
 		)
 		(fp_line
 			(start 3.86 -6.51)
@@ -1203,7 +1203,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "31b3b312-67fb-4d0e-a2ba-2bcf9c833083")
+			(uuid "551ec8d2-74a5-4037-83bd-56f4f53f8f40")
 		)
 		(fp_line
 			(start 3.86 6.275)
@@ -1213,7 +1213,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "0b3c029a-b82e-4161-beff-c1dc2bd99560")
+			(uuid "60f22593-abbd-4529-9598-b13279e64da0")
 		)
 		(fp_line
 			(start 3.86 6.51)
@@ -1223,7 +1223,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "89f4d5e1-eac5-4a11-a98e-7cd3c2cbb3da")
+			(uuid "a30b7ad6-9307-4a5e-89ec-ff6bf31a29df")
 		)
 		(fp_poly
 			(pts
@@ -1235,7 +1235,7 @@
 			)
 			(fill yes)
 			(layer "F.SilkS")
-			(uuid "64a908b5-4fb1-47b5-b116-3c30ebe3b4e0")
+			(uuid "5cf04dd2-bcf2-41f1-acfa-f0694a3cc42a")
 		)
 		(fp_line
 			(start -5.93 -6.27)
@@ -1245,7 +1245,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "fef8aaa5-7c32-471e-ab38-9104f2f03444")
+			(uuid "26e0760d-8fd0-44cf-9172-ff298d9fb753")
 		)
 		(fp_line
 			(start -5.93 6.27)
@@ -1255,7 +1255,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "d57791ed-d6e1-4066-ac92-05957abe1619")
+			(uuid "b7ead9ff-cb59-49f3-b9ce-6711f283f78c")
 		)
 		(fp_line
 			(start -4 -6.65)
@@ -1265,7 +1265,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "835d8131-b6b9-430d-8261-49eb82558ce0")
+			(uuid "aadacf42-03b7-46e7-94db-68284b25cdd3")
 		)
 		(fp_line
 			(start -4 -6.27)
@@ -1275,7 +1275,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "ce893ea4-2e10-4ea9-8645-fafc4f1cac07")
+			(uuid "9e7552e1-86a8-4938-9446-871e1b4bdd96")
 		)
 		(fp_line
 			(start -4 6.27)
@@ -1285,7 +1285,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "ba990598-049b-497f-bb20-4b7674115667")
+			(uuid "7134eef7-1a05-45dd-aad5-8095c41a7882")
 		)
 		(fp_line
 			(start -4 6.65)
@@ -1295,7 +1295,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "eb98a1fa-c5f5-4bc2-a7ec-a77a7d2bcae9")
+			(uuid "d89658a6-7831-4df0-9e7c-fa10225e318d")
 		)
 		(fp_line
 			(start 4 -6.65)
@@ -1305,7 +1305,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "971047bd-50e4-49c2-be0b-e82db3650f69")
+			(uuid "91b4e067-571f-40df-b53d-0859754b11ae")
 		)
 		(fp_line
 			(start 4 -6.27)
@@ -1315,7 +1315,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "7cd8142a-36b5-4a4b-ab43-0c24feb39043")
+			(uuid "0a20c3c4-0773-4709-bf58-5a5f37d5ef37")
 		)
 		(fp_line
 			(start 4 6.27)
@@ -1325,7 +1325,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "9fd5aff6-31c5-42e7-9ea9-05f37ab44d8a")
+			(uuid "27b2cda0-a35b-49f3-ad08-749145e63f6b")
 		)
 		(fp_line
 			(start 4 6.65)
@@ -1335,7 +1335,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "06344889-67ff-4149-8a94-fc9c19ad1f21")
+			(uuid "cd35bf03-150d-4a23-bee7-8366b947e6a7")
 		)
 		(fp_line
 			(start 5.93 -6.27)
@@ -1345,7 +1345,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "447bb1b3-357f-4b54-a679-b0a195d9dfca")
+			(uuid "de069851-2021-4e3a-8d09-b3fe54955ece")
 		)
 		(fp_line
 			(start 5.93 6.27)
@@ -1355,7 +1355,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "485b2c15-9313-45cc-bd98-662be6111c9d")
+			(uuid "8338c3c7-a1b6-499e-b8ff-0f2b32f609d1")
 		)
 		(fp_poly
 			(pts
@@ -1367,12 +1367,12 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "4b8d0587-05a1-4201-9a84-0c64e85d56bd")
+			(uuid "3f80bade-2fb2-4ea8-a7a8-c002c90b7933")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "5c4b04af-d1ef-4091-958d-836eeb2f5d11")
+			(uuid "a8e58a2e-a959-44f2-a270-9ca290ab90e4")
 			(effects
 				(font
 					(size 1 1)
@@ -1553,11 +1553,11 @@
 			)
 		)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "30f4467f-4058-5711-8c2d-732f835dcb55")
 		(at 151.6761 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP49"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -1570,7 +1570,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1611,17 +1611,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "e242eaec-a69c-539b-95f0-5ae4aadf93f1")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "36321dc2-b641-5aa6-8ca3-0a48b20ecea8")
 		(at 149.1361 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP114"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP113"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1633,7 +1633,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1674,17 +1674,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "df303802-7b29-507b-a9b1-7276cb8735f8")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "37b5d725-357f-5edb-89dd-857a0d3a15a0")
 		(at 152.9461 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP81"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP80"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1696,7 +1696,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1737,17 +1737,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "3bd07f07-4f34-5198-93c9-8475794514f9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "38a51d46-5420-5174-93f2-f23af1ad8a17")
 		(at 146.5961 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP174"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP173"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1759,7 +1759,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1800,16 +1800,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "325bb246-8768-5079-b72c-9f6d80d81bfb")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "39f5fd33-620a-5ac1-8346-1d22fa343286")
 		(at 142.7861 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP1"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -1822,7 +1822,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1863,17 +1863,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "ffdfbb69-1652-5d6a-a781-aee7a1db1c44")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "3c28a995-b271-5cff-abc2-3bdc68268855")
 		(at 151.6761 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP164"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP163"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1885,7 +1885,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1926,16 +1926,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "38af6ad7-b37f-556a-bf99-587c8b5be915")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "40d68bd4-ee49-5662-9bd0-577bce3ec0cf")
 		(at 152.9461 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP17"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -1948,7 +1948,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1989,17 +1989,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "c943b8f5-bc43-5c2b-b060-49f3a9a73554")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "42843bf6-6190-5464-9cce-ee8677b96965")
 		(at 144.0561 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP121"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP120"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2011,7 +2011,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2052,16 +2052,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "18e4de3a-a1d4-58d8-88ef-923d58dff812")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "44d8ea24-33ed-507f-9708-d77d90843738")
 		(at 145.3261 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP39"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2074,7 +2074,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2115,16 +2115,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "2cc9e9e4-90e3-55f9-97ff-dd19d3b12b99")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "463ba9cb-8195-5caf-93a9-2792857b066b")
 		(at 147.8661 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP58"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2137,7 +2137,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2178,17 +2178,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "1db23cff-b690-5c3d-9bc5-dc634582c93c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "473fda5e-d352-58aa-a74d-d01e01aeb365")
 		(at 147.8661 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP127"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP126"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2200,7 +2200,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2241,17 +2241,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "47a3c9d1-d0ba-52e8-a90e-356af32d7663")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "47842925-de5f-5153-80d2-2f6652006972")
 		(at 150.4061 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP162"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP161"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2263,7 +2263,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2304,17 +2304,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "e4a9b661-078b-518a-a1b1-edcea6baa607")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "4b9fd9c9-76ac-55a1-8fc9-9792ca13f6ed")
 		(at 147.8661 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP73"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP72"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2326,7 +2326,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2367,17 +2367,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "02ebdd19-2875-55f1-a20c-054a7695a80e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "4fc69d72-9743-5477-a7cc-d27bc34e9fe1")
 		(at 150.4061 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP131"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP130"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2389,7 +2389,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2430,16 +2430,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "dd6188b0-e524-5a25-bb33-30f830d0e9a4")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "53180747-adca-5e11-a54c-22a3852ac6d6")
 		(at 144.0561 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP37"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2452,7 +2452,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2493,16 +2493,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "c6d0cfef-568f-5337-b6e7-606788e435cd")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "533fd2dd-7912-5533-985f-914c01c7d451")
 		(at 149.1361 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP45"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2515,7 +2515,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2556,17 +2556,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "ed732d8a-b744-5b76-b157-6c7589c8b920")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "54ee766b-f063-5111-9a0b-f0e26e281bbe")
 		(at 146.5961 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP125"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP124"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2578,7 +2578,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2619,16 +2619,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "b7dc5d9c-d5c7-5014-a6b5-501a873ec434")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "556979d4-46c6-5fd9-be2c-650505d1870b")
 		(at 151.6761 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP64"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2641,7 +2641,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2682,16 +2682,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "c46918de-badf-5bfe-b2c0-4d72acea1924")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "58bd403f-b70b-5f90-9434-52f630897bcb")
 		(at 150.4061 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP13"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2704,7 +2704,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2745,17 +2745,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "8ff7ca1e-fce7-5a86-96fe-c0bde1edd531")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "59302c65-899a-5f26-a876-6c1eafc66e80")
 		(at 152.9461 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP135"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP134"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2767,7 +2767,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2808,16 +2808,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "04ef6b39-96bf-5e06-a98c-c5f9ef3aecf3")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "66d608c8-50a3-552b-b06c-d6499fb4109d")
 		(at 150.4061 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP62"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2830,7 +2830,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2871,16 +2871,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "9d5100c0-78c7-5be0-a101-754b72fdf367")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "68e53895-9e07-5a66-ba3d-070383a8e739")
 		(at 147.8661 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP9"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2893,7 +2893,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2934,17 +2934,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "2393a32d-42e8-5b44-ae0a-31b18741ec37")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "6abdf1bd-bd48-5384-a976-20840ef547db")
 		(at 145.3261 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP123"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP122"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2956,7 +2956,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2997,16 +2997,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "11529fda-27a9-52d8-b181-70d7c53adeae")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "6d14ec01-bb49-5b7f-95a8-ed0297e8f906")
 		(at 145.3261 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP23"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3019,7 +3019,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3060,16 +3060,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "27400750-9100-57f1-89f1-c7c1cfc8df59")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "703a8c13-615a-54f9-811a-7b318898caba")
 		(at 145.3261 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP5"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3082,7 +3082,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3123,17 +3123,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "8e22378c-a97d-54fc-8aec-e186f3d785a7")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "709e2a04-8fd7-5993-aabb-e79a4813d421")
 		(at 147.8661 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP176"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP175"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3145,7 +3145,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3186,17 +3186,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "6ad9e995-3f55-5fbf-8a3b-b39af79a174c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "70c4eaf4-96cd-53a5-a6cf-e00c0a8df11c")
 		(at 149.1361 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP75"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP74"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3208,7 +3208,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3249,17 +3249,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "4af3c543-5f88-5d93-aa39-811c1b06ee79")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "79631b5d-8d88-58b5-9f06-64234e8561ff")
 		(at 149.1361 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP144"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP143"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3271,7 +3271,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3312,16 +3312,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "bad2f5ce-ca7a-507a-b735-b2eb2b62e19b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "805fc598-919d-56d5-be4c-b40e75739f13")
 		(at 144.0561 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP21"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3334,7 +3334,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3375,17 +3375,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "ec44387a-bf06-52dd-8b3c-cd9a0165e89e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "82e2f974-460f-5a95-96e1-388c0881dcad")
 		(at 151.6761 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP118"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP117"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3397,7 +3397,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3438,16 +3438,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "56b24039-1cc8-5ac3-a1a7-da936a6e2105")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "85284ed7-f48a-53b0-9c7a-33365e8852a2")
 		(at 147.8661 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP27"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3460,7 +3460,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3501,17 +3501,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "f6656701-7292-5495-9349-a5aafb745820")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "8a4a5db9-240a-54cb-a90d-1c02551078b6")
 		(at 152.9461 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP184"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP183"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3523,7 +3523,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3564,17 +3564,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "3a2cbc20-604f-5ecd-aedb-cb3452bd849f")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "90861571-52cb-541e-8973-90efc375e27a")
 		(at 150.4061 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP116"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP115"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3586,7 +3586,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3627,17 +3627,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "73a31985-57b9-5e7e-afb7-3a48523deeb9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "967a730c-9b8c-5c9f-9158-cda843c9fe95")
 		(at 149.1361 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP160"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP159"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3649,7 +3649,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3690,80 +3690,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "b4ae998f-e5ce-5746-aa07-482783b55db6")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
-		(layer "F.Cu")
-		(uuid "97483241-ae62-5851-a36c-75fe36bc00c7")
-		(at 144.0561 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP67"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1942a95b-1394-5123-9dcf-3f1f9aa38220")
-			(effects
-				(font
-					(size 1.524 1.524)
-					(thickness 0.3048)
-				)
-			)
-		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "caae81a3-2b52-5ec0-868d-71b5a4ae872a")
-			(effects
-				(font
-					(size 1.524 1.524)
-					(thickness 0.3048)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "24326b95-f24e-585d-b391-3026b1acc36f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0c4c7571-021f-532e-9158-d5b61ac3d574")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(attr smd board_only)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "1" smd rect
-			(at 0 0)
-			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "0cfdc48e-aa31-56ef-ab51-2175d77e1b72")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "9b864f11-1966-597e-af42-c0f99927305c")
 		(at 152.9461 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP150"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP149"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3775,7 +3712,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3816,16 +3753,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "c37ad015-fe27-5427-9dc9-7827253e9ef7")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "9dd7a9bf-d621-50f4-9d8f-b88b7516d619")
 		(at 144.0561 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP3"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3838,7 +3775,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3879,16 +3816,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "75df2e38-bd9a-5ccb-be6d-ec6b6d6ff4fb")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "9f45e37a-66ba-5255-a0cb-986ae00066cc")
 		(at 144.0561 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP52"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3901,7 +3838,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3942,17 +3879,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "2e58f074-9d6c-5741-89c0-8b6803cb6f29")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "a07d7914-9827-5f2b-bb76-fe52a1a0bc86")
 		(at 150.4061 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP146"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP145"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3964,7 +3901,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4005,17 +3942,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "d95f3fbe-957d-50ab-9de1-fe7dc2863daa")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "a19043e1-1420-5031-9c77-56092b9fd00b")
 		(at 144.0561 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP136"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP135"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4027,7 +3964,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4068,16 +4005,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "67bbca96-00fa-5e66-99a7-5cafab482066")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "a3df8f6f-c6cf-5334-9307-57f1851dc430")
 		(at 149.1361 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP11"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4090,7 +4027,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4131,17 +4068,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "6c73e82c-89e0-5399-8146-1ace3e9682bc")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "a8eb912d-5277-5cf2-a3ef-b956409d11d2")
 		(at 149.1361 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP178"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP177"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4153,7 +4090,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4194,17 +4131,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "1fa0e903-ba7a-5305-baf0-b00aa86ec839")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "abcc99cf-104d-5314-b8f5-ba2912f6c2e7")
 		(at 151.6761 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP79"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP78"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4216,7 +4153,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4257,17 +4194,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "1892f635-c7e5-5687-9dcc-f02ccf2ad115")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "b106528e-0275-5250-a412-e0c9758efeb2")
 		(at 151.6761 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP182"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP181"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4279,7 +4216,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4320,17 +4257,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "914a7e13-d02b-5e92-882e-b01de569c54e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "b1756786-00a0-527d-b1c7-0254a44cc560")
 		(at 142.7861 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP168"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP167"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4342,7 +4279,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4383,17 +4320,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "760d20fb-8458-52ff-a49e-dbe216f5966e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "b2fcdddd-9550-5899-80af-82ef5dd73b9d")
 		(at 147.8661 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP112"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP111"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4405,7 +4342,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4446,17 +4383,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "95f2a0a4-873f-5a2e-a540-71bc66387ad2")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "b5111bab-2508-5f63-8993-09187df888dd")
 		(at 154.2161 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP186"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP185"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4468,7 +4405,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4509,16 +4446,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "2457707d-5a04-59f6-912d-2758cd7700b1")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "b6b37688-0e0d-51a1-a2ce-da8786af4d29")
 		(at 146.5961 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP41"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4531,7 +4468,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4572,16 +4509,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "b17e523f-e13c-5807-98e0-1808e8452396")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "baab815b-fcf8-56ef-9b0b-31ced4de14c0")
 		(at 146.5961 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP7"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4594,7 +4531,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4635,17 +4572,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "b1384669-9dc0-5a49-a87d-634699d6910a")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "bd1fb3ea-980e-5a64-b49d-14169e7e86df")
 		(at 145.3261 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP108"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP107"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4657,7 +4594,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4698,16 +4635,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "6f591010-1a3f-5d0d-b1b6-20954e69a077")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "be185f82-4e8b-5573-85cd-79b932403518")
 		(at 146.5961 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP25"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4720,7 +4657,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4761,17 +4698,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "05a7111c-2d9d-5ebd-8127-6108fdb2b1b5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "c0caee73-fdde-51a8-b3de-4c921d6bbdae")
 		(at 146.5961 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP110"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP109"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4783,7 +4720,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4824,16 +4761,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "43de1125-970a-59db-b8f9-fc1e21e4a30d")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "c591a238-0741-5e89-9c57-e2fd67ed5e5b")
 		(at 154.2161 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP19"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4846,7 +4783,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4887,17 +4824,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "76bc90b2-9a79-5a2e-ade0-8232f816f691")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "c6c72112-c66d-5e0b-b083-2560b8f67d83")
 		(at 150.4061 98.3361)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP77"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP76"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4909,7 +4846,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4950,17 +4887,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "95925d53-93cf-5485-9b77-01a526a16dae")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "cc6a926c-80b7-5ec8-8fe4-ecfb3d8e6e5a")
 		(at 145.3261 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP172"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP171"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4972,7 +4909,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5013,16 +4950,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "9c0e6482-f76a-5ae1-93e8-2e1bdfafc5a5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "d92fb1f8-bcef-56a2-8347-7c8e0fd9e5b6")
 		(at 151.6761 93.2561)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP15"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5035,7 +4972,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5076,16 +5013,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "0c8f6db4-c605-5ecd-a907-78724be5c840")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "dad63286-d157-55e6-92c2-c97091fe7691")
 		(at 147.8661 95.7961)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP43"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5098,7 +5035,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5139,17 +5076,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "cc248431-5758-5851-ad6f-c3b67f86e387")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "dba2094c-9f12-54d7-a86e-0f4c2c6300e4")
 		(at 145.3261 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP138"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP137"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5161,7 +5098,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5202,17 +5139,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "2d05049a-1106-5df6-a6de-c742b48b63a0")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "dd6976fe-896a-5ec4-b9e4-85277d3e429d")
 		(at 152.9461 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP166"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP165"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5224,7 +5161,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5265,17 +5202,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "30c17b55-357b-515a-bedd-dbabab69f80c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "e32cfb1c-aa62-56e7-8826-5682582ef348")
 		(at 149.1361 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP129"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP128"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5287,7 +5224,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5328,16 +5265,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "43a864f9-db40-51cd-9162-388098e35a8c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "ec801603-f337-5b34-8f92-78e86a718cf0")
 		(at 151.6761 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP33"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5350,7 +5287,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5391,17 +5328,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "0c1df019-fa7f-5535-981a-8a6209bdf626")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "eeb1718f-72bc-51f6-9a85-28aa233a602f")
 		(at 146.5961 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP140"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP139"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5413,7 +5350,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5454,17 +5391,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "76b922e9-9579-55d2-80a5-b085dfbda42c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "ef65a9f1-59b0-574f-9fe7-705c3d8526b8")
 		(at 144.0561 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP106"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP105"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5476,7 +5413,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5517,16 +5454,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "bbde5d56-46da-5834-ba65-c5910fd5abbe")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "f11ba545-c6ca-5576-8485-afcc7cfeae83")
 		(at 152.9461 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP35"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5539,7 +5476,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5580,16 +5517,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "c2031a21-2050-5459-bf01-57e779980156")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "f16153e3-7cae-51e6-bf84-42a7ca54f314")
 		(at 149.1361 94.5261)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP29"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5602,7 +5539,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5643,17 +5580,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "dfc798b0-12bc-500a-b29e-af2057b4c044")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "f1786ad5-d151-5b52-9362-dedee4ca4997")
 		(at 144.0561 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP170"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP169"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5665,7 +5602,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5706,16 +5643,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "aa0c303a-115d-5776-a6d1-5cab0cb86edc")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "f3242bce-e6e0-50c0-b86d-26ae3dafc686")
 		(at 146.5961 97.0661)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP56"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5728,7 +5665,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5769,17 +5706,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "b000a9f7-adf4-5914-8dee-aa20e6c819bb")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "F.Cu")
 		(uuid "fa75ac0e-084c-5fa6-b7ee-c6b37ce0a272")
 		(at 146.5961 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP156"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP155"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5791,7 +5728,7 @@
 				)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5832,16 +5769,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(uuid "761a35c9-39fc-5eaa-8b75-efa8647df237")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "00c18d28-fff7-552e-b7a1-7e5b91c6164c")
 		(at 145.9611 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP24"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -5855,7 +5792,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -5899,16 +5836,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d3c6bcac-4e00-5a8f-a53c-50d5fcb3ba2b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "01016eef-fe7a-5a8b-86c0-68c08835c293")
 		(at 152.3111 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP16"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -5922,7 +5859,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -5966,16 +5903,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "5f67a652-ef89-56b5-bfca-7b991b74b846")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "01422554-7b46-5953-a22f-0df49c005199")
 		(at 149.7711 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP30"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -5989,7 +5926,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6033,17 +5970,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "60e802a2-e6be-562b-8a29-f548db406470")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "02f474a3-99e1-5330-a152-526d48f1b4b1")
 		(at 151.0411 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP104"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP103"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6056,7 +5993,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6100,7 +6037,7 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "0cf22982-27d3-5162-be2f-951d5422a7c5")
 		)
 		(embedded_fonts no)
@@ -6343,12 +6280,12 @@
 			)
 		)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "0558e24c-21d1-596a-b595-35b149de01b2")
 		(at 145.9611 109.1311)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP94"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP93"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6361,7 +6298,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6405,17 +6342,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "898edd6b-8432-5c9f-bc92-7fec49c73e53")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "091f1cdb-73c2-54a5-a081-73dc63884c37")
 		(at 144.6911 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP107"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP106"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6428,7 +6365,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6472,16 +6409,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "25ed9b7b-6ea7-5a2b-b5cd-f6b85071fa0a")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "097476c8-1a79-5048-9aba-c772c40c6683")
 		(at 153.5811 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP36"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -6495,7 +6432,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6539,17 +6476,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "db883984-0aad-54b8-938d-e0300563bd81")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "0b2e67d9-9631-536f-b9e0-f88678311e67")
 		(at 147.2311 109.1311)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP95"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP94"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6562,7 +6499,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6606,17 +6543,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "8199ad63-5fbb-513d-9d54-662c22f18d34")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "0ba35ba3-0097-56e5-a911-859920572068")
 		(at 143.4211 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP169"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP168"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6629,7 +6566,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6673,17 +6610,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "50daacdb-4f99-5174-8b70-ddab07c99fd9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "0d3c20b6-9289-540e-9208-9556195c79ba")
 		(at 149.7711 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP145"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP144"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6696,7 +6633,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6740,17 +6677,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "b9b53727-d4ea-5a05-873b-b3542d5285a0")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "118c31ee-1d48-5903-a915-f361ffea787c")
 		(at 148.5011 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP159"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP158"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6763,7 +6700,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6807,16 +6744,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "e8089447-a68c-5a6a-8f73-ed4dff0c7eca")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "14bebc15-ace9-5be3-84c3-862752fe8829")
 		(at 151.0411 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP32"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -6830,7 +6767,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6874,17 +6811,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "963331b6-adf1-52b5-97fb-de8741fdbaf3")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "18d18b65-f7e1-5781-9924-114fba070116")
 		(at 145.9611 100.8761 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP89"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP88"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6897,7 +6834,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6941,16 +6878,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "35c763ae-eb39-5382-a0b5-0444939a8091")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "19f013cd-00c0-511f-b8a9-8b8646fb0f29")
 		(at 144.6911 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP38"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -6964,7 +6901,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7008,17 +6945,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "06223352-4551-5351-808c-52a9ce8312bf")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "1c83d138-91df-594a-ba7f-20a898dae0c2")
 		(at 144.6911 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP122"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP121"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7031,7 +6968,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7075,16 +7012,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "958c7e61-cf39-548a-8cb0-a8587dad737c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "1d869a15-919f-5ba6-b583-ce32bbf3b8d9")
 		(at 148.5011 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP10"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -7098,7 +7035,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7142,17 +7079,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "3fb66185-c4de-54ca-a359-a09e88c88486")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "2532f4b2-1c70-511e-ad3c-0118cc9f43ed")
 		(at 153.5811 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP185"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP184"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7165,7 +7102,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7209,17 +7146,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "47313227-856b-5dc0-ad3a-5509f89d79b5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "286e92c6-88f7-5c58-9ca7-78babab7a226")
 		(at 148.5011 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP128"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP127"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7232,7 +7169,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7276,17 +7213,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "007f1936-0cb5-5f7d-bce0-0b0f753934ff")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "2c42cd27-bd7e-5dc8-ba66-401f29516dcb")
 		(at 151.0411 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP87"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP86"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7299,7 +7236,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7343,17 +7280,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "bc037bc6-e445-58f6-b460-1d9a4fc8891a")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "2c923123-78ea-59aa-9d49-a9632dc11ef8")
 		(at 149.7711 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP76"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP75"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7366,7 +7303,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7410,17 +7347,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "698f33bb-cae4-542f-87ea-d1bc8a250d55")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "2d751a6f-741c-5391-8966-6b9e9514117f")
 		(at 144.6911 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP137"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP136"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7433,7 +7370,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7477,16 +7414,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "85566449-0317-557b-94f4-4415f38f915b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "34caa997-1eeb-5698-8768-249afe3cc3f0")
 		(at 148.5011 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP44"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -7500,7 +7437,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7544,16 +7481,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "1bb3dbd8-a4d6-54a7-9d2a-d47ab58d000b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "34f11b39-ff2c-5925-b6bc-cd2738c6b71b")
 		(at 143.4211 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP2"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -7567,7 +7504,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7611,17 +7548,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "953a5c0d-38a6-5610-9678-60f7a0ef2e9f")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "3612e4a9-61f1-55c7-b457-9356095d9f5f")
 		(at 144.6911 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP99"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP98"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7634,7 +7571,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7678,16 +7615,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "dbb4c212-06f1-5fbb-9f76-74676da20488")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "36638eac-4982-5ee1-8a38-7800c2aa1450")
 		(at 151.0411 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP63"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -7701,7 +7638,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7745,17 +7682,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "3bc49e7f-0fa7-50e8-b403-8870009267f5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "3ffc8315-46cd-59da-a62e-5a36d08c76ba")
 		(at 152.3111 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP119"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP118"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7768,7 +7705,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7812,17 +7749,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "fa543bb3-c35d-5997-9c56-2501879750fa")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "40697942-f53b-52ba-bcd2-c0f14968f298")
 		(at 147.2311 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP72"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP71"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7835,7 +7772,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7879,16 +7816,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "10eca272-baa4-512e-9b6a-02bb0db3a387")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "4654d6a2-a5be-5eeb-9440-064c9d016b81")
 		(at 145.9611 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP55"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -7902,7 +7839,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7946,17 +7883,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "9f801949-ecc0-58d2-8b64-88ace723b6a9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "4697978a-a901-5739-9763-b226ad5931f9")
 		(at 145.9611 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP83"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP82"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7969,7 +7906,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8013,17 +7950,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "cbb4bbc5-dc9b-5b85-bf11-22f006393d07")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "47b711fd-e4da-58fb-8f39-477cc1e53c40")
 		(at 145.9611 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP155"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP154"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8036,7 +7973,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8080,17 +8017,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "94ce2925-be49-5635-b19a-74a7c50689a3")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "47faf607-7dc1-525c-a2cb-156ab706d698")
 		(at 148.5011 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP143"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP142"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8103,7 +8040,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8147,17 +8084,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d3ff4655-e3b7-513c-8d67-a3205e6f1fa6")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "486dce4d-6a23-5c6c-84c6-6b8220b8ae25")
 		(at 152.3111 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP165"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP164"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8170,7 +8107,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8214,16 +8151,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "bff9c90f-47b9-5c5b-aa21-28faf733fd05")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "495488ad-9b8a-517f-ab45-5836add051a7")
 		(at 143.4211 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP20"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -8237,7 +8174,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8281,17 +8218,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "5c9bb628-e41b-58dc-bed6-c097fd3f3c2c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "4aa442a1-db53-5647-af03-7dc2ab638445")
 		(at 147.2311 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP84"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP83"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8304,7 +8241,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8348,17 +8285,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "126551cc-cd53-5e58-a6bc-612d92ec7860")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "4c7fa754-dbe2-5f12-a705-a0950c89b527")
 		(at 149.7711 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP103"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP102"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8371,7 +8308,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8415,17 +8352,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "1366e732-0409-592a-b358-d0c0483523f5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "4ce52227-9d17-5a02-8375-a1dc5999018f")
 		(at 149.7711 100.8761 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP92"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP91"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8438,7 +8375,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8482,16 +8419,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "e83e38d8-0972-51f1-8c9b-906054b5a2b3")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "4f580be0-97fa-5bf8-96d6-89dfcfd60296")
 		(at 149.7711 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP12"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -8505,7 +8442,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8549,17 +8486,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "03308f01-11f7-58b3-8742-9a7452dd5b3d")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "61b31443-0460-5fdb-a0f6-5b24801b85a6")
 		(at 152.3111 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP80"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP79"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8572,7 +8509,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8616,16 +8553,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "a3b75aae-fec6-5d3e-95c4-6bc4d90e3d08")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "68320288-3e04-5550-946b-f3c01d4f103e")
 		(at 145.9611 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP40"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -8639,7 +8576,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8683,7 +8620,7 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "a0ede82c-c892-51ab-bdc8-94dba301d9d9")
 		)
 		(embedded_fonts no)
@@ -8926,12 +8863,12 @@
 			)
 		)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "6cdef202-95b2-5f50-99e4-8f0b2b4f654c")
 		(at 151.0411 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP117"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP116"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8944,7 +8881,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8988,16 +8925,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "ed37f725-865b-506c-bc03-9ae36b8ba821")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7174e6bd-c522-5513-82c4-303d9d37df8b")
 		(at 148.5011 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP59"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9011,7 +8948,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9055,17 +8992,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "3e3f4237-d978-556e-a6d1-38a02bb08bea")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "741634d8-8858-5d03-bed2-bf52c925479a")
 		(at 151.0411 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP132"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP131"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9078,7 +9015,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9122,17 +9059,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "9d2c5791-bef8-532d-a132-45e7e6059d52")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "766b832b-a2bb-55f1-a104-2f5fcab6da8a")
 		(at 148.5011 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP177"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP176"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9145,7 +9082,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9189,17 +9126,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "8ff5e3b6-da90-5a87-ab0f-c70e6bb78f65")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7781e61b-f4e7-55f8-b583-e7c130b9b57a")
 		(at 147.2311 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP175"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP174"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9212,7 +9149,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9256,17 +9193,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "eeef490b-d030-5b5a-8f7f-86b05f22015b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "78588f87-e2d0-52a0-8fdc-0f6c4f369933")
 		(at 147.2311 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP157"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP156"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9279,7 +9216,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9323,17 +9260,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "be760a3a-4561-56f7-81ce-be8d9b2c522f")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "789a1f0c-12b1-5798-a18c-2fb2ab155560")
 		(at 145.9611 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP70"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP69"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9346,7 +9283,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9390,16 +9327,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "fc8a318a-64f8-5889-a490-7f8a46eb760e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "790c9187-b82b-5f97-9a02-82f6d82eb288")
 		(at 144.6911 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP53"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9413,7 +9350,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9457,16 +9394,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "a668cddc-6b18-55ed-8c18-bf225c50d466")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "79fd0835-335a-5a17-81e0-6edc86dc23a5")
 		(at 152.3111 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP65"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9480,7 +9417,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9524,16 +9461,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d44deba1-3b50-531c-b2b5-9c7edd54ce30")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7a11bf0c-7480-5f79-9150-5ac8f5b475c4")
 		(at 151.0411 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP14"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9547,7 +9484,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9591,16 +9528,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "ac2c8bc3-b785-550c-bbe6-047c61d5bc24")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7d388595-40c1-5862-8fc2-5b8921bc63db")
 		(at 147.2311 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP8"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9614,7 +9551,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9658,17 +9595,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "90a8897e-d872-582e-8093-a7c0160911e1")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7d55176d-1210-5a33-8b14-b8ed00d2a6a6")
 		(at 147.2311 100.8761 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP90"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP89"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9681,7 +9618,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9725,16 +9662,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "5893457f-b754-5c1e-b23b-7d76486f5205")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7d9e786e-8887-5e45-b29a-6f4a4106eb81")
 		(at 145.9611 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP6"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9748,7 +9685,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9792,17 +9729,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "af7321ca-ab50-5e7f-943a-85776857976a")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "7f7ae6cb-cc4d-59c1-aafd-ac8104153922")
 		(at 144.6911 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP68"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP67"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9815,7 +9752,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9859,16 +9796,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "72b182d3-d115-545a-98c8-507b3764fb3f")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "80596c01-7725-5fce-a914-53efe4e8e3db")
 		(at 149.7711 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP46"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -9882,7 +9819,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9926,17 +9863,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "4fdbe3cd-282c-5a8a-8d19-5e7bb47da6b1")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "85249535-d1a7-5144-ae54-1f4e4650951b")
 		(at 148.5011 109.1311)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP96"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP95"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9949,7 +9886,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9993,16 +9930,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "81adc316-3455-52ba-a3e6-cd16cb3f0445")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "89109fa4-17f9-554c-86fb-20ec27b034e1")
 		(at 149.7711 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP61"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10016,7 +9953,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10060,16 +9997,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "6b8ab421-e4b1-57a6-8dd0-b9fcba699a13")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "8a55d3f2-ed29-5d11-8a18-1f0eba0a150b")
 		(at 152.3111 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP34"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10083,7 +10020,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10127,17 +10064,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "5fd26734-f276-5599-8dc4-a7bbb10c661f")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "8c50ce95-255a-56dc-af97-56adc5b4661a")
 		(at 144.6911 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP153"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP152"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10150,7 +10087,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10194,16 +10131,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "b9b595fd-e4f4-54b6-a6a5-89fb2759bf87")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "8eff4e49-3bb2-5606-bff9-448ba02cb050")
 		(at 151.0411 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP48"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10217,7 +10154,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10261,17 +10198,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "936bdb3b-31d5-56e5-aad1-a771c27ef91b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "9029b23b-b33d-5058-81c8-296707bfbe08")
 		(at 153.5811 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP167"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP166"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10284,7 +10221,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10328,16 +10265,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "344803e5-3326-52d2-882c-70e270166d7c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "9160f46e-2daf-5714-a956-b985eca858f4")
 		(at 152.3111 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP50"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10351,7 +10288,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10395,17 +10332,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d24ba341-2059-5f06-9089-58da35ac4df5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "977dd775-4f6e-5450-a95c-8c9c65e382a3")
 		(at 145.9611 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP100"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP99"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10418,7 +10355,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10462,17 +10399,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "fc8314ca-30a7-5db0-bbc8-7365a50b96f9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "97d699ca-74a6-5c2e-a1f6-4f3db76680d0")
 		(at 149.7711 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP86"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP85"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10485,7 +10422,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10529,16 +10466,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "58147210-294c-5a47-aa76-3ad85bd35abe")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "988793d2-14c2-5d2a-99e3-7f88aeb3ec00")
 		(at 147.2311 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP26"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10552,7 +10489,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10596,16 +10533,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "b3f984c5-d38c-5aa6-9aaf-994e365de28e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "997dde0a-2dc6-5810-b09f-30ee0e36c23d")
 		(at 147.2311 95.7961 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP42"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10619,7 +10556,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10663,17 +10600,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "950538d0-a62a-5d4e-b59f-18ea966fe5a9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "9998fde7-1e7a-53ec-9d27-c64e13824571")
 		(at 148.5011 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP74"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP73"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10686,7 +10623,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10730,17 +10667,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "6cbc719e-60c5-5114-9e8c-bec2d59158f1")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "9cb90bb7-a6d0-5b03-8c9b-23b4b833938e")
 		(at 152.3111 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP183"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP182"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10753,7 +10690,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10797,17 +10734,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d553eb81-f51a-5b3c-a374-893ba7143902")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "9cdf6e08-b931-50c3-b8db-e0da85055ac2")
 		(at 147.2311 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP111"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP110"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10820,7 +10757,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10864,17 +10801,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "36494120-cab2-5812-b58a-d883b1e0ad62")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "9e7245d3-7a0d-5fb2-92fe-8626980f3254")
 		(at 149.7711 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP161"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP160"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10887,7 +10824,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10931,16 +10868,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "1896dd20-2adf-587b-9a50-34a4f62ab26c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "a1e4549c-dd0b-5c65-b882-dbef57accd9a")
 		(at 144.6911 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP22"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -10954,7 +10891,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10998,17 +10935,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "b2da3f91-cc2b-54b7-97b9-2d87ae23c5a9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "a270ce6d-69f6-537b-8a81-5288f909e70f")
 		(at 149.7711 109.1311)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP97"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP96"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11021,7 +10958,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11065,17 +11002,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "60d32fd6-bac9-59a6-9eab-800ed050a614")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "a6752511-d709-535e-a4e4-c51b2d72b399")
 		(at 152.3111 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP88"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP87"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11088,7 +11025,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11132,17 +11069,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "14050252-a782-5edd-889e-82669f4be08c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "a8590535-684e-5853-8192-776858642f83")
 		(at 149.7711 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP179"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP178"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11155,7 +11092,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11199,17 +11136,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "a76c9ad2-6fe4-5de2-8f82-fbc84f235b59")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "a9a0f28e-46ce-50c2-b09b-03b327b2e0be")
 		(at 145.9611 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP109"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP108"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11222,7 +11159,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11266,17 +11203,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "35b234a6-e39b-56a5-85ea-6be237d09973")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "aa062cef-fc5a-5b49-86a1-8083d1e36c6e")
 		(at 151.0411 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP163"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP162"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11289,7 +11226,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11333,17 +11270,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d3954164-8b81-5f72-a656-13d2703d61ea")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "aa796ce8-033a-5418-96c6-2012dae22eee")
 		(at 145.9611 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP124"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP123"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11356,7 +11293,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11400,17 +11337,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "a7dd406f-dafd-535b-8a7d-58dc78b02ea5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "ac97ae46-b36a-5d74-9547-652df2cb405b")
 		(at 149.7711 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP130"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP129"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11423,7 +11360,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11467,17 +11404,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "65e01cf2-d43b-5974-97da-59becacbad6e")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "b33a9960-9bde-5bc2-b97e-345f3cf0bdde")
 		(at 151.0411 100.8761 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP93"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP92"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11490,7 +11427,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11534,17 +11471,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "7c59a015-9f3f-58e7-b321-236845c46e9b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "b66f1270-daf5-5c3c-b4a1-7e6ef118f9f6")
 		(at 151.0411 109.1311)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP98"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP97"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11557,7 +11494,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11601,17 +11538,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "8b681ad4-7327-5b2a-bbbd-9347c90594c5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "bdf2d3c7-3212-5485-9f5b-84be895092a8")
 		(at 148.5011 100.8761 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP91"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP90"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11624,7 +11561,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11668,17 +11605,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "2edabd71-88ba-500b-96cb-11c7db835d4c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "bfb73164-3186-5535-abb8-0f90f0fff198")
 		(at 151.0411 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP147"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP146"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11691,7 +11628,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11735,17 +11672,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "927c8c03-8ec3-5489-9bca-000d8e753d94")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "c1009b1f-99e6-5bbc-bb40-29aa3b33f5d9")
 		(at 152.3111 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP134"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP133"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11758,7 +11695,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11802,17 +11739,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "2d73fa96-f143-58a8-91d5-1bef4fc314a5")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "c3e35ca3-5be4-5370-8097-ce8e7ad892d8")
 		(at 145.9611 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP139"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP138"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11825,7 +11762,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11869,17 +11806,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "d8eaa134-444b-57fa-95c5-fbcb48431275")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "c5b940e9-681d-5294-9e36-9ad08cc608f7")
 		(at 147.2311 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP101"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP100"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11892,7 +11829,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11936,16 +11873,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "a448da6c-7e1d-5ec5-a15b-d479c27df5a7")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "c7123bed-337e-58b0-b100-cadd29601ba5")
 		(at 153.5811 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP18"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -11959,7 +11896,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12003,17 +11940,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "de0a0450-1ace-530b-8179-093553f22040")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "c785149e-7224-58df-b907-e5ae0930b9bb")
 		(at 148.5011 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP102"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP101"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12026,7 +11963,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12070,17 +12007,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "6979f858-4bc7-5aad-b82f-98de1c4dc7f9")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "cc6a7932-3650-52e8-a11b-b8db25d8ee0a")
 		(at 148.5011 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP113"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP112"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12093,7 +12030,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12137,17 +12074,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "bc71f1b8-7ed1-5de6-8072-a4cd3d8aad4c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "cc7c73bc-8e31-5edc-a7d7-fff0c778a1b2")
 		(at 148.5011 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP85"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP84"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12160,7 +12097,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12204,17 +12141,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "cfacc6be-979d-5e19-b2cf-2d55dda61234")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "ce2493ee-e529-5b51-b293-684bec75213b")
 		(at 152.3111 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP149"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP148"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12227,7 +12164,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12271,7 +12208,7 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "68c0b22c-6b13-5082-aed8-7604f1fc39be")
 		)
 		(embedded_fonts no)
@@ -12286,7 +12223,7 @@
 			(at 0 4.2 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "159c53a9-2021-44cc-a903-b52cf120af0e")
+			(uuid "2b97ebb7-96c4-48d0-974e-6041ad538f26")
 			(effects
 				(font
 					(size 1 1)
@@ -12298,7 +12235,7 @@
 		(property "Value" "TSSOP-20 (4.4 mm body)"
 			(at 0 -4.2 0)
 			(layer "B.Fab")
-			(uuid "82440e92-6923-4ce1-bb93-9236675fbdc6")
+			(uuid "85230c2d-52a0-49c1-a092-b4dc74276116")
 			(effects
 				(font
 					(size 1 1)
@@ -12337,7 +12274,7 @@
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "c787775f-3acc-44fb-bbb6-dca285ae9543")
+			(uuid "7a509a89-9f75-4203-8fad-23ace22db508")
 			(effects
 				(font
 					(size 1 1)
@@ -12359,7 +12296,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "aa84179d-e355-49b8-8560-99574222ca29")
+			(uuid "3f395880-523c-4fc8-aeb5-def4bbe85778")
 		)
 		(fp_line
 			(start -2.31 3.385)
@@ -12369,7 +12306,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "bd9fa23f-4b69-4a84-b11b-5dbdf75a9b8d")
+			(uuid "e137c78e-6661-4a9a-9f85-42b862014ffc")
 		)
 		(fp_poly
 			(pts
@@ -12381,7 +12318,7 @@
 			)
 			(fill yes)
 			(layer "B.SilkS")
-			(uuid "e8bb51fd-7ac5-4f8e-90a4-d956cbf729cc")
+			(uuid "fb08c0b3-2123-402c-953f-a9ea36eb13bf")
 		)
 		(fp_line
 			(start 3.85 3.38)
@@ -12391,7 +12328,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "ae889927-bbbd-4d83-837e-a03abe8a53b9")
+			(uuid "3ba0de91-1ce9-46f5-bad5-6df39f695afe")
 		)
 		(fp_line
 			(start 3.85 -3.38)
@@ -12401,7 +12338,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "a1f66677-8760-45b5-a427-a70ef6d4e9f3")
+			(uuid "0651df88-803f-48c9-aa2f-415b2caab6ec")
 		)
 		(fp_line
 			(start 2.45 3.5)
@@ -12411,7 +12348,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "2e7035f6-c634-4273-af43-aaf4c7c45fd4")
+			(uuid "38f54e8d-7f6c-4f2f-ae1d-693d72f4a00e")
 		)
 		(fp_line
 			(start 2.45 3.38)
@@ -12421,7 +12358,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "bd9d0995-23ea-44c5-8852-3ece5c111327")
+			(uuid "40dd0423-4ca6-42b0-b976-ed08d0bf3b94")
 		)
 		(fp_line
 			(start 2.45 -3.38)
@@ -12431,7 +12368,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "8c2f0143-b164-47bd-8fec-6bb74e8c7ee0")
+			(uuid "904b6cbb-ea30-438c-97b7-edc6eff53ba7")
 		)
 		(fp_line
 			(start 2.45 -3.5)
@@ -12441,7 +12378,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "72405f69-19be-4518-9ead-b58c1db2d69a")
+			(uuid "9ca9956f-8fb2-4f6a-a556-4b51fce3bbe6")
 		)
 		(fp_line
 			(start -2.45 3.5)
@@ -12451,7 +12388,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "a6a208e6-73b4-4240-b487-5a58f3d37f4f")
+			(uuid "daa8a1f1-3f1e-435b-8578-eea1d799b9d7")
 		)
 		(fp_line
 			(start -2.45 3.38)
@@ -12461,7 +12398,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "e32a1f93-77a1-4837-b00b-2fac43324eab")
+			(uuid "d9c575a7-0c8d-49e5-9c67-741937de1065")
 		)
 		(fp_line
 			(start -2.45 -3.38)
@@ -12471,7 +12408,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "c02cdd29-31f4-4746-8b53-9d02db54abba")
+			(uuid "2c45e797-658e-4ee0-9c0d-2a9eb340d2bc")
 		)
 		(fp_line
 			(start -2.45 -3.5)
@@ -12481,7 +12418,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "c362895c-015b-4039-8651-7a916e342bd2")
+			(uuid "92ffc8d7-dd05-4891-8524-59bc20275303")
 		)
 		(fp_line
 			(start -3.85 3.38)
@@ -12491,7 +12428,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "39149085-fe06-4381-a59b-fb2b24debbaf")
+			(uuid "61573298-864f-48b9-b463-b548cea2190c")
 		)
 		(fp_line
 			(start -3.85 -3.38)
@@ -12501,7 +12438,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "7104acb5-db2b-49ea-b817-5866a0fdb00c")
+			(uuid "3107d491-f252-4be0-880d-a490871c6100")
 		)
 		(fp_poly
 			(pts
@@ -12513,12 +12450,12 @@
 			)
 			(fill no)
 			(layer "B.Fab")
-			(uuid "8b5db3ab-b395-40b1-9697-8b39f01e1066")
+			(uuid "53efa511-9e80-4bfc-bc16-a9066de30801")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
 			(layer "B.Fab")
-			(uuid "dce2bfae-be26-40ac-a94e-c9bf24561129")
+			(uuid "744eeaae-bba3-4fa8-a992-5cec63b05907")
 			(effects
 				(font
 					(size 1 1)
@@ -12700,11 +12637,11 @@
 			)
 		)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "d7120cd3-b145-587b-a395-a50f6db1c504")
 		(at 148.5011 94.5261 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP28"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -12718,7 +12655,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12762,17 +12699,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "4ee17d37-c7ee-5277-9278-567f6267e027")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "d7410772-40ec-5898-86c9-64196835ac14")
 		(at 144.6911 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP171"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP170"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12785,7 +12722,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12829,17 +12766,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "48d18fb7-d6fd-5161-9a48-11381c5a5360")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "d97b438f-cd4e-51f9-b857-34a9e7674af9")
 		(at 147.2311 114.2111)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP141"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP140"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12852,7 +12789,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12896,17 +12833,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "4a3e2e67-67ad-503e-8fd4-88e46e9aa0fd")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "e0b0ddb7-7f34-59ed-a893-af4d26f586f6")
 		(at 151.0411 98.3361 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP78"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP77"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12919,7 +12856,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -12963,17 +12900,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "79f8c5a8-f200-5fe6-9dca-50b17cda1359")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "e56f5c32-9ef5-5082-8487-c05f0e0dd21a")
 		(at 143.4211 115.4811)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP151"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP150"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12986,7 +12923,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13030,17 +12967,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "f51866d4-95b1-52ff-baf2-36070fe58e7b")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "e7f564a6-9713-5db5-bd2f-5cba9ccbe873")
 		(at 151.0411 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP181"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP180"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13053,7 +12990,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13097,17 +13034,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "00a03edf-0f12-5245-94fd-12adc416f24c")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "e8626537-10c2-522f-abdf-7deed9cabed9")
 		(at 149.7711 111.6711)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP115"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP114"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13120,7 +13057,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13164,17 +13101,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "5778792a-e3dd-53cd-aca8-150e81a67bdc")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "ea6e0802-eeeb-5417-a583-db936073e6e3")
 		(at 152.3111 110.4011)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP105"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP104"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13187,7 +13124,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13231,17 +13168,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "96d8ff76-d77f-5029-8261-18907d036f70")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "ef890c3f-e8b2-50d5-ab21-1ce53f644468")
 		(at 147.2311 112.9411)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP126"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP125"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13254,7 +13191,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13298,17 +13235,17 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "457e6767-14f0-59a1-8cb8-7bd70c860e23")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "f34fbbf5-6dec-5da0-b7e3-83dc2ade1ef4")
 		(at 145.9611 116.7511)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP173"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP172"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13321,7 +13258,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13365,16 +13302,16 @@
 		(pad "1" smd rect
 			(at 0 0)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "0c60cdfe-f5e2-52e1-afb0-c3e281d11822")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "f4630e2e-b30e-5302-b52e-ed3c878897d1")
 		(at 147.2311 97.0661 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP57"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -13388,7 +13325,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13432,17 +13369,17 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "77c88c46-62d6-5cea-a7c6-13c022721294")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "f48cf264-b520-593b-9f18-14c85b892995")
 		(at 144.6911 99.6061 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
-		(property "Reference" "TP82"
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
+		(property "Reference" "TP81"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13455,7 +13392,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13499,16 +13436,16 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "6b6396f4-f468-52c1-99b2-d6aba63c445f")
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square"
+	(footprint "KMLib_Proto:Pad_SMD_1.0mm_Square_NoPaste"
 		(layer "B.Cu")
 		(uuid "f9de29bd-0f27-5352-93fe-388d14fa9abd")
 		(at 144.6911 93.2561 180)
-		(descr "Prototyping grid pad: 1.0 mm square SMD pad")
+		(descr "Prototyping grid pad: 1.0 mm square SMD pad, no solder paste opening")
 		(property "Reference" "TP4"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -13522,7 +13459,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Pad_SMD_1.0mm_Square"
+		(property "Value" "Pad_SMD_1.0mm_Square_NoPaste"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13566,7 +13503,7 @@
 		(pad "1" smd rect
 			(at 0 0 180)
 			(size 1.00076 1.00076)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(uuid "0359c750-305f-5d77-be61-e214664f1d5b")
 		)
 		(embedded_fonts no)

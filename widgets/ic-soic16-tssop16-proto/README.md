@@ -20,12 +20,12 @@ on the header pin that carries SOIC pin 17-k (U2 pin 1 is on J2's top pin,
 SOIC pin 16). The front silkscreen numbers the corner header pins for the SOIC, the back
 for the TSSOP; the table below gives every pin.
 
-Around the chip, 128 1.0 mm square SMD pads (KiCad-Master-Lib's `Pad_SMD_1.0mm_Square`, 48 on the front, 80 on the back) on a 1.27 mm grid are for wiring parts to its pins. Four of them are on GND, with the ground pours on both faces and the two vias under the chip; the rest connect to nothing. GND reaches no header pin: wire it to the chip's ground pin, or leave it floating.
+Around the chip, 128 1.0 mm square SMD pads (KiCad-Master-Lib's `Pad_SMD_1.0mm_Square_NoPaste`, no solder paste, 48 on the front, 80 on the back) on a 1.27 mm grid are for wiring parts to its pins. Four of them are on GND, with the ground pours on both faces and the two vias under the chip; the rest connect to nothing. GND reaches no header pin: wire it to the chip's ground pin, or leave it floating.
 
 The headers are on the back, their plastic under the board, on KiCad-Master-Lib's
 `PinHeader_1x08_P2.54mm_Vertical_RoundPad1.4mm`: the end pins sit on the centres of the
 board's rounded corners, and round 1.4 mm pads keep 0.57 mm of board to the edge there,
-where a square pad 1 would come within 0.07 mm. On a solderless breadboard the two
+where KiCad's 1.7 mm square pad 1 would come within 0.07 mm. On a solderless breadboard the two
 headers straddle the centre channel (columns c and g, say), and each pin has its own 5-hole strip: no two pins share one. A TSSOP on the
 back is at most 1.2 mm thick, under the header's 2.5 mm plastic.
 
