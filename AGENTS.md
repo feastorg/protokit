@@ -200,8 +200,10 @@ zero). `release.yml` refuses any other tag.
   KiCad-Master-Lib's `KMLib_Proto` or `KMLib_Aesthetic` (the `lib/` submodule), and its
   `attr` matches the library's; add one the library lacks there first. A footprint only
   one board has and the library should not carry takes a `protokit:` lib id, as the
-  classic boards' M2 hole and the stripboard's back-copper OSHW logo do. KiCad's own
-  stock footprints (pin headers, mounting holes, packages) keep KiCad's library names.
+  stripboard's back-copper OSHW logo does. KiCad's own stock footprints (pin headers,
+  mounting holes, packages) keep KiCad's library names, even with a hidden reference:
+  DRC's library comparison skips text, and the board-only, position-file, BOM and DNP
+  flags.
   A redrawn widget links only to KiCad's stock libraries, KiCad-Master-Lib or a library
   in its own folder drawn from a datasheet; a widget not yet redrawn still carries the
   libraries it was imported with (#2).

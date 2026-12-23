@@ -3,22 +3,18 @@
  "projects": {
   "boards/classic-protoboard/10x24/classic-protoboard_10x24.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:silk_over_copper": 47
   },
   "boards/classic-protoboard/14x20/classic-protoboard_14x20.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:silk_over_copper": 122
   },
   "boards/classic-protoboard/18x24/classic-protoboard_18x24.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:silk_over_copper": 122
   },
   "boards/classic-protoboard/6x28/classic-protoboard_6x28.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:silk_over_copper": 30
   },
   "boards/classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb:drc": {
@@ -29,42 +25,34 @@
   },
   "boards/matrix-protoboard/10x24-oneside/matrix-protoboard_10x24_oneside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:isolated_copper": 1,
-   "warning:lib_footprint_issues": 4
+   "warning:isolated_copper": 1
   },
   "boards/matrix-protoboard/10x24-twoside/matrix-protoboard_10x24_twoside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:padstack": 199
   },
   "boards/matrix-protoboard/14x20-oneside/matrix-protoboard_14x20_oneside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:isolated_copper": 1,
-   "warning:lib_footprint_issues": 4
+   "warning:isolated_copper": 1
   },
   "boards/matrix-protoboard/14x20-twoside/matrix-protoboard_14x20_twoside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:padstack": 199
   },
   "boards/matrix-protoboard/18x24-oneside/matrix-protoboard_18x24_oneside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:isolated_copper": 1,
-   "warning:lib_footprint_issues": 4
+   "warning:isolated_copper": 1
   },
   "boards/matrix-protoboard/18x24-twoside/matrix-protoboard_18x24_twoside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:padstack": 199
   },
   "boards/matrix-protoboard/6x28-oneside/matrix-protoboard_6x28_oneside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:isolated_copper": 1,
-   "warning:lib_footprint_issues": 4
+   "warning:isolated_copper": 1
   },
   "boards/matrix-protoboard/6x28-twoside/matrix-protoboard_6x28_twoside.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 4,
    "warning:padstack": 199
   },
   "boards/matrix-protoboard/unitcell/matrix-protoboard-unitcell.kicad_pcb:drc": {

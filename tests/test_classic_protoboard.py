@@ -104,6 +104,8 @@ class ClassicProtoboardTest(unittest.TestCase):
                 self.assertEqual(sorted(at(h)[:2] for h in holes),
                                  sorted((x, y) for x in (2.6, width - 2.6) for y in (2.6, height - 2.6)))
                 for h in holes:
+                    # under KiCad's name, so DRC compares it with KiCad's library
+                    self.assertIn('(footprint "MountingHole:MountingHole_2.2mm_M2"', h)
                     self.assertRegex(h, r'np_thru_hole circle\s*\(at 0 0\)\s*\(size 2.2 2.2\)\s*\(drill 2.2\)\s*'
                                         r'\(layers "\*\.Cu" "\*\.Mask"\)')
                     self.assertRegex(h, r'(?s)\(property "Reference" "H\d"(?:(?!\(property).)*\(hide yes\)')
