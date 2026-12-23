@@ -19,8 +19,7 @@
   },
   "boards/classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:lib_footprint_issues": 1,
-   "warning:via_dangling": 199
+   "warning:lib_footprint_issues": 1
   },
   "boards/matrix-protoboard/10x24-oneside/matrix-protoboard_10x24_oneside.kicad_pcb:drc": {
    "unconnected": 0,
