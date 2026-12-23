@@ -159,7 +159,9 @@ board stores.
   edge), and a part with no outline
   fails unless it is only non-plated holes (the programmer widgets, #53). Thermal
   reliefs stay on through-hole pads: a starved thermal whose key can be written is
-  excluded with its reason instead.
+  excluded with its reason instead. A pad carrying a widget's rated current may join its
+  pour solid by a rule in the widget's `.kicad_dru` that names the pads and says why
+  (pwr-relay-g2rl-1's contact pads).
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
@@ -179,8 +181,8 @@ the mask opens. A missing gerber or drill file, an outline that draws nothing, o
 boards with the same file name stops the build. Pushing a CalVer tag on a commit of
 main publishes that commit's artifact, the zips as the release's assets and
 MANIFEST.txt as its notes (`release.yml`); it never rebuilds. Running `release.yml` by
-hand is a dry run. An item with `release: false` in its `item.yaml` is left out: today
-pwr-relay-g2rl-1, which is not laid out. `unreleased: [<folder>, ...]` leaves out a
+hand is a dry run. An item with `release: false` in its `item.yaml` is left out.
+`unreleased: [<folder>, ...]` leaves out a
 released item's folders: the matrix protoboard's unit cell.
 
 A tag is `YEAR.MONTH.PATCH` with no leading zeros. PATCH counts the month's releases

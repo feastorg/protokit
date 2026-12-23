@@ -1,8 +1,7 @@
 name: pwr-relay-g2rl-1
 kind: widget
-summary: "Breakout for the Omron G2RL-1 5 V relay, SPDT or SPST-NO; schematic only, the board is not laid out"
+summary: "Omron G2RL-1 5 V SPDT relay with a low-side MOSFET coil driver for 3.3 V or 5 V logic, a coil diode and screw terminals"
 source: kicad
 origin: null
 licence: CERN-OHL-S-2.0
 status: concept
-release: false

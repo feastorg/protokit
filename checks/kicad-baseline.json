@@ -217,9 +217,9 @@
   "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_pcb:drc": {
    "excluded:starved_thermal": 1,
    "unconnected": 0,
-   "warning:silk_edge_clearance": 7,
-   "warning:silk_over_copper": 12,
-   "warning:silk_overlap": 14
+   "warning:silk_edge_clearance": 8,
+   "warning:silk_over_copper": 13,
+   "warning:silk_overlap": 16
   },
   "widgets/prog-atmega328-attiny-isp/prog-atmega328-attiny-isp.kicad_sch:erc": {},
   "widgets/prog-attiny-isp-usb-header/prog-attiny-isp-usb-header.kicad_pcb:drc": {
@@ -253,13 +253,9 @@
   },
   "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_sch:erc": {},
   "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_pcb:drc": {
-   "error:invalid_outline": 1,
    "unconnected": 0
   },
-  "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_sch:erc": {
-   "error:pin_not_connected": 9,
-   "warning:footprint_link_issues": 2
-  },
+  "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_sch:erc": {},
   "widgets/pwr-voltage-inverter-icl7660/pwr-voltage-inverter-icl7660.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:silk_edge_clearance": 4,

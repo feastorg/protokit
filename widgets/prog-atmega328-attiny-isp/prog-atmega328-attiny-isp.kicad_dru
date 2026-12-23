@@ -14,6 +14,13 @@
 	(condition "(A.Reference == 'J1' && B.Reference == 'J3') || (A.Reference == 'J3' && B.Reference == 'J1')")
 	(constraint courtyard_clearance (min 0mm)))
 
+# J5 (1x1, RST) sits one pitch left of J4's pin 3, its body abutting J4's on the 2.54 mm grid.
+# body gap: 0mm
+(rule "J4 and J5"
+	(severity ignore)
+	(condition "(A.Reference == 'J4' && B.Reference == 'J5') || (A.Reference == 'J5' && B.Reference == 'J4')")
+	(constraint courtyard_clearance (min 0mm)))
+
 # H1-H9, the break line's 0.5 mm holes, run under J2 (cut between its pins 2 and 3) and
 # along J1's and J3's edge; a hole has no body, and DRC's hole clearance still holds it.
 (rule "Break-line holes and the headers"
