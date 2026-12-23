@@ -187,10 +187,9 @@
   },
   "widgets/ic-tsopii44-adapter/ic-tsopii44-adapter.kicad_sch:erc": {},
   "widgets/input-button-led-smd/input-button-led-smd.kicad_pcb:drc": {
-   "error:courtyards_overlap": 2,
    "unconnected": 0,
-   "warning:silk_over_copper": 9,
-   "warning:silk_overlap": 5
+   "warning:silk_over_copper": 4,
+   "warning:silk_overlap": 3
   },
   "widgets/input-button-led-smd/input-button-led-smd.kicad_sch:erc": {},
   "widgets/input-button-rail/input-button-rail.kicad_pcb:drc": {

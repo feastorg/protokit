@@ -3,8 +3,7 @@
 # KiCad's stock footprints bring courtyards that the Eagle parts lacked, and the upstream
 # layout puts some parts closer than the courtyards allow. Each rule names one pair of
 # footprints, by reference, whose courtyards overlap while the parts themselves fit;
-# every other pair keeps the board's courtyard check. R3 and R4 sit under SW1's body and
-# are left to DRC: they do not fit (README).
+# every other pair keeps the board's courtyard check.
 
 # The breadboard pins are single headers on the back, their plastic under the board.
 # Two pins 2.54 mm apart have bodies that abut, as those of a longer header do; their
@@ -35,4 +34,13 @@
 (rule "SW1 with LED3 and LED4"
 	(severity ignore)
 	(condition "(A.Reference == 'SW1' && B.Reference == 'LED3') || (A.Reference == 'LED3' && B.Reference == 'SW1') || (A.Reference == 'SW1' && B.Reference == 'LED4') || (A.Reference == 'LED4' && B.Reference == 'SW1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# R3 and R4 are 0603 parts on the back, in the strip between J1 and J2's header bodies and
+# SW1's left pins, above and below R2. Their bodies keep 0.26-0.31 mm from the header
+# bodies (their pads 0.2 mm) and 0.72 and 0.80 mm from R2's; the courtyards overlap by up
+# to 0.555 mm with the headers' and 0.28 and 0.20 mm with R2's.
+(rule "R3 and R4 with J1, J2 and R2"
+	(severity ignore)
+	(condition "(A.Reference == 'R3' && B.Reference == 'J1') || (A.Reference == 'J1' && B.Reference == 'R3') || (A.Reference == 'R3' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'R3') || (A.Reference == 'R4' && B.Reference == 'J1') || (A.Reference == 'J1' && B.Reference == 'R4') || (A.Reference == 'R4' && B.Reference == 'J2') || (A.Reference == 'J2' && B.Reference == 'R4') || (A.Reference == 'R4' && B.Reference == 'R2') || (A.Reference == 'R2' && B.Reference == 'R4')")
 	(constraint courtyard_clearance (min 0mm)))
