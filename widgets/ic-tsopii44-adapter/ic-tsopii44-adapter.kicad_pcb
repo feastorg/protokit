@@ -97,6 +97,7 @@
 		(property "Reference" "J1"
 			(at 0 2.38 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(effects
 				(font
 					(size 1 1)
@@ -512,6 +513,7 @@
 		(property "Reference" "J2"
 			(at 0 2.38 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(effects
 				(font
 					(size 1 1)
