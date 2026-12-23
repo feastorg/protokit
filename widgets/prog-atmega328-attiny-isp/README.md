@@ -18,7 +18,7 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
 
 | J2 (BB) pin, or J5 | Net | J1 ISP pin | ATmega328P DIP pin beside it | ATtiny25/45/85 pin beside it |
 |---|---|---|---|---|
-| 1 (square pad) | AUX2 | | 15 (PB1) | |
+| 1 | AUX2 | | 15 (PB1) | |
 | 2 | AUX1 | | 16 (PB2) | |
 | 3 | MOSI | 4 | 17 (PB3 / MOSI) | 5 (PB0 / MOSI) |
 | 4 | MISO | 1 | 18 (PB4 / MISO) | 6 (PB1 / MISO) |
@@ -47,7 +47,11 @@ SPDIP pinout) and ATtiny25/45/85 datasheet 2586Q–AVR–08/2013 (Figure 1-1).
   10.16 mm from J2's column: pin 1 is GND (outer rail), pin 4 VCC (inner rail, the `+`
   mark); pins 2 and 3 only hold the board and connect to nothing.
 - J2 and J4 are fitted from the back, their plastic under the board, pins down into the
-  breadboard. J1, J3 and J5 are fitted from the front, pointing up.
+  breadboard, and the board file places them on the back. Every pad of both is round,
+  1.4 mm on a 1.0 mm hole (KiCad-Master-Lib's `PinHeader_1x08_P2.54mm_Vertical_RoundPad1.4mm`
+  and `PinHeader_2x02_P2.54mm_Vertical_RoundPad1.4mm`): their pin 1 sits on the centre of a
+  rounded board corner, where a square 1.7 mm pad would come within 0.07 mm of the edge;
+  the round pads keep 0.57 mm. J1, J3 and J5 are fitted from the front, pointing up.
 
 ## breadboard check
 
@@ -55,7 +59,8 @@ J2's eight pins lie in one column, so each lands in its own 5-hole strip, and be
 ATmega328P each meets the pin the table gives: MOSI, MISO, SCK, VCC and GND meet pins
 17–20 and 22, and pin 7, in AREF's row, connects to nothing. J4's two columns land on
 the rails of a breadboard whose rails lie 7.62 and 10.16 mm from J2's column. J1, J3 and
-J5 point up and plug into nothing.
+J5 point up and plug into nothing. The board lies face up, so the holes sit as the board
+file draws them seen from the front, and fitting J2 and J4 from the back moves no pin.
 
 ## parts dump
 
