@@ -22,7 +22,6 @@
    "warning:silk_over_copper": 30
   },
   "boards/classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb:drc": {
-   "error:solder_mask_bridge": 205,
    "unconnected": 0,
    "warning:lib_footprint_issues": 1,
    "warning:via_dangling": 199
@@ -72,7 +71,6 @@
    "warning:padstack": 16
   },
   "boards/project-board-altbier/project-board-altbier.kicad_pcb:drc": {
-   "error:solder_mask_bridge": 203,
    "unconnected": 0
   },
   "boards/project-board-grid-smt/project-board-grid-smt.kicad_pcb:drc": {
@@ -82,7 +80,6 @@
    "warning:pin_to_pin": 276
   },
   "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
-   "error:solder_mask_bridge": 201,
    "unconnected": 0,
    "warning:silk_edge_clearance": 5,
    "warning:silk_over_copper": 199,
