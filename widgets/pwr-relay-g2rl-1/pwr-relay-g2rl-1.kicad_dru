@@ -1,0 +1,9 @@
+(version 1)
+
+# The relay's contacts may switch mains (Omron rates the G2RL-1 at 250 VAC) while the coil
+# side plugs into a breadboard. Omron gives the relay 8 mm of clearance and creepage between
+# coil and contacts; the board keeps the same between the copper of the contact nets and
+# every other copper item, on both layers.
+(rule "contacts to coil side"
+	(condition "(A.NetName == '/COM' || A.NetName == '/NO' || A.NetName == '/NC') && B.NetName != '/COM' && B.NetName != '/NO' && B.NetName != '/NC'")
+	(constraint clearance (min 8mm)))

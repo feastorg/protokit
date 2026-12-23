@@ -1,0 +1,9 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Diode_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Diode_SMD.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "KMLib_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../../lib/KiCad-Master-Lib/kmlib-local/footprints/KMLib_Connectors.pretty")(options "")(descr "KiCad-Master-Lib, the lib/ submodule"))
+	(lib (name "Package_TO_SOT_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Package_TO_SOT_SMD.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "Relay_THT")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Relay_THT.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "Resistor_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Resistor_SMD.pretty")(options "")(descr "KiCad's own library"))
+	(lib (name "TerminalBlock_Phoenix")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/TerminalBlock_Phoenix.pretty")(options "")(descr "KiCad's own library"))
+)
