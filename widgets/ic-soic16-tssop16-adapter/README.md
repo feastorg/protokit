@@ -8,7 +8,7 @@ Breakout for one 16-pin SOIC or TSSOP chip to two 1x08 2.54 mm headers 15.24 mm
 (0.6 in) apart, so it plugs across a breadboard's centre channel like a 16-pin DIP. Fit
 one chip:
 
-- a SOIC-16 on the front, on U1, KiCad-Master-Lib's `SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm`: upstream's long lands (0.6 x 3.56 mm, 2.0 to 5.56 mm from centre) take either body, 3.9 mm (JEDEC MS-012) or 7.5 mm (SOIC-16W, JEDEC MS-013);
+- a SOIC-16 on the front, on U1, KiCad-Master-Lib's `SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm`: upstream's long lands (0.6 x 3.56 mm, 2.0 to 5.56 mm from centre) take either body, 3.9 mm (JEDEC MS-012) or 7.5 mm (SOIC-16W, JEDEC MS-013). A wide body's feet (lead tips 5.0 to 5.325 mm from centre, feet 0.4 to 1.27 mm) lie wholly on the lands. A narrow body's lead tips are 2.9 to 3.1 mm from centre, so its feet sit toe first on the lands' inner ends, with the solder fillet at the toe: a 1.27 mm foot's heel can lie up to 0.37 mm inboard of the land, with no heel fillet;
 - or a TSSOP-16 on the back, on U2 (4.4 x 5 mm body, 0.65 mm pitch, JEDEC MO-153, KiCad's `TSSOP-16_4.4x5mm_P0.65mm`).
 
 The lands take any 16-pin chip in these packages, so the nets are named after the SOIC
