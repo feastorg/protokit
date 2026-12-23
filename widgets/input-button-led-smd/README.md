@@ -22,6 +22,11 @@ BTN is the other side of SW1. R1 is 10 kOhm; R2 (1 kOhm) and C2 (100 nF) are the
 debounce filter: fit R2 as 0 Ohm and leave C2 off for none. LED3 lights from SIG1 to INNER2,
 LED4 from SIG2 to INNER, each through 1 kOhm (R3, R4) on its anode side.
 
+The widget is meant for 3.3-5 V rails. Lite-On gives the LEDs' forward voltage as 1.5-2.4 V
+(at 20 mA), so at 5 V each LED draws at most 3.5 mA and its resistor dissipates at most
+12 mW; at 3.3 V the LEDs draw 0.9-1.8 mA and are dim. The 0603 resistors (0.1 W, the usual
+rating) stay within half their rating up to about 8.5 V.
+
 SW1 is an Omron B3F-1000 on KiCad's `Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x`.
 Omron's B3F catalogue (A070-E1-08) joins terminals 1-2 and 3-4 inside the switch, 6.5 mm
 apart, and switches between the pairs, 4.5 mm apart: footprint pads `1` and `2`, one
