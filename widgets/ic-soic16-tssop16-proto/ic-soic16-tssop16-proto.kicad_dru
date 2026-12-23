@@ -1,1 +1,10 @@
 (version 1)
+
+# U1 (SOIC-16, 3.9 mm body) and U2 (SOIC-16W, 7.5 mm body) are alternatives on one site,
+# as upstream's long lands took either body: one is fitted. Their courtyards overlap and
+# U1's lands lie under U2's body; each pin's two lands share its net.
+# one site
+(rule "U1 and U2: one site"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && B.Reference == 'U2') || (A.Reference == 'U2' && B.Reference == 'U1')")
+	(constraint courtyard_clearance (min 0mm)))

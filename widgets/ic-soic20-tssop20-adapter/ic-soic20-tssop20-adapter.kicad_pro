@@ -280,6 +280,11 @@
     "legacy_lib_dir": "",
     "legacy_lib_list": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "305198c6-49bf-5dac-a768-2748619fee6a",
+      "Root"
+    ]
+  ],
   "text_variables": {}
 }
