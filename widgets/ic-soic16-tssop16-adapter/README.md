@@ -8,15 +8,15 @@ Breakout for one 16-pin SOIC or TSSOP chip to two 1x08 2.54 mm headers 15.24 mm
 (0.6 in) apart, so it plugs across a breadboard's centre channel like a 16-pin DIP. Fit
 one chip:
 
-- a SOIC-16 on the front, on U1 (3.9 mm body, JEDEC MS-012, KiCad's `SOIC-16_3.9x9.9mm_P1.27mm`) or U2 (7.5 mm body, SOIC-16W, JEDEC MS-013, `SOIC-16W_7.5x10.3mm_P1.27mm`). U1 and U2 are one site: each pin's two lands sit end to end on one net, as upstream's long lands took either body;
-- or a TSSOP-16 on the back, on U3 (4.4 x 5 mm body, 0.65 mm pitch, JEDEC MO-153, `TSSOP-16_4.4x5mm_P0.65mm`).
+- a SOIC-16 on the front, on U1, KiCad-Master-Lib's `SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm`: upstream's long lands (0.6 x 3.56 mm, 2.0 to 5.56 mm from centre) take either body, 3.9 mm (JEDEC MS-012) or 7.5 mm (SOIC-16W, JEDEC MS-013);
+- or a TSSOP-16 on the back, on U2 (4.4 x 5 mm body, 0.65 mm pitch, JEDEC MO-153, KiCad's `TSSOP-16_4.4x5mm_P0.65mm`).
 
 The lands take any 16-pin chip in these packages, so the nets are named after the SOIC
 pin they carry (`/1` to `/16`). J1 pin k carries SOIC pin k and J2 pin k SOIC pin
 8+k, the DIP order: pin 1 at the top left, counting down the left and up the right.
 
 The TSSOP is mounted under the board, so its pins run the other way round: TSSOP pin k is
-on the header pin that carries SOIC pin 17-k (U3 pin 1 is on J2's top pin,
+on the header pin that carries SOIC pin 17-k (U2 pin 1 is on J2's top pin,
 SOIC pin 16). The front silkscreen numbers the corner header pins for the SOIC, the back
 for the TSSOP; the table below gives every pin.
 

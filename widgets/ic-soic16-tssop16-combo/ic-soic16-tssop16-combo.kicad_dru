@@ -1,1 +1,22 @@
 (version 1)
+
+# KiCad-Master-Lib's round-pad headers bring courtyards that the Eagle parts lacked, and the
+# upstream layout puts the prototyping holes closer than the courtyards' margins. Each rule
+# names one pair of footprints by reference, with the reason the parts fit; every other pair
+# keeps the board's courtyard check. tests/test_widget_bodies.py holds each named pair's
+# bodies (their fabrication outlines) 0.05 mm apart, or at the `body gap` a rule states, and
+# keeps either part's SMD pads from under the other's body.
+
+# H1 and H3, the two rows of the 2x5 prototyping holes, are 2.54 mm apart: header bodies on
+# the grid abut.
+# body gap: 0mm
+(rule "H1 and H3"
+	(severity ignore)
+	(condition "(A.Reference == 'H1' && B.Reference == 'H3') || (A.Reference == 'H3' && B.Reference == 'H1')")
+	(constraint courtyard_clearance (min 0mm)))
+
+# H1's header body ends 0.25 mm before U1's 7.5 x 10.3 mm body; U1's lands start below it.
+(rule "H1 and U1"
+	(severity ignore)
+	(condition "(A.Reference == 'H1' && B.Reference == 'U1') || (A.Reference == 'U1' && B.Reference == 'H1')")
+	(constraint courtyard_clearance (min 0mm)))
