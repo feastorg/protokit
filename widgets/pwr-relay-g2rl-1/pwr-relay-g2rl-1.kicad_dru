@@ -1,0 +1,22 @@
+(version 1)
+
+# The relay's contacts may switch mains (Omron rates the G2RL-1 at 250 VAC) while the coil
+# side plugs into a breadboard. Omron gives the relay 8 mm of clearance and creepage between
+# coil and contacts; the board keeps the same between the copper of the contact nets and
+# every other copper item, on both layers.
+(rule "contacts to coil side"
+	(condition "(A.NetName == '/COM' || A.NetName == '/NO' || A.NetName == '/NC') && B.NetName != '/COM' && B.NetName != '/NO' && B.NetName != '/NC'")
+	(constraint clearance (min 8mm)))
+
+# COM, NO and NC keep 2.4 mm from each other: the contact pours are filled 2.5 mm apart, and
+# J2's stock land (2.6 mm pads on a 5.08 mm pitch) leaves 2.48 mm between its pads.
+(rule "contacts apart"
+	(condition "(A.NetName == '/COM' || A.NetName == '/NO' || A.NetName == '/NC') && (B.NetName == '/COM' || B.NetName == '/NO' || B.NetName == '/NC') && A.NetName != B.NetName")
+	(constraint clearance (min 2.4mm)))
+
+# An exception to thermal reliefs on through-hole pads: the six contact pads carry the
+# relay's 12 A, and thermal spokes would narrow that path to the spokes (at J2's NO pad two
+# spokes of about 1.1 mm on each layer). They join their pours solid.
+(rule "contact pads solid"
+	(condition "(A.memberOfFootprint('K1') && (A.Pad_Number == '11' || A.Pad_Number == '12' || A.Pad_Number == '14')) || A.memberOfFootprint('J2')")
+	(constraint zone_connection solid))
