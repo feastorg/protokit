@@ -279,7 +279,7 @@
 				)
 			)
 		)
-		(property "Value" "MKDS 1,5/3-5,08"
+		(property "Value" "MKDS 1,5/ 3-5,08"
 			(at 5.08 5.72 90)
 			(layer "F.Fab")
 			(effects
@@ -1348,7 +1348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/86455/1n4148ws.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

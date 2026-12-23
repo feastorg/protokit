@@ -159,7 +159,9 @@ board stores.
   edge), and a part with no outline
   fails unless it is only non-plated holes (the programmer widgets, #53). Thermal
   reliefs stay on through-hole pads: a starved thermal whose key can be written is
-  excluded with its reason instead.
+  excluded with its reason instead. A pad carrying a widget's rated current may join its
+  pour solid by a rule in the widget's `.kicad_dru` that names the pads and says why
+  (pwr-relay-g2rl-1's contact pads).
 - ERC is not excluded: an ERC error is fixed in the schematic, with a no-connect flag on
   a pin left open or a power flag on a net a connector supplies. ERC lists every
   exclusion as excluded whether it matches a violation or not, so the check could not
