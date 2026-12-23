@@ -42,8 +42,8 @@
 # the pads of each footprint a track joins; a bridge to any other item (a via, the pin
 # headers, a logo, a track with its own mask opening) still fails.
 # tests/test_mask_bridges.py holds what the rule hides: every track inside a pad's
-# opening touches that pad's copper, and no two pads share a mask web below the board's
-# minimum.
+# opening touches that pad's copper, or a track that does, and no two pads share a mask
+# web below the board's minimum.
 (rule "Tracks into pads"
 	(severity ignore)
 	(condition "(A.Type == 'Track' && !A.Soldermask) || (A.Type == 'Pad' && (A.memberOfFootprint('KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:Bus_TH_1x2_2.54mm') || A.memberOfFootprint('KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm') || A.memberOfFootprint('KMLib_Proto:Grid_TH_SquarePad_5x4_2.54mm') || A.memberOfFootprint('KMLib_Proto:JTAG_Connector_2x5') || A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') || A.memberOfFootprint('KMLib_Proto:Mini-B_USB_NOSILK') || A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SOIC_1.27mm_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SOT-23-6_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SOT89-3_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SSOP_0.65mm_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:Tactile_Button_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:UEXT-M_Connector_2x5') || A.memberOfFootprint('TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal') || A.memberOfFootprint('TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x04_P3.50mm_Horizontal')))")
