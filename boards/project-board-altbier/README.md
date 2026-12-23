@@ -22,7 +22,16 @@ board's 0.051 mm pad-to-mask clearance, the mask web between neighbouring
 pads is 0.148 mm, under the board's 0.25 mm minimum web width, so DRC reports
 those pad pairs as `solder_mask_bridge` too.
 
-There are more of these than the 199 KiCad lists. The mask is left as drawn.
+The mask is left as drawn. `project-board-altbier.kicad_dru` ignores these
+bridges between the tracks and the pads of the footprints they join, and
+`tests/test_mask_bridges.py` holds what DRC then no longer sees: every track
+inside a pad's opening touches the pad, and only the TSSOP-20's and the
+Micro-B's own lands share a web under the minimum. A bridge to an item outside
+the named tracks and pads still fails DRC. Nothing guards new copper that
+touches named copper, such as a track under mask joining two bus pads of one
+footprint: it passes DRC and the test, and touching no-net copper raises no
+clearance error either. One track end stops 0.021 mm short of Micro-B pad 6, inside
+its opening; the test lists it, and it is left as drawn.
 
 ## Acknowlegement
 

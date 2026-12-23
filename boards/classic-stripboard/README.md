@@ -12,7 +12,13 @@ opening, so the strip is bare copper, and each hole is an untented via on a
 strip. KiCad's DRC treats any
 two no-net items as different nets, so it reports a `solder_mask_bridge`
 wherever a via and its strip, or two tracks of one strip, share that opening.
-There are more of these than the 199 KiCad lists. The mask is left as drawn.
+The mask is left as drawn: `32x48/classic-stripboard_32x48.kicad_dru` ignores
+those bridges between the strips' open-mask 0.75 mm tracks and the 1.524 mm
+vias, and `tests/test_mask_bridges.py` holds every such pair to copper that
+touches. A bridge to an item outside those two sets still fails DRC. Nothing
+guards new copper that touches the strips, such as an open-mask track joining
+two strips: it passes DRC and the test, and touching no-net copper raises no
+clearance error either.
 
 Every via joins only its F.Cu strip, which is how a stripboard is built, so
 DRC also reports each as `via_dangling`, again more than it lists.

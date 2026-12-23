@@ -122,7 +122,8 @@ board stores.
   its `.kicad_pro`, as protoplus's node pads are (#48). The rule is `(severity ignore)`
   and scoped to pairs between pads of that footprint
   (`A.memberOfFootprint('<lib>:<name>') && B.memberOfFootprint(...)`), never to a type
-  board-wide, so every other item keeps the board's rules; it lists each constraint the
+  board-wide (except `bridged_mask`, which cannot be scoped to pairs: see below), so
+  every other item keeps the board's rules; it lists each constraint the
   pairs trip, since KiCad reports a pair silenced under one constraint under the next
   it fails (until KiCad-Master-Lib numbered protoplus's tabs, the tabs over their holes'
   rings that KiCad reported as `clearance` moved to `hole_clearance`).
@@ -138,6 +139,17 @@ board stores.
   for every pair the condition matches, so the condition is as narrow as pad properties
   allow (`A.Pad_Number`, `A.Pad_Type`) and a test holds what it cannot
   (`tests/test_olimex_smt.py`: one site per package matched by library id).
+- `bridged_mask` cannot be scoped to pairs: KiCad 10 evaluates it for each item of a
+  bridge on its own, with no `B` (`drc_test_provider_solder_mask.cpp`), and ignores
+  the bridge only when both items' rules say `(severity ignore)`, or when one item is a
+  bare mask opening with no copper. A `B.` term never matches, so a rule naming both
+  items silences nothing (#65). The no-netlist boards' solder mask bridges, where
+  every drawn joint shares a mask opening between two no-net items, are ignored by a
+  rule naming the items those joints use (the tracks under mask and the pads of each
+  footprint a track joins; the stripboard's strips and holes by width and size), so a
+  bridge to an item outside those sets still fails. `tests/test_mask_bridges.py` holds what such a
+  rule hides: every pair KiCad would check for a bridge is copper that touches, apart
+  from the fine-pitch lands and the short track ends it lists (#86).
 - A `.kicad_dru` rule stands in for a `.kicad_pro` exclusion only where the marker's key
   cannot be derived by hand. kicad-cli's report gives a marker's items but not the
   marker's own position, which the key starts with. For a `courtyards_overlap` the
