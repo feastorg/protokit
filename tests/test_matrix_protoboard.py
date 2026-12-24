@@ -97,9 +97,9 @@ class MatrixProtoboardTest(unittest.TestCase):
                     self.assertEqual(placed(text, name), [], name)
 
     def test_two_sided_holes_and_pads_have_copper_on_both_faces(self):
-        for folder, text, side, *_ in self.each():
-            if side != "twoside":
-                continue
+        folders = [folder for folder, _, side, *_ in self.each() if side == "twoside"] + ["unitcell"]
+        for folder in folders:
+            text = self.boards[folder]
             with self.subTest(folder):
                 hole = SETS["twoside"][0]
                 for name in SETS["twoside"]:
