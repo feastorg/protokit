@@ -8,11 +8,14 @@ DRC checks no track clearance on this no-net board (#96), so this test also hold
 tracks past the SSOP strips' widened holes to their gap."""
 
 import re
+import sys
 import unittest
 from pathlib import Path
 
 from pkidl.sexpr import find, find_all, parse
-from test_mask_bridges import gap, items
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from test_mask_bridges import gap, items  # noqa: E402
 
 BOARD = (Path(__file__).resolve().parent.parent / "boards" / "project-board-olimex-smt"
          / "project-board-olimex-smt.kicad_pcb")
@@ -61,7 +64,7 @@ class OlimexSmtTest(unittest.TestCase):
         # which leave a 1.14 mm band to the next strip's holes. Two 0.2032 mm tracks share
         # each band, so the three gaps are 0.2445 mm, under the board's 0.254 mm clearance.
         # The leftmost strip's band ends at a column of 1.524 mm vias at x = 104.63474
-        # instead, 1.1034 mm wide, so its gaps are 0.2323 mm. Every item on this board is on
+        # instead, 1.1033 mm wide, so its gaps are 0.2323 mm. Every item on this board is on
         # no net, and KiCad 10 skips track clearance between items of one net, so DRC does
         # not check these gaps (#96). This test does: each hole 1-4, and each track joined to
         # holes 1-3, keeps the gap to all copper it is not joined to.
@@ -73,7 +76,8 @@ class OlimexSmtTest(unittest.TestCase):
         self.assertEqual(len(sites), 23)
         for x, y in sites:
             least = 0.232 if x == sites[0][0] else 0.244
-            box = (x - 2.6, y + 4.0, x + 1.2, y + 18.8)
+            # hole 1's copper reaches y + 18.73; the box reaches past it by more than the gap
+            box = (x - 2.6, y + 4.0, x + 1.2, y + 19.1)
             near = [it for it in everything
                     if it.box[0] < box[2] and it.box[2] > box[0] and it.box[1] < box[3] and it.box[3] > box[1]]
             group = list(range(len(near)))
