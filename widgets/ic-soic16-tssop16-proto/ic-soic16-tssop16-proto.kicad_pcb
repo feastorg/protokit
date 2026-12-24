@@ -140,7 +140,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -203,7 +203,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -266,7 +266,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -329,7 +329,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -392,7 +392,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -455,7 +455,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -518,7 +518,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -581,7 +581,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -645,7 +645,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -708,7 +708,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -771,7 +771,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -834,7 +834,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -897,7 +897,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -960,7 +960,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1023,7 +1023,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1086,7 +1086,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1149,7 +1149,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1212,7 +1212,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1275,7 +1275,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1338,7 +1338,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1401,7 +1401,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1464,7 +1464,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1827,7 +1827,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1890,7 +1890,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -1953,7 +1953,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2016,7 +2016,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2079,7 +2079,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2142,7 +2142,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2206,7 +2206,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2269,7 +2269,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2332,7 +2332,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2395,7 +2395,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2458,7 +2458,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2521,7 +2521,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2584,7 +2584,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2647,7 +2647,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2710,7 +2710,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2773,7 +2773,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2836,7 +2836,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2899,7 +2899,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -2962,7 +2962,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3025,7 +3025,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3088,7 +3088,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3151,7 +3151,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3214,7 +3214,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3277,7 +3277,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3340,7 +3340,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3403,7 +3403,7 @@
 				)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3470,7 +3470,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -3537,7 +3537,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -3604,7 +3604,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -3671,7 +3671,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3738,7 +3738,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -3805,7 +3805,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3873,7 +3873,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -3940,7 +3940,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4007,7 +4007,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4074,7 +4074,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4141,7 +4141,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4208,7 +4208,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -4495,7 +4495,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -4562,7 +4562,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -4629,7 +4629,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4696,7 +4696,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -4763,7 +4763,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -4830,7 +4830,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4897,7 +4897,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -4964,7 +4964,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -5031,7 +5031,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -5098,7 +5098,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -5165,7 +5165,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -5232,7 +5232,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5299,7 +5299,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5366,7 +5366,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5433,7 +5433,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5500,7 +5500,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5567,7 +5567,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -5635,7 +5635,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5922,7 +5922,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -5989,7 +5989,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -6056,7 +6056,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6123,7 +6123,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6190,7 +6190,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -6257,7 +6257,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -6324,7 +6324,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -6391,7 +6391,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6458,7 +6458,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -6525,7 +6525,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -6592,7 +6592,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6659,7 +6659,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6726,7 +6726,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6793,7 +6793,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6860,7 +6860,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6927,7 +6927,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -6994,7 +6994,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -7453,7 +7453,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -7520,7 +7520,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -7587,7 +7587,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -7654,7 +7654,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -7721,7 +7721,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -7788,7 +7788,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -7855,7 +7855,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -7922,7 +7922,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -7989,7 +7989,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8056,7 +8056,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8123,7 +8123,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -8190,7 +8190,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -8257,7 +8257,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8324,7 +8324,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -8391,7 +8391,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -8458,7 +8458,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8525,7 +8525,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -8592,7 +8592,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8659,7 +8659,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8726,7 +8726,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -8793,7 +8793,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8860,7 +8860,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8927,7 +8927,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -8994,7 +8994,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -9061,7 +9061,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -9128,7 +9128,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -9195,7 +9195,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -9262,7 +9262,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -9329,7 +9329,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -9396,7 +9396,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -9463,7 +9463,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0)
@@ -9530,7 +9530,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)
@@ -9597,7 +9597,7 @@
 				(justify mirror)
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd rect
 			(at 0 0 180)

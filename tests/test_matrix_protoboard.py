@@ -101,12 +101,23 @@ class MatrixProtoboardTest(unittest.TestCase):
             if side != "twoside":
                 continue
             with self.subTest(folder):
+                hole = SETS["twoside"][0]
                 for name in SETS["twoside"]:
                     self.assertTrue(placed(text, name), name)
                     for fp in placed(text, name):
-                        for pad in blocks(fp, "pad", "\t\t"):
-                            self.assertRegex(pad, r'\(layers "\*\.Cu"')
+                        pads = blocks(fp, "pad", "\t\t")
+                        for pad in pads:
                             self.assertNotIn("(padstack", pad)
+                        if name == hole:
+                            self.assertEqual(len(pads), 1)
+                            self.assertRegex(pads[0], r'\(layers "\*\.Cu"')
+                            continue
+                        # no hole joins the faces, so each face has its own pad, the same shape (#92)
+                        self.assertEqual(sorted(re.search(r"\(layers ([^)]*)\)", p).group(1) for p in pads),
+                                         ['"B.Cu" "B.Mask"', '"F.Cu" "F.Mask"'], name)
+                        self.assertTrue(all(p.startswith('(pad "1" smd ') for p in pads), name)
+                        self.assertEqual(len({re.sub(r'\(layers [^)]*\)|\(uuid "[^"]*"\)', "", p)
+                                              for p in pads}), 1, name)
 
     def test_one_sided_holes_ring_the_back_thinly_in_a_wide_mask_opening(self):
         for folder, text, side, rows, cols, *_ in self.each():
