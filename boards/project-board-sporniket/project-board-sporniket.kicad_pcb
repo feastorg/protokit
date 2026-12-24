@@ -141,7 +141,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065333296")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -502,7 +502,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000653332be")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -863,7 +863,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000653332e6")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -1224,7 +1224,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006533330e")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -1585,7 +1585,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065333336")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -1946,7 +1946,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006533335e")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -2307,7 +2307,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006520d0ca")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -2668,7 +2668,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006520d0f2")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -3029,7 +3029,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006520d11a")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -3390,7 +3390,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006520d142")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -3751,7 +3751,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006520d16a")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -4112,7 +4112,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006520d192")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -4473,7 +4473,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065577ade")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -4834,7 +4834,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065577b06")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -5195,7 +5195,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065577b2e")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -5556,7 +5556,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065577b56")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -5917,7 +5917,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065577b7e")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -6278,7 +6278,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-000065577ba6")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -6639,7 +6639,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632a9318")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -7000,7 +7000,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632a9340")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -7361,7 +7361,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632a9368")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -7722,7 +7722,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632a9390")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -8083,7 +8083,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632a93b8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -8444,7 +8444,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632a93e0")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -9193,7 +9193,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632ca061")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -9554,7 +9554,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000632d0006")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 270)
@@ -9663,7 +9663,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006ad30c4f")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -10024,7 +10024,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006ad30c55")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 90)
@@ -10133,7 +10133,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006b38ca29")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -10494,7 +10494,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006b38ca2f")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 270)
@@ -10603,7 +10603,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006b38cac2")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -10964,7 +10964,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006b38cac8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 90)

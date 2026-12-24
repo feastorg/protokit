@@ -125,7 +125,10 @@ board stores.
   board-wide (except `bridged_mask`, which cannot be scoped to pairs: see below), so
   every other item keeps the board's rules. `via_dangling` has no `B` either, so
   classic-stripboard's rule names its hole vias by size and drill, and
-  `tests/test_classic_stripboard.py` holds what it hides (#92). A pair rule lists each
+  `tests/test_classic_stripboard.py` holds what it hides (#92). Silkscreen clipped by a
+  mask opening (`silk_over_copper` on a board with a mask web) has no `B` and no key a
+  hand can write; project-board-olimex-smt's footprint-wide rule for it is described
+  below, with the `.kicad_dru` rules that stand in for exclusions. A pair rule lists each
   constraint the pairs trip, since KiCad reports a pair silenced under one constraint under the next
   it fails (until KiCad-Master-Lib numbered protoplus's tabs, the tabs over their holes'
   rings that KiCad reported as `clearance` moved to `hole_clearance`).
@@ -161,7 +164,18 @@ board stores.
   `drc_test_provider_zone_connections.cpp`), not at the pad. Such a rule names its footprints by
   reference (`A.Reference == 'U1' && B.Reference == 'U2'`, both ways round; a pad as
   `A.memberOfFootprint('J1') && A.Pad_Number == '6'`), so a renamed part falls back to
-  DRC's check rather than slipping past it, and its comment gives the reason.
+  DRC's check rather than slipping past it, and its comment gives the reason. On a board
+  with a solder mask minimum web, a `silk_over_copper` marker sits where the silkscreen
+  item first meets the mask's triangulated fill (`testSilkToMaskClearance` in
+  `drc_test_provider_solder_mask.cpp`), so project-board-olimex-smt ignores
+  `silk_clearance` on the mask layer (`(layer "F.Mask")`) for the graphics of four
+  footprints and for 20 board lines named by start and end point, which
+  `tests/test_olimex_smt.py` holds to one shape each (#92). Those footprints' references
+  are blank or REF**, so the rule names them by library id and covers every copy's
+  graphics against any opening. KiCad checks silk to the board edge under the same
+  constraint with no layer, where a rule's layer does not filter, so each condition
+  starts `!(B.Layer == 'Edge.Cuts') &&`, which holds when B is absent, as in the mask
+  check (`B.Layer != 'Edge.Cuts'` does not).
   `tests/test_widget_bodies.py` reads each widget's rule file as s-expressions, however a
   rule is laid out, and fails one whose `(rule` count it cannot match. It holds every
   pair a `courtyard_clearance` rule's condition matches: the parts' bodies, read from
