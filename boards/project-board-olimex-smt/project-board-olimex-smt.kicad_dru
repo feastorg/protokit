@@ -21,6 +21,14 @@
 	(condition "A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') && B.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
 	(constraint clearance (min 0.2mm)))
 
+# Plated holes: JLCPCB's minimum annular ring for a plated hole on a 2-layer board is
+# 0.18 mm. The board's via annular minimum (0.1 mm) is the only ring check KiCad applies
+# without a rule, and it passed the SSOP strips' 0.15 mm rings (#95). This rule holds
+# every plated through-hole pad to 0.18 mm; the vias keep the board setting.
+(rule "Plated hole rings"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.18mm)))
+
 # SSOP 0.65 mm: 23 strips sit side by side at 2.54 mm and their lands continue across
 # each of the 22 seams, pad 1 of one strip 0.24 mm from pad 4 of the next (pad 8 from
 # pad 5). Only those seam pairs are relaxed; lands within a strip keep 0.254 mm.
