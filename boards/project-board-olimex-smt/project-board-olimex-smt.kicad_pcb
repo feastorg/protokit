@@ -13108,7 +13108,7 @@
 			)
 		)
 		(fp_text user "64"
-			(at 1.016 1.27 0)
+			(at 1.061 1.27 0)
 			(layer "F.SilkS")
 			(uuid "52cfb43c-ec89-4308-9955-a05231e1a3d5")
 			(effects
@@ -25874,7 +25874,7 @@
 		(descr "LQFP64: plastic low profile quad flat package; 64 leads; body 14 x 14 x 1.4 mm(see NXP sot791-1_po.pdf and sot791-1_fr.pdf)")
 		(tags "QFP 0.8")
 		(property "Reference" "REF**"
-			(at 0 9.65 0)
+			(at 0 9.95 0)
 			(layer "B.SilkS")
 			(uuid "125bd182-4b84-4626-820b-4172f362ac53")
 			(effects
@@ -26142,7 +26142,7 @@
 			)
 		)
 		(fp_text user "64"
-			(at 5.588 -5.969 0)
+			(at 5.588 -5.819 0)
 			(layer "B.SilkS")
 			(uuid "7cf83b5d-956c-4484-8b8e-29beb76026b2")
 			(effects

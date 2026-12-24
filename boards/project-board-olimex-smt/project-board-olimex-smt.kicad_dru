@@ -48,3 +48,39 @@
 	(severity ignore)
 	(condition "(A.Type == 'Track' && !A.Soldermask) || (A.Type == 'Pad' && (A.memberOfFootprint('KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:Bus_TH_1x2_2.54mm') || A.memberOfFootprint('KMLib_Proto:Grid_TH_SquarePad_4x4_2.54mm') || A.memberOfFootprint('KMLib_Proto:Grid_TH_SquarePad_5x4_2.54mm') || A.memberOfFootprint('KMLib_Proto:JTAG_Connector_2x5') || A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64') || A.memberOfFootprint('KMLib_Proto:Mini-B_USB_NOSILK') || A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SOIC_1.27mm_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SOT-23-6_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SOT89-3_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SSOP_0.65mm_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:Tactile_Button_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:UEXT-M_Connector_2x5') || A.memberOfFootprint('TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal') || A.memberOfFootprint('TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x04_P3.50mm_Horizontal')))")
 	(constraint bridged_mask))
+
+# Silkscreen clipped by mask openings. The board's solder mask minimum web makes DRC check
+# each silkscreen item against the mask openings (silk_clearance on the mask layer, with
+# no B), and the fab outputs subtract the mask from the silkscreen, so an item crossing
+# an opening prints clipped at its edge. A marker's position is where the item first
+# meets the mask's triangulated fill, which the report does not give, so these cannot be
+# .kicad_pro exclusions. Only silk-to-mask is ignored, for the items named: silkscreen
+# overlap, edge clearance and every other item's clipping are still checked.
+# tests/test_olimex_smt.py holds the lines named below to one line each.
+
+# The library footprints' own graphics cross their mask openings on every copy: the
+# SOT-23-6's two body lines across the ends of its lands, the SD socket's two crosshairs,
+# drawn inside its two non-plated locating holes and so never printed, and the TQFP's and
+# the LQFP's corner marks along their outer lands. Their text keeps the check.
+(rule "Footprint outlines across their own lands, front"
+	(layer "F.Mask")
+	(severity ignore)
+	(condition "A.Type == 'Graphic' && (A.memberOfFootprint('KMLib_Proto:SOT-23-6_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad'))")
+	(constraint silk_clearance (min 0mm)))
+
+(rule "Footprint outlines across their own lands, back"
+	(layer "B.Mask")
+	(severity ignore)
+	(condition "A.Type == 'Graphic' && A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64')")
+	(constraint silk_clearance (min 0mm)))
+
+# The GND boxes around the four diagonal pad pairs and the four VDD corner outlines of the
+# QFP breakout: 20 board lines, named by their start points, pass the breakout's pads
+# and touch their mask openings, 0.0508 mm larger than the copper, by a sliver (at most
+# 0.008 mm2 of a line, measured on the plots). A line that moves, or a new one, is
+# checked again.
+(rule "GND and VDD outlines along the rotated pads"
+	(layer "F.Mask")
+	(severity ignore)
+	(condition "A.Type == 'Graphic' && ((A.Start_X == 141.31474mm && A.Start_Y == 84.80322mm) || (A.Start_X == 142.58474mm && A.Start_Y == 45.43322mm) || (A.Start_X == 143.85474mm && A.Start_Y == 49.24322mm) || (A.Start_X == 143.85474mm && A.Start_Y == 82.26322mm) || (A.Start_X == 145.12474mm && A.Start_Y == 47.97322mm) || (A.Start_X == 145.12474mm && A.Start_Y == 83.53322mm) || (A.Start_X == 146.39474mm && A.Start_Y == 51.78322mm) || (A.Start_X == 146.39474mm && A.Start_Y == 79.72322mm) || (A.Start_X == 147.66474mm && A.Start_Y == 50.51322mm) || (A.Start_X == 147.66474mm && A.Start_Y == 80.99322mm) || (A.Start_X == 175.60474mm && A.Start_Y == 50.51322mm) || (A.Start_X == 175.60474mm && A.Start_Y == 80.99322mm) || (A.Start_X == 176.87474mm && A.Start_Y == 51.78322mm) || (A.Start_X == 176.87474mm && A.Start_Y == 79.72322mm) || (A.Start_X == 178.14474mm && A.Start_Y == 47.97322mm) || (A.Start_X == 178.14474mm && A.Start_Y == 83.53322mm) || (A.Start_X == 179.41474mm && A.Start_Y == 49.24322mm) || (A.Start_X == 179.41474mm && A.Start_Y == 82.26322mm) || (A.Start_X == 180.68474mm && A.Start_Y == 45.43322mm) || (A.Start_X == 180.68474mm && A.Start_Y == 86.07322mm))")
+	(constraint silk_clearance (min 0mm)))

@@ -161,7 +161,13 @@ board stores.
   `drc_test_provider_zone_connections.cpp`), not at the pad. Such a rule names its footprints by
   reference (`A.Reference == 'U1' && B.Reference == 'U2'`, both ways round; a pad as
   `A.memberOfFootprint('J1') && A.Pad_Number == '6'`), so a renamed part falls back to
-  DRC's check rather than slipping past it, and its comment gives the reason.
+  DRC's check rather than slipping past it, and its comment gives the reason. On a board
+  with a solder mask minimum web, a `silk_over_copper` marker sits where the silkscreen
+  item first meets the mask's triangulated fill (`testSilkToMaskClearance` in
+  `drc_test_provider_solder_mask.cpp`), so project-board-olimex-smt ignores the
+  constraint on the mask layer (`(layer "F.Mask")`, `silk_clearance`) for the graphics
+  of the footprints that cross their own openings and for board lines named by start
+  point, which `tests/test_olimex_smt.py` holds to one line each (#92).
   `tests/test_widget_bodies.py` reads each widget's rule file as s-expressions, however a
   rule is laid out, and fails one whose `(rule` count it cannot match. It holds every
   pair a `courtyard_clearance` rule's condition matches: the parts' bodies, read from
