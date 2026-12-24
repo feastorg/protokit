@@ -54,33 +54,40 @@
 # no B), and the fab outputs subtract the mask from the silkscreen, so an item crossing
 # an opening prints clipped at its edge. A marker's position is where the item first
 # meets the mask's triangulated fill, which the report does not give, so these cannot be
-# .kicad_pro exclusions. Only silk-to-mask is ignored, for the items named: silkscreen
-# overlap, edge clearance and every other item's clipping are still checked.
-# tests/test_olimex_smt.py holds the lines named below to one line each.
+# .kicad_pro exclusions. The rules name the mask layers, so silkscreen overlap (checked on
+# the silkscreen layer) and silk-to-copper keep their checks for these items. KiCad 10
+# checks silk to the board edge under the same constraint with no layer
+# (drc_test_provider_edge_clearance.cpp), where a rule's layer does not filter, so each
+# condition also refuses a board-edge B: `!(B.Layer == 'Edge.Cuts')`, written so that it
+# holds when B is absent, as it is in the mask check (`B.Layer != 'Edge.Cuts'` would not).
+# tests/test_olimex_smt.py holds each line named below to one silkscreen shape.
 
 # The library footprints' own graphics cross their mask openings on every copy: the
 # SOT-23-6's two body lines across the ends of its lands, the SD socket's two crosshairs,
 # drawn inside its two non-plated locating holes and so never printed, and the TQFP's and
-# the LQFP's corner marks along their outer lands. Their text keeps the check.
-(rule "Footprint outlines across their own lands, front"
+# the LQFP's corner marks along their outer lands. The references are blank or REF**, so
+# the rules name the footprints by library id. They cover every graphic of those four
+# footprints against any mask opening, on every copy: a copy moved onto other pads, or a
+# library change to those graphics, would not be flagged. Their text keeps the check.
+(rule "Graphics of four footprints over mask openings, front"
 	(layer "F.Mask")
 	(severity ignore)
-	(condition "A.Type == 'Graphic' && (A.memberOfFootprint('KMLib_Proto:SOT-23-6_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad'))")
+	(condition "!(B.Layer == 'Edge.Cuts') && A.Type == 'Graphic' && (A.memberOfFootprint('KMLib_Proto:SOT-23-6_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad') || A.memberOfFootprint('KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad'))")
 	(constraint silk_clearance (min 0mm)))
 
-(rule "Footprint outlines across their own lands, back"
+(rule "Graphics of four footprints over mask openings, back"
 	(layer "B.Mask")
 	(severity ignore)
-	(condition "A.Type == 'Graphic' && A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64')")
+	(condition "!(B.Layer == 'Edge.Cuts') && A.Type == 'Graphic' && A.memberOfFootprint('KMLib_Proto:LQFP_0.8mm_32-64')")
 	(constraint silk_clearance (min 0mm)))
 
 # The GND boxes around the four diagonal pad pairs and the four VDD corner outlines of the
-# QFP breakout: 20 board lines, named by their start points, pass the breakout's pads
-# and touch their mask openings, 0.0508 mm larger than the copper, by a sliver (at most
-# 0.008 mm2 of a line, measured on the plots). A line that moves, or a new one, is
-# checked again.
+# QFP breakout: 20 board lines, each named by its start and end points, pass the
+# breakout's pads and touch their mask openings, 0.0508 mm larger than the copper, by a
+# sliver (at most 0.008 mm2 of a line, measured on the plots). A line with either end
+# moved, or any other shape, is checked again; the test holds each name to one shape.
 (rule "GND and VDD outlines along the rotated pads"
 	(layer "F.Mask")
 	(severity ignore)
-	(condition "A.Type == 'Graphic' && ((A.Start_X == 141.31474mm && A.Start_Y == 84.80322mm) || (A.Start_X == 142.58474mm && A.Start_Y == 45.43322mm) || (A.Start_X == 143.85474mm && A.Start_Y == 49.24322mm) || (A.Start_X == 143.85474mm && A.Start_Y == 82.26322mm) || (A.Start_X == 145.12474mm && A.Start_Y == 47.97322mm) || (A.Start_X == 145.12474mm && A.Start_Y == 83.53322mm) || (A.Start_X == 146.39474mm && A.Start_Y == 51.78322mm) || (A.Start_X == 146.39474mm && A.Start_Y == 79.72322mm) || (A.Start_X == 147.66474mm && A.Start_Y == 50.51322mm) || (A.Start_X == 147.66474mm && A.Start_Y == 80.99322mm) || (A.Start_X == 175.60474mm && A.Start_Y == 50.51322mm) || (A.Start_X == 175.60474mm && A.Start_Y == 80.99322mm) || (A.Start_X == 176.87474mm && A.Start_Y == 51.78322mm) || (A.Start_X == 176.87474mm && A.Start_Y == 79.72322mm) || (A.Start_X == 178.14474mm && A.Start_Y == 47.97322mm) || (A.Start_X == 178.14474mm && A.Start_Y == 83.53322mm) || (A.Start_X == 179.41474mm && A.Start_Y == 49.24322mm) || (A.Start_X == 179.41474mm && A.Start_Y == 82.26322mm) || (A.Start_X == 180.68474mm && A.Start_Y == 45.43322mm) || (A.Start_X == 180.68474mm && A.Start_Y == 86.07322mm))")
+	(condition "!(B.Layer == 'Edge.Cuts') && A.Type == 'Graphic' && ((A.Start_X == 141.31474mm && A.Start_Y == 84.80322mm && A.End_X == 142.58474mm && A.End_Y == 86.07322mm) || (A.Start_X == 142.58474mm && A.Start_Y == 45.43322mm && A.End_X == 141.31474mm && A.End_Y == 46.70322mm) || (A.Start_X == 143.85474mm && A.Start_Y == 49.24322mm && A.End_X == 145.12474mm && A.End_Y == 47.97322mm) || (A.Start_X == 143.85474mm && A.Start_Y == 82.26322mm && A.End_X == 145.12474mm && A.End_Y == 83.53322mm) || (A.Start_X == 145.12474mm && A.Start_Y == 47.97322mm && A.End_X == 147.66474mm && A.End_Y == 50.51322mm) || (A.Start_X == 145.12474mm && A.Start_Y == 83.53322mm && A.End_X == 147.66474mm && A.End_Y == 80.99322mm) || (A.Start_X == 146.39474mm && A.Start_Y == 51.78322mm && A.End_X == 143.85474mm && A.End_Y == 49.24322mm) || (A.Start_X == 146.39474mm && A.Start_Y == 79.72322mm && A.End_X == 143.85474mm && A.End_Y == 82.26322mm) || (A.Start_X == 147.66474mm && A.Start_Y == 50.51322mm && A.End_X == 146.39474mm && A.End_Y == 51.78322mm) || (A.Start_X == 147.66474mm && A.Start_Y == 80.99322mm && A.End_X == 146.39474mm && A.End_Y == 79.72322mm) || (A.Start_X == 175.60474mm && A.Start_Y == 50.51322mm && A.End_X == 178.14474mm && A.End_Y == 47.97322mm) || (A.Start_X == 175.60474mm && A.Start_Y == 80.99322mm && A.End_X == 176.87474mm && A.End_Y == 79.72322mm) || (A.Start_X == 176.87474mm && A.Start_Y == 51.78322mm && A.End_X == 175.60474mm && A.End_Y == 50.51322mm) || (A.Start_X == 176.87474mm && A.Start_Y == 79.72322mm && A.End_X == 179.41474mm && A.End_Y == 82.26322mm) || (A.Start_X == 178.14474mm && A.Start_Y == 47.97322mm && A.End_X == 179.41474mm && A.End_Y == 49.24322mm) || (A.Start_X == 178.14474mm && A.Start_Y == 83.53322mm && A.End_X == 175.60474mm && A.End_Y == 80.99322mm) || (A.Start_X == 179.41474mm && A.Start_Y == 49.24322mm && A.End_X == 176.87474mm && A.End_Y == 51.78322mm) || (A.Start_X == 179.41474mm && A.Start_Y == 82.26322mm && A.End_X == 178.14474mm && A.End_Y == 83.53322mm) || (A.Start_X == 180.68474mm && A.Start_Y == 45.43322mm && A.End_X == 181.95474mm && A.End_Y == 46.70322mm) || (A.Start_X == 180.68474mm && A.Start_Y == 86.07322mm && A.End_X == 181.95474mm && A.End_Y == 84.80322mm))")
 	(constraint silk_clearance (min 0mm)))
