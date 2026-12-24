@@ -64,7 +64,6 @@
   "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:silk_edge_clearance": 5,
-   "warning:silk_over_copper": 41,
    "warning:silk_overlap": 12,
    "warning:text_height": 1
   },
