@@ -18,6 +18,17 @@ pads still fails DRC. Nothing guards new copper that touches named copper, such
 as a track under mask joining two bus pads of one footprint: it passes DRC and
 the test, and touching no-net copper raises no clearance error either.
 
+The 23 SSOP strips' holes 1–4 have 1.4 mm pads, a 0.20 mm ring (#95). Between
+two strips' hole columns that leaves a 1.14 mm band, which two 0.2032 mm tracks
+share, so the tracks there sit 0.2445 mm from the pads and from each other,
+under the board's 0.254 mm clearance. The leftmost strip's band ends at a column
+of 1.524 mm vias at x = 104.63474 instead, 1.1034 mm wide, so its gaps are
+0.2323 mm. DRC does not check them on this no-net board (Refs #96); a test does:
+`tests/test_olimex_smt.py` holds each hole 1–4, and each track joined to holes
+1–3, to 0.244 mm from all copper it is not joined to (0.232 mm on the leftmost
+strip). `project-board-olimex-smt.kicad_dru` holds every plated through-hole pad
+to a 0.18 mm annular ring.
+
 ## Acknowledgement
 
 Derived from [github.com/OLIMEX/SMT-PROTOBOARD](https://github.com/OLIMEX/SMT-PROTOBOARD)

@@ -3,11 +3,16 @@ the clearance between two pads of the TQFP, the LQFP and the SD socket to the pa
 own gap, matched by library id: KiCad 10 has no condition for "the same footprint". A
 second copy placed 0.20-0.254 mm from the first would pass DRC, so this test holds the
 board to one site of each. The rule file also ignores silk-to-mask for 20 board outlines
-named by start and end point, and this test holds each name to one front silkscreen line."""
+named by start and end point, and this test holds each name to one front silkscreen line.
+DRC checks no track clearance on this no-net board (#96), so this test also holds the
+tracks past the SSOP strips' widened holes to their gap."""
 
 import re
 import unittest
 from pathlib import Path
+
+from pkidl.sexpr import find, find_all, parse
+from test_mask_bridges import gap, items
 
 BOARD = (Path(__file__).resolve().parent.parent / "boards" / "project-board-olimex-smt"
          / "project-board-olimex-smt.kicad_pcb")
@@ -50,6 +55,58 @@ class OlimexSmtTest(unittest.TestCase):
         for x, y, ex, ey in named:
             at = [(kind, end, layer) for kind, start, end, layer in shapes if start == (float(x), float(y))]
             self.assertEqual(at, [("gr_line", (float(ex), float(ey)), "F.SilkS")], (x, y))
+
+    def test_tracks_past_the_ssop_holes_keep_their_gap(self):
+        # The SSOP strips' holes 1-4 have 1.4 mm pads (a 0.20 mm ring, KiCad-Master-Lib #71),
+        # which leave a 1.14 mm band to the next strip's holes. Two 0.2032 mm tracks share
+        # each band, so the three gaps are 0.2445 mm, under the board's 0.254 mm clearance.
+        # The leftmost strip's band ends at a column of 1.524 mm vias at x = 104.63474
+        # instead, 1.1034 mm wide, so its gaps are 0.2323 mm. Every item on this board is on
+        # no net, and KiCad 10 skips track clearance between items of one net, so DRC does
+        # not check these gaps (#96). This test does: each hole 1-4, and each track joined to
+        # holes 1-3, keeps the gap to all copper it is not joined to.
+        board = parse(BOARD.read_text())
+        everything, _ = items(board)
+        sites = sorted((float(find(fp, "at")[1]), float(find(fp, "at")[2]))
+                       for fp in find_all(board, "footprint")
+                       if str(fp[1]) == "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad")
+        self.assertEqual(len(sites), 23)
+        for x, y in sites:
+            least = 0.232 if x == sites[0][0] else 0.244
+            box = (x - 2.6, y + 4.0, x + 1.2, y + 18.8)
+            near = [it for it in everything
+                    if it.box[0] < box[2] and it.box[2] > box[0] and it.box[1] < box[3] and it.box[3] > box[1]]
+            group = list(range(len(near)))
+
+            def root(i):
+                while group[i] != i:
+                    group[i] = group[group[i]]
+                    i = group[i]
+                return i
+
+            for i, a in enumerate(near):
+                for j in range(i + 1, len(near)):
+                    if a.copper & near[j].copper and gap(a.shape, near[j].shape) <= 1e-9:
+                        group[root(i)] = root(j)
+            holes = {n: i for i, it in enumerate(near)
+                     if it.lib == "KMLib_Proto:SSOP_0.65mm_TH_AnnularPad" and it.copper == {"F", "B"}
+                     and abs(it.shape[0][0][0] - x) < 1e-6 and (n := it.number) in ("1", "2", "3", "4")}
+            self.assertEqual(sorted(holes), ["1", "2", "3", "4"], (x, y))
+            chains = {root(holes[n]) for n in "123"}
+            subjects = [holes[n] for n in "1234"] + [i for i, it in enumerate(near)
+                                                      if it.lib is None and len(it.shape[0]) == 2
+                                                      and root(i) in chains]
+            for i in subjects:
+                for j, b in enumerate(near):
+                    if root(i) == root(j) or not near[i].copper & b.copper:
+                        continue
+                    g = gap(near[i].shape, b.shape)
+                    self.assertGreaterEqual(g, least, (x, y, where_(near[i]), where_(b), round(g, 4)))
+
+
+def where_(it):
+    return (it.lib, it.number, [tuple(round(c, 4) for c in p) for p in it.shape[0]])
+
 
 if __name__ == "__main__":
     unittest.main()
