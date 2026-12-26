@@ -1893,7 +1893,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u"
 			(at 0 -1.68)
 			(layer "B.Fab")
 			(effects

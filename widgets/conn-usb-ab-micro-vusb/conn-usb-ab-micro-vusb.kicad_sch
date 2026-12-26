@@ -3013,7 +3013,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u"
 			(at 31.115 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)

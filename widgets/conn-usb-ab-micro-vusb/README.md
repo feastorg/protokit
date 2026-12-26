@@ -21,8 +21,11 @@ In the third mode the rail is also joined to USB VBUS, so a plugged-in cable fee
   and R1 (1.5 kOhm) pulls USB_D- up to VBUS: the low-speed signalling V-USB uses.
 - U1, on the back, is a MIC2920A in SOT-223. Microchip's (Micrel) MIC2920A datasheet
   (M9999-021505, February 2005) gives its SOT-223 pins as 1 input, 2 ground, 3 output, tab
-  ground: VBUS, GND and VDD here. It requires 10 uF or more on the output (C2),
-  advises 0.1 uF on the input (C1), and stays in regulation down to a 1 mA load: with
+  ground: VBUS, GND and VDD here. It requires 10 uF or more on the output, with an ESR
+  of about 5 Ohm or less, and allows any larger value (p. 8, "External Capacitors"). C2
+  is 22 uF because an 0805 ceramic loses part of its rated capacitance at a 3.3 V bias,
+  so a 10 uF part can fall below that minimum. The datasheet advises 0.1 uF on the
+  input (C1), and U1 stays in regulation down to a 1 mA load: with
   nothing on VDD, the output is not specified. KiCad has no MIC2920A symbol; U1 uses
   `Regulator_Linear:SPX2920M3-3.3_SOT223`, the pin-compatible SPX2920, with the MIC2920A
   as its value.
@@ -73,5 +76,5 @@ have not checked.
 - 1 × MIC2920A-3.3WS (Microchip), SOT-223 ([datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/mic2920.pdf))
 - 2 × TZMC3V6-GS08 (Vishay), 3.6 V zener, MiniMELF ([datasheet](https://www.vishay.com/docs/84122/tzm.pdf))
 - 3 × 0603 resistor: 1.5 kOhm, 2 × 68 Ohm
-- 2 × 0805 capacitor: 100 nF (C1), 10 uF (C2)
+- 2 × 0805 capacitor: 100 nF (C1), 22 uF 6.3 V or more X5R/X7R (C2)
 - 1 × 1x05 2.54 mm pin header, 1 × 2x02 2.54 mm pin header
