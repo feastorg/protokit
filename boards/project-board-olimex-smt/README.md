@@ -16,8 +16,10 @@ holds what DRC then no longer sees: every track inside a pad's opening touches
 the pad, or a track that does. A bridge to an item outside the named tracks and
 pads still fails DRC. New copper that touches named copper, such as a track
 under mask joining two bus pads of one footprint, passes DRC and that test;
-`tests/test_copper_clearance.py` catches it only as two connected copper groups
-becoming one.
+`tests/test_copper_clearance.py` catches it as a change in the board's
+connected copper groups, which it holds by count and by size. A short slips
+through only together with other copper changes that rebuild exactly the same
+group sizes.
 
 The 23 SSOP strips' holes 1–4 have 1.4 mm pads, a 0.20 mm ring (#95). Between
 two strips' hole columns that leaves a 1.14 mm band, which two 0.2032 mm tracks
@@ -30,8 +32,9 @@ of 1.524 mm vias at x = 104.63474 instead, 1.1033 mm wide, so its gaps are
 strip). `project-board-olimex-smt.kicad_dru` holds every plated through-hole pad
 to a 0.18 mm annular ring.
 
-DRC measures no gap from a track or via to anything on this board (#96).
-`tests/test_copper_clearance.py` measures every such gap against the 0.254 mm
+DRC measures no gap from a track or via on this board to a pad, track or via,
+and none from a track or via to a hole (#96). `tests/test_copper_clearance.py`
+measures every such gap against the 0.254 mm
 clearance, and `checks/no-net-clearance.json` accepts the 943 item pairs under
 it as 30 families, each with its gap and pair count: the band past holes 1–4
 above; the SSOP strips' other tracks and vias, as the original design draws
@@ -39,7 +42,8 @@ them on every strip (0.1778 mm between the tracks of lands 7 and 8, and
 0.227 to 0.2539 mm from tracks to the land vias); the tracks escaping between
 the TQFP's 0.5 mm lands and the TQFP and LQFP fan-out (0.195 to 0.252 mm); and
 one SD socket track (0.2474 mm). All are above JLCPCB's 0.10 mm minimum
-spacing.
+track spacing and its pad-to-track clearance, "Min. 0.1 mm (stay well above if
+possible)".
 
 ## Acknowledgement
 

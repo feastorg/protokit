@@ -2,9 +2,11 @@
 
 KiCad 10's DRC skips a track or via against any item of its own net
 (`testTrackClearances` in drc_test_provider_copper_clearance.cpp, 10.0.4), and items on
-no net share net 0. On a board with no netlist DRC therefore measures no gap from a track
-or via to anything: not to a pad, another track, a via or a hole. Pad-to-pad pairs it
-still checks, since it waives only pads of one defined net.
+no net share net 0. On a board with no netlist DRC therefore measures no clearance from a
+track or via to a pad, another track or another via, and no hole clearance from a track
+or via to a hole. It still checks pad pairs (it waives only pads of one defined net), pad
+copper against a via's hole (`testPadAgainstItem`), and tracks and vias against copper
+text and graphics.
 
 This test checks what DRC skips, on every board, drawn or generated, with a track or via
 on no net; checks/no-net-clearance.json lists them. It joins copper that touches on a
@@ -12,12 +14,25 @@ shared copper layer into groups (a track end on a pad or a via, two track ends m
 corner track covering a gap, overlapping pads), and measures every pair with a track or
 via in it between two groups: copper to copper against the board's netclass clearance,
 and copper to a hole against its hole clearance. The boards' `.kicad_dru` clearance rules
-match only pairs of pads, so they do not apply here. The record accepts the gaps under the
-clearance as families (gap, the items' kinds, the footprints in their groups) with an
-exact pair count and a reason, so a new pair, a narrower gap or a family that changes
-fails. New copper that touches two groups joins them, and the record's group count catches
-that (unless the same change splits another group); with no netlist, nothing says which
-groups are meant to stay apart."""
+match only pairs of pads, so they do not apply here.
+
+The record accepts the gaps under the clearance as families: the gap rounded to
+0.0001 mm, the items' kinds and the footprints in their groups, with an exact pair count
+and a reason. A new pair fails, as does a family whose count changes, and a pair whose
+gap narrows fails once the narrowing changes its rounded gap (so by up to 0.0001 mm it
+may not). The record also holds each board's number of groups and how many groups hold
+each number of items. New copper that touches two groups merges them, which changes both;
+added copper alone (a lone via, a stray track) changes them too. What slips through is a
+change that leaves both exactly as they were, such as a short between two groups together
+with new and split copper that rebuilds the same group sizes. With no netlist, nothing
+says which groups are meant to stay apart.
+
+The loader refuses arc tracks, zones, non-round drills, pad shapes other than circle,
+oval, rect, roundrect and trapezoid, and a board with more than one netclass. It does not
+model roundrect chamfers, pad or footprint local clearances, `remove_unused_layers` (a
+pad or via counts as copper on every layer it names), per-layer padstacks, drill offsets
+or the board's `min_clearance` (0 on every listed board); none of these boards uses them
+in a way that changes a gap."""
 
 import json
 import math
@@ -168,6 +183,12 @@ def groups(items):
     return [root(i) for i in range(len(items))]
 
 
+def sizes(group):
+    """How many groups hold each number of items: {"items": groups}, by size."""
+    count = Counter(Counter(group).values())
+    return {str(n): count[n] for n in sorted(count)}
+
+
 def gaps(items, holes, clearance, hole_clearance, group=None):
     """Every gap under the clearance between two groups with a track or via in the pair:
     (gap, kind, item a, item b or None for a non-plated hole, position), a before b by uuid."""
@@ -279,8 +300,11 @@ class NoNetClearanceTest(unittest.TestCase):
             with self.subTest(board=rel):
                 board, pro = self.boards[rel]
                 items, holes = copper(board)
-                self.assertEqual(len(set(groups(items))), entry["groups"],
+                group = groups(items)
+                self.assertEqual(len(set(group)), entry["groups"],
                                  "connected copper groups: two groups that touch become one")
+                self.assertEqual(sizes(group), entry["group_sizes"],
+                                 "groups by number of items: copper that joins two groups changes them")
                 count, detail = families(items, holes, *rules(pro))
                 for f in entry["accepted"]:
                     self.assertIn(f["reason"], self.reasons, f)

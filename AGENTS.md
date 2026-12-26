@@ -155,18 +155,22 @@ board stores.
   bridge to an item outside those sets still fails. `tests/test_mask_bridges.py` holds what such a
   rule hides: every pair KiCad would check for a bridge is copper that touches, directly
   or through a track touching both, apart from the fine-pitch lands it lists (#86, #90).
-- DRC measures no clearance from a track or via on no net: KiCad 10 skips a track against
-  every item of its own net (`testTrackClearances` in
-  `drc_test_provider_copper_clearance.cpp`), and no-net items share net 0. Pad pairs it
-  still checks. On every board with a no-net track or via (classic-stripboard,
+- DRC measures no clearance from a track or via on no net to a pad, track or via, and no
+  hole clearance from it to a hole: KiCad 10 skips a track against every item of its own
+  net (`testTrackClearances` in `drc_test_provider_copper_clearance.cpp`), and no-net
+  items share net 0. It still checks pad pairs, pad copper against a via's hole, and
+  tracks and vias against copper text and graphics. On every board with a no-net track or via (classic-stripboard,
   project-board-altbier, project-board-olimex-smt, and the generated classic protoboards,
   whose holes are no-net vias), `tests/test_copper_clearance.py` measures what DRC skips:
   it joins copper that touches into groups and holds every gap between two groups with a
   track or via in it to the board's netclass clearance, and to its hole clearance for a
-  hole. `checks/no-net-clearance.json` lists each such board with its number of groups and
-  the gaps under the clearance it accepts, as families (gap, the items' kinds, the
-  footprints in their groups, an exact pair count, a reason); a new pair, a narrower gap,
-  a change in the group count or an unlisted board fails. A change that moves copper on
+  hole. `checks/no-net-clearance.json` lists each such board with its number of groups,
+  how many groups hold each number of items, and the gaps under the clearance it accepts,
+  as families (gap rounded to 0.0001 mm, the items' kinds, the footprints in their groups,
+  an exact pair count, a reason). A new pair fails, as do a gap that narrows enough to
+  change its rounded value, any change to the groups (copper joining two groups, or added
+  copper) and an unlisted board. A short slips through only together with other copper
+  changes that rebuild exactly the same group sizes. A change that moves copper on
   such a board updates the record by hand, after reading each changed family. The test
   measures geometry because CI's `check` job has no KiCad; DRC on a copy with one net per
   group gives the same gaps to 0.0001 mm. Giving the boards real nets instead would rewrite

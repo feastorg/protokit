@@ -12,8 +12,8 @@ holds each such pair to copper that touches, directly or through a track that to
 both (a track that turns into a pad: the segment before the turn ends just short of the
 pad), apart from the fine-pitch lands a board lists. New copper that touches named copper (an
 open-mask track joining two strips, a track under mask joining two bus pads) passes DRC
-and this test; tests/test_copper_clearance.py catches it only as two connected copper
-groups becoming one (#96)."""
+and this test; tests/test_copper_clearance.py catches it as a change in the board's
+connected copper groups, held by count and by size (#96)."""
 
 import math
 import unittest

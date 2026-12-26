@@ -17,9 +17,11 @@ those bridges between the strips' open-mask 0.75 mm tracks and the 1.524 mm
 vias, and `tests/test_mask_bridges.py` holds every such pair to copper that
 touches. A bridge to an item outside those two sets still fails DRC. New
 copper that touches the strips, such as an open-mask track joining two strips,
-passes DRC and that test; `tests/test_copper_clearance.py` catches it only as
-two strips' connected copper becoming one. DRC measures no gap from a no-net
-track or via, so that test also measures the gaps between strips and holes
+passes DRC and that test; `tests/test_copper_clearance.py` catches it as a
+change in the board's connected copper groups, which it holds by count and by
+size. A short slips through only together with other copper changes that
+rebuild exactly the same group sizes. DRC measures no gap from a no-net track
+or via to another track or via, so that test also measures the gaps between strips and holes
 against the board's 0.2 mm clearance; the closest, 1.016 mm between holes on
 neighbouring strips, passes (#96).
 

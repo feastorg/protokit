@@ -1,36 +1,42 @@
 {
-  "note": "Gaps under the board's clearance that DRC does not measure, because both items are on no net, accepted as families: a gap to 0.0001 mm, the two items' kinds, the library ids of the footprints in the two items' connected groups, and the exact number of item pairs. tests/test_copper_clearance.py fails a pair outside every family and a family whose count changes, and holds each board's number of connected copper groups (#96).",
+  "note": "Gaps under the board's clearance that DRC does not measure, because both items are on no net, accepted as families: a gap to 0.0001 mm, the two items' kinds, the library ids of the footprints in the two items' connected groups, and the exact number of item pairs. tests/test_copper_clearance.py fails a pair outside every family and a family whose count changes, and holds each board's number of connected copper groups and how many groups hold each number of items (group_sizes) (#96).",
   "reasons": {
-    "altbier-tssop": "Tracks fanning out from the TSSOP-20 lands to the bus strips, 0.25 mm wide, as the original design draws them. Above JLCPCB's 0.10 mm minimum track spacing and 0.1 mm pad-to-track clearance for 1 oz copper on 2 layers.",
-    "altbier-micro-b": "Tracks from the Micro-B lands 4 and 5, as the original design draws them. Above JLCPCB's 0.10 mm minimum track spacing and 0.1 mm pad-to-track clearance for 1 oz copper on 2 layers.",
-    "olimex-ssop-band": "#95: the strips' holes 1-4 have 1.4 mm pads, and two 0.2032 mm tracks share the 1.14 mm band between two strips' hole columns (1.1033 mm on the leftmost strip, against the via column at x = 104.63474), so #97 set them at equal gaps, with the diagonals from lands 1 and 2. Above JLCPCB's 0.10 mm minimum track spacing and 0.1 mm pad-to-track clearance for 1 oz copper on 2 layers.",
-    "olimex-ssop-original": "The SSOP strips' tracks and vias that #97 did not move, as the original design draws them on every strip: the tracks of lands 7 and 8 beside each other, and tracks passing the land vias (on the leftmost strip, the via column at x = 104.63474). Above JLCPCB's 0.10 mm minimum track spacing and 0.1 mm pad-to-track clearance for 1 oz copper on 2 layers.",
-    "olimex-qfp": "Tracks escaping between the TQFP's 0.5 mm lands, and the fan-out shared by the TQFP and LQFP sites, as the original design draws them. Above JLCPCB's 0.10 mm minimum track spacing and 0.1 mm pad-to-track clearance for 1 oz copper on 2 layers.",
-    "olimex-sd": "Land 2's track past pad 3 of the SD socket, as the original design draws it. Above JLCPCB's 0.10 mm minimum track spacing and 0.1 mm pad-to-track clearance for 1 oz copper on 2 layers."
+    "altbier-tssop": "Tracks fanning out from the TSSOP-20 lands to the bus strips, 0.25 mm wide, as the original design draws them. Above JLCPCB's minimum track spacing for 1 oz copper on 1 and 2 layers (0.10 mm) and its pad-to-track clearance (\"Min. 0.1 mm (stay well above if possible)\").",
+    "altbier-micro-b": "Tracks from the Micro-B lands 4 and 5, as the original design draws them. Above JLCPCB's minimum track spacing for 1 oz copper on 1 and 2 layers (0.10 mm) and its pad-to-track clearance (\"Min. 0.1 mm (stay well above if possible)\").",
+    "olimex-ssop-band": "#95: the strips' holes 1-4 have 1.4 mm pads, and two 0.2032 mm tracks share the 1.14 mm band between two strips' hole columns (1.1033 mm on the leftmost strip, against the via column at x = 104.63474), so #97 set them at equal gaps, with the diagonals from lands 1 and 2. Above JLCPCB's minimum track spacing for 1 oz copper on 1 and 2 layers (0.10 mm) and its pad-to-track clearance (\"Min. 0.1 mm (stay well above if possible)\").",
+    "olimex-ssop-original": "The SSOP strips' tracks and vias that #97 did not move, as the original design draws them on every strip: the tracks of lands 7 and 8 beside each other, and tracks passing the land vias (on the leftmost strip, the via column at x = 104.63474). Above JLCPCB's minimum track spacing for 1 oz copper on 1 and 2 layers (0.10 mm) and its pad-to-track clearance (\"Min. 0.1 mm (stay well above if possible)\").",
+    "olimex-qfp": "Tracks escaping between the TQFP's 0.5 mm lands, and the fan-out shared by the TQFP and LQFP sites, as the original design draws them. Above JLCPCB's minimum track spacing for 1 oz copper on 1 and 2 layers (0.10 mm) and its pad-to-track clearance (\"Min. 0.1 mm (stay well above if possible)\").",
+    "olimex-sd": "Land 2's track past pad 3 of the SD socket, as the original design draws it. Above JLCPCB's minimum track spacing for 1 oz copper on 1 and 2 layers (0.10 mm) and its pad-to-track clearance (\"Min. 0.1 mm (stay well above if possible)\")."
   },
   "boards": {
     "boards/classic-protoboard/6x28/classic-protoboard_6x28.kicad_pcb": {
       "groups": 184,
+      "group_sizes": {"1": 184},
       "accepted": []
     },
     "boards/classic-protoboard/10x24/classic-protoboard_10x24.kicad_pcb": {
       "groups": 272,
+      "group_sizes": {"1": 272},
       "accepted": []
     },
     "boards/classic-protoboard/14x20/classic-protoboard_14x20.kicad_pcb": {
       "groups": 328,
+      "group_sizes": {"1": 328},
       "accepted": []
     },
     "boards/classic-protoboard/18x24/classic-protoboard_18x24.kicad_pcb": {
       "groups": 496,
+      "group_sizes": {"1": 496},
       "accepted": []
     },
     "boards/classic-stripboard/32x48/classic-stripboard_32x48.kicad_pcb": {
       "groups": 296,
+      "group_sizes": {"3": 96, "9": 192, "95": 8},
       "accepted": []
     },
     "boards/project-board-altbier/project-board-altbier.kicad_pcb": {
       "groups": 199,
+      "group_sizes": {"3": 144, "4": 2, "5": 2, "6": 12, "9": 15, "10": 3, "11": 9, "12": 7, "13": 2, "25": 1, "71": 1, "73": 1},
       "accepted": [
         {"gap": 0.14, "check": "clearance", "items": ["track", "track"], "footprints": ["KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm", "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"], "pairs": 6, "reason": "altbier-tssop"},
         {"gap": 0.15, "check": "clearance", "items": ["track", "track"], "footprints": ["KMLib_Proto:Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm", "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"], "pairs": 3, "reason": "altbier-tssop"},
@@ -43,6 +49,7 @@
     },
     "boards/project-board-olimex-smt/project-board-olimex-smt.kicad_pcb": {
       "groups": 1024,
+      "group_sizes": {"1": 546, "2": 8, "3": 45, "4": 82, "5": 50, "6": 125, "7": 53, "8": 56, "9": 28, "10": 7, "11": 6, "13": 9, "14": 6, "15": 1, "36": 1, "98": 1},
       "accepted": [
         {"gap": 0.1778, "check": "clearance", "items": ["track", "track"], "footprints": ["KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"], "pairs": 69, "reason": "olimex-ssop-original"},
         {"gap": 0.1919, "check": "clearance", "items": ["track", "track"], "footprints": ["KMLib_Proto:SSOP_0.65mm_TH_AnnularPad"], "pairs": 69, "reason": "olimex-ssop-original"},
