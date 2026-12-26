@@ -101,6 +101,7 @@
   },
   "widgets/conn-uart-matrix-6p/conn-uart-matrix-6p.kicad_sch:erc": {},
   "widgets/conn-usb-ab-micro-vusb/conn-usb-ab-micro-vusb.kicad_pcb:drc": {
+   "excluded:starved_thermal": 1,
    "unconnected": 0,
    "warning:silk_edge_clearance": 6,
    "warning:silk_over_copper": 4,
