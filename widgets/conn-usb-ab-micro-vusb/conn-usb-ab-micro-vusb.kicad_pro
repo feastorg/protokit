@@ -52,7 +52,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|153581100|111353600|56e7b6b5-5932-4fba-ab0a-35a5a26c4300|de7e6b98-5198-5899-b1a0-6dfc1a7a2419|B.Cu",
+          "J2 pin 1 (GND) sits 1.27 mm from the board's corner, so with the pour held 0.25 mm off the edge it joins the back GND pour by one 0.66 mm spoke, which IPC-2221 rates at about 1.8 A for a 10 C rise on 1 oz outer copper; the front pour does not reach it."
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -120,7 +125,7 @@
         "max_error": 0.005,
         "min_clearance": 0.127,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.025,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
