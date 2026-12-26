@@ -32,8 +32,10 @@ datasheet, rev 1.07). Each housing front sits on the board's left edge, and its 
 tabs go through the notches in that edge. The schematic draws them as 2-pin connectors,
 pin 1 the sleeve, since KiCad's coaxial symbol numbers the centre 1.
 
-The header is on the back, its plastic under the board. The front label lists its pins
-from pin 1 down, beside the R and L marks of the RCA jacks. The board is 33.02 mm tall,
+The header is on the back, its plastic under the board. The front label, above the
+header, numbers its pins 1 to 5 with their names (1 GND to 5 L); the 3.5 mm jack's body
+covers the board beside pins 2 to 5, so the names cannot sit level with their pins. The
+board is 33.02 mm tall,
 2.54 mm more than the upstream board: the three housings (10, 8.2 and 10 mm) and the
 notches clear of the rounded corners need it.
 

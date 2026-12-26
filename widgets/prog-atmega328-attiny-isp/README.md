@@ -9,7 +9,9 @@ Has two additional pins to ISP & breadboard headers to allow this board to be us
 A row of 0.5 mm holes (H1–H9) between J1 and J3 is a break line: the part holding J3 and
 J2's pins 1 and 2 snaps off. J2 is a single 1x08 header across the line, cut between its
 pins 2 and 3 first. Upstream's Eagle board also had milled slots beside the holes, which
-the import into KiCad did not keep.
+the import into KiCad did not keep. Without them 8.2 mm of the 12.7 mm line is solid
+board, and the GND pours cross it on both faces: score the line on both faces before
+snapping it.
 
 ## pinout
 

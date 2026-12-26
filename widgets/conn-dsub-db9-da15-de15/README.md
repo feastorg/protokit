@@ -85,6 +85,11 @@ The shield headers (J4, J5) are 10.16 mm from J3. Plug the board across the cent
 channel, J3 in column f and J4, J5 in column d: each then has its own 5-hole strips. In one
 half of the breadboard a shield pin would share a strip with pin 1, 2, 14 or 15.
 
+Placed that way, the other holes of the shield pins' strips lie under the board (b, c and
+e) or 0.3 mm past its left edge under the connector (a), so SHIELD cannot practically be
+wired from the breadboard: solder a wire to J4 or J5 to reach it. The SH labels mark J4
+and J5.
+
 All three headers are on the back, their plastic under the board.
 
 ## parts dump
