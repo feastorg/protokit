@@ -158,8 +158,9 @@ board stores.
 - DRC measures no clearance from a track or via on no net to a pad, track or via, and no
   hole clearance from it to a hole: KiCad 10 skips a track against every item of its own
   net (`testTrackClearances` in `drc_test_provider_copper_clearance.cpp`), and no-net
-  items share net 0. It still checks pad pairs, pad copper against a via's hole, and
-  tracks and vias against copper text and graphics. On every board with a no-net track or via (classic-stripboard,
+  items share net 0; a board copper graphic counts as net 0 too, so DRC skips it against
+  them as well. It still checks pad pairs, pad copper against a via's hole, and tracks and
+  vias against copper text and footprint copper graphics. On every board with a no-net track or via (classic-stripboard,
   project-board-altbier, project-board-olimex-smt, and the generated classic protoboards,
   whose holes are no-net vias), `tests/test_copper_clearance.py` measures what DRC skips:
   it joins copper that touches into groups and holds every gap between two groups with a

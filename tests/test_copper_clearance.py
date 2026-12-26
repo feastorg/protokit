@@ -4,9 +4,10 @@ KiCad 10's DRC skips a track or via against any item of its own net
 (`testTrackClearances` in drc_test_provider_copper_clearance.cpp, 10.0.4), and items on
 no net share net 0. On a board with no netlist DRC therefore measures no clearance from a
 track or via to a pad, another track or another via, and no hole clearance from a track
-or via to a hole. It still checks pad pairs (it waives only pads of one defined net), pad
+or via to a hole, or from a track or via to a board copper graphic (a connected item on
+net 0 too). It still checks pad pairs (it waives only pads of one defined net), pad
 copper against a via's hole (`testPadAgainstItem`), and tracks and vias against copper
-text and graphics.
+text and footprint copper graphics.
 
 This test checks what DRC skips, on every board, drawn or generated, with a track or via
 on no net; checks/no-net-clearance.json lists them. It joins copper that touches on a
@@ -27,12 +28,13 @@ change that leaves both exactly as they were, such as a short between two groups
 with new and split copper that rebuilds the same group sizes. With no netlist, nothing
 says which groups are meant to stay apart.
 
-The loader refuses arc tracks, zones, non-round drills, pad shapes other than circle,
+The loader refuses arc tracks, zones, board copper graphics (gr_* shapes on a copper
+layer outside a footprint), non-round drills, drill offsets, pad shapes other than circle,
 oval, rect, roundrect and trapezoid, and a board with more than one netclass. It does not
 model roundrect chamfers, pad or footprint local clearances, `remove_unused_layers` (a
-pad or via counts as copper on every layer it names), per-layer padstacks, drill offsets
-or the board's `min_clearance` (0 on every listed board); none of these boards uses them
-in a way that changes a gap."""
+pad or via counts as copper on every layer it names), per-layer padstacks or the board's
+`min_clearance` (0 on every listed board); none of these boards uses them in a way that
+changes a gap."""
 
 import json
 import math
@@ -73,6 +75,7 @@ def copper(board):
                               "shape": pad_shape(pad, fp), "lib": lib,
                               "label": f"{lib} {ref} pad {pad[1]}"})
             if drill is not None:
+                assert find(drill, "offset") is None, f"{lib} pad {pad[1]}: drill offsets are not modelled"
                 assert len(drill) == 2, f"{lib} pad {pad[1]}: only round holes are modelled"
                 holes.append((centre, float(drill[1]) / 2, len(items) - 1 if plated and side else None))
     for seg in find_all(board, "segment"):
@@ -90,6 +93,13 @@ def copper(board):
         holes.append((c, float(find(via, "drill")[1]) / 2, len(items) - 1))
     assert not find_all(board, "arc"), "arc tracks are not modelled"
     assert not find_all(board, "zone"), "zones are not modelled"
+    # DRC skips a board copper graphic against no-net tracks and vias too (it counts as a
+    # connected item on net 0), and this test does not model one.
+    for kind in ("gr_line", "gr_rect", "gr_circle", "gr_arc", "gr_poly", "gr_curve"):
+        for shape in find_all(board, kind):
+            layers = find(shape, "layer") or find(shape, "layers")
+            assert not any(str(x).endswith(".Cu") for x in layers[1:]), \
+                f"{kind} on {[str(x) for x in layers[1:]]}: board copper graphics are not modelled"
     for it in items:
         pts, r = it["shape"]
         it["box"] = (min(p[0] for p in pts) - r, min(p[1] for p in pts) - r,
