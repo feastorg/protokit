@@ -2178,7 +2178,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 89.87 98.1)
+		(at 89.87 99)
 		(layer "F.SilkS")
 		(uuid "997dad07-d707-5cb6-b8bc-87828164db45")
 		(effects
@@ -2190,7 +2190,7 @@
 		)
 	)
 	(gr_text "VCOIL"
-		(at 89.87 100.64)
+		(at 89.87 101.54)
 		(layer "F.SilkS")
 		(uuid "731d96a9-cb55-5444-91a1-0d6af4808f44")
 		(effects

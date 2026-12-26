@@ -13,9 +13,9 @@ A Microchip MCP16252 synchronous boost converter: 0.82 V start-up, input below t
 | Header | Pin | Net | Connects to |
 |---|---|---|---|
 | J1 (IN, back) | 1 (square pad) | VIN | input supply: U1 VIN, L1, C1 4.7 µF, R1 |
-| J1 (IN, back) | 2 | GND | ground |
+| J1 (IN, back) | 2 (the `-` mark) | GND | ground |
 | J3 (PWR, back) | 3 (the `+` mark) | VOUT | output: U1 VOUT, C2 and C3 22 µF, R2 |
-| J3 (PWR, back) | 2 | GND | ground |
+| J3 (PWR, back) | 2 (the `-` mark) | GND | ground |
 | J3 (PWR, back) | 1, 4 | none | hold the board only |
 | J2 (EN, front) | 1 | EN | U1 EN; R1 1 MΩ pulls it to VIN |
 | JP1 (3.3V/5V, front) | 1, 2 | FB_SEL, VOUT | a jumper across R2 |
