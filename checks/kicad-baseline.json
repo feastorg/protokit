@@ -217,9 +217,7 @@
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_sch:erc": {},
   "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_pcb:drc": {
    "unconnected": 0,
-   "warning:silk_edge_clearance": 2,
-   "warning:silk_over_copper": 2,
-   "warning:silk_overlap": 1
+   "warning:silk_edge_clearance": 2
   },
   "widgets/pwr-mosfet-dpak-pwm/pwr-mosfet-dpak-pwm.kicad_sch:erc": {},
   "widgets/pwr-relay-g2rl-1/pwr-relay-g2rl-1.kicad_pcb:drc": {
