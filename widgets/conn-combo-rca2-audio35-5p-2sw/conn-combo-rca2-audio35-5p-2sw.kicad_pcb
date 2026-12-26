@@ -1502,8 +1502,8 @@
 			)
 		)
 	)
-	(gr_text "GND R RS LS L"
-		(at 153.65 95.6 270)
+	(gr_text "1 GND\n2 R\n3 RS\n4 LS\n5 L"
+		(at 152.65 94.6 0)
 		(layer "F.SilkS")
 		(uuid "e9642334-5ccf-5fd3-ab62-a66960023c19")
 		(effects
@@ -1511,6 +1511,7 @@
 				(size 0.8 0.8)
 				(thickness 0.12)
 			)
+			(justify left)
 		)
 	)
 	(gr_text "GND R RS LS L"

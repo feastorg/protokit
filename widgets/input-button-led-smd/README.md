@@ -27,6 +27,14 @@ The widget is meant for 3.3-5 V rails. Lite-On gives the LEDs' forward voltage a
 12 mW; at 3.3 V the LEDs draw 0.9-1.8 mA and are dim. The 0603 resistors (0.1 W, the usual
 rating) stay within half their rating up to about 8.5 V.
 
+LED3 and R3 load SIG1. With the board as a pull-up (OUTER at VCC, the inner rail at
+ground) and the button released, about 0.3 mA at 5 V flows from VCC through R1, R2, R3 and
+LED3, so SIG1 sits near 2 V at 5 V (about 1.65 V at 3.3 V), below an ATmega328P's 0.6 VCC
+input-high minimum (DS40002061B, Table 30-1). Leave LED3 and R3 unfitted when SIG1 drives
+a logic input. Both LEDs' cathodes are on the inner rail, so they light only with the
+inner rail at ground; as a pull-down, each LED is reverse-biased by the full rail whenever
+its input is low, which at 5 V is the LTST-C171KRKT's maximum reverse voltage.
+
 SW1 is an Omron B3F-1000 on KiCad's `Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x`.
 Omron's B3F catalogue (A070-E1-08) joins terminals 1-2 and 3-4 inside the switch, 6.5 mm
 apart, and switches between the pairs, 4.5 mm apart: footprint pads `1` and `2`, one
