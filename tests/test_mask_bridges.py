@@ -10,9 +10,10 @@ drc_test_provider_solder_mask.cpp does (mask opening to mask opening within the 
 both openings' expansion; copper to an opening within the opening's expansion), and
 holds each such pair to copper that touches, directly or through a track that touches
 both (a track that turns into a pad: the segment before the turn ends just short of the
-pad), apart from the fine-pitch lands a board lists. Nothing guards new copper that touches named copper (an
-open-mask track joining two strips, a track under mask joining two bus pads): it passes
-DRC and this test, and touching no-net copper raises no clearance error either."""
+pad), apart from the fine-pitch lands a board lists. New copper that touches named copper (an
+open-mask track joining two strips, a track under mask joining two bus pads) passes DRC
+and this test; tests/test_copper_clearance.py catches it as a change in the board's
+connected copper groups, held by count and by size (#96)."""
 
 import math
 import unittest

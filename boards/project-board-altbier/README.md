@@ -27,10 +27,25 @@ bridges between the tracks and the pads of the footprints they join, and
 `tests/test_mask_bridges.py` holds what DRC then no longer sees: every track
 inside a pad's opening touches the pad, or a track that does, and only the
 TSSOP-20's and the Micro-B's own lands share a web under the minimum. A bridge
-to an item outside the named tracks and pads still fails DRC. Nothing guards
-new copper that touches named copper, such as a track under mask joining two
-bus pads of one footprint: it passes DRC and the test, and touching no-net
-copper raises no clearance error either.
+to an item outside the named tracks and pads still fails DRC. New copper that
+touches named copper, such as a track under mask joining two bus pads of one
+footprint, passes DRC and that test; `tests/test_copper_clearance.py` catches
+it as a change in the board's connected copper groups, which it holds by count
+and by size. A short slips through only together with other copper changes
+that rebuild exactly the same group sizes.
+
+DRC measures no gap from a track on this board to a pad or another track:
+every item is on no net, and KiCad 10 skips a track against the items of its
+own net.
+`tests/test_copper_clearance.py` measures those gaps against the board's
+0.2 mm clearance, and `checks/no-net-clearance.json` accepts the 27 track pairs
+under it, as the original design draws them: the tracks fanning out from the
+TSSOP-20 lands to the bus strips (0.14 to 0.18 mm) and the tracks from the
+Micro-B lands 4 and 5 (0.1813 mm). All are above JLCPCB's 0.10 mm minimum
+track spacing and its pad-to-track clearance, "Min. 0.1 mm (stay well above if
+possible)". The battery header's F.Cu track from pad 2 used to leave the top rail
+at x = 141.48 and pass pad 1's corner at 0.094 mm; the rail now runs on to
+x = 139.65 and the track drops straight to pad 2, 0.48 mm from pad 1 (#96).
 
 ## Acknowlegement
 

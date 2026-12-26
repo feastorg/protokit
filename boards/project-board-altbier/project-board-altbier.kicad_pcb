@@ -32022,7 +32022,7 @@
 	)
 	(segment
 		(start 170.612081 53.49)
-		(end 141.48 53.49)
+		(end 139.65 53.49)
 		(width 1)
 		(layer "F.Cu")
 		(net "")
@@ -32357,7 +32357,7 @@
 		(uuid "d009d4bf-1016-44ab-993a-99a5402a5aa3")
 	)
 	(segment
-		(start 141.48 53.49)
+		(start 139.65 53.49)
 		(end 139.65 55.32)
 		(width 1)
 		(layer "F.Cu")
