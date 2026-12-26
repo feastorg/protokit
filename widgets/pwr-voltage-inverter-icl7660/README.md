@@ -14,7 +14,7 @@ regulator that makes a positive voltage below VCC (3.3 V as fitted). Fit either 
 |---|---|---|---|
 | J1 (RAILS, back) | 1 (square pad, `+`) | VCC | U1 V+, U2 IN, C3 10 µF |
 | J1 (RAILS, back) | 2 (`G`) | GND | ground |
-| J2 (OUT, back) | 1 (square pad, `R` beside it) | VREG | U2's output, C4 10 µF tantalum |
+| J2 (OUT, back) | 1 (square pad, `REG` beside it) | VREG | U2's output, C4 10 µF tantalum |
 | J2 (OUT, back) | 2 (`-`) | VNEG | U1's output, C2 10 µF |
 
 U1's pins, per Renesas's ICL7660/ICL7660A datasheet FN3072 Rev. 7.00 and Analog Devices'
@@ -22,7 +22,10 @@ U1's pins, per Renesas's ICL7660/ICL7660A datasheet FN3072 Rev. 7.00 and Analog 
 6 LV, 7 OSC, 8 V+, as the board and KiCad's `Regulator_SwitchedCapacitor:ICL7660` have
 them; C1 is the pump capacitor (CAP+ to CAP-), C2 the reservoir. LV and OSC are left open,
 as upstream. Renesas specifies the ICL7660 from 3.0 V to 10 V with LV open, and from 1.5 V
-to 3.5 V with LV tied to GND: below 3.0 V, tie pin 6 to GND by hand.
+to 3.5 V with LV tied to GND: below 3.0 V, tie pin 6 to GND by hand. FN3072 (page 7,
+item 6) warns that U1 latches up if its output, pin 5, goes more positive than GND, and
+suggests a 1N914 or similar diode across C2, anode to pin 5 and cathode to GND. The board
+has no land for it: where a load can pull VNEG above GND, solder one across C2.
 
 U2's pins, per TI's LM1117 datasheet SNOS412Q, Table 6-1 (SOT-223): 1 ADJ, 2 OUT, 3 IN,
 tab OUT, as the board and KiCad's `Regulator_Linear:LM1117MP-ADJ` on

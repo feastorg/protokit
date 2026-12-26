@@ -1365,29 +1365,55 @@
 			)
 		)
 	)
-	(gr_text "CTRL"
-		(at 142.3924 101.9048 0)
+	(gr_text "+"
+		(at 141.7181 102.4636)
 		(layer "F.SilkS")
-		(uuid "6d47f86b-7e8c-53df-afbb-296fbc81bd10")
+		(uuid "84c14328-06a2-4a49-a434-01809c766518")
 		(effects
 			(font
 				(size 1.1557 1.1557)
 				(thickness 0.1143)
 			)
-			(justify left top)
+			(justify left)
 		)
 	)
-	(gr_text "OUT"
-		(at 154.4574 103.3399 270)
+	(gr_text "CTRL"
+		(at 141.7731 105.0036)
 		(layer "F.SilkS")
-		(uuid "12185c9f-b740-5041-8c00-870b2eb76f67")
+		(uuid "b0cd6568-c000-426b-933d-5fc7f33fb365")
 		(effects
 			(font
 				(size 1.1557 1.1557)
 				(thickness 0.1143)
 			)
-			(justify left top)
+			(justify left)
 		)
+	)
+	(gr_text "G"
+		(at 142.2231 107.5436)
+		(layer "F.SilkS")
+		(uuid "424ad25a-af22-4382-a351-c05ce6cc9b88")
+		(effects
+			(font
+				(size 1.1557 1.1557)
+				(thickness 0.1143)
+			)
+			(justify left)
+		)
+	)
+	(gr_poly
+		(pts
+			(xy 141.8611 107.5436)
+			(xy 142.2611 107.2936)
+			(xy 142.2611 107.7936)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "17e3fbfd-ddd4-4207-bb3d-0d21c80c7d48")
 	)
 	(gr_line
 		(start 139.6111 102.4636)

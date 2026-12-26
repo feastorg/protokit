@@ -2154,7 +2154,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 1.778 0.4128 90)
+			(at 1.778 -0.2402 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
@@ -2299,7 +2299,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at -1.778 -0.4128 90)
+			(at -1.778 -0.1128 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
@@ -2434,6 +2434,29 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 141.6151 109.9936)
+		(layer "F.SilkS")
+		(uuid "3883a5d9-0848-4c99-b6e3-f8207dfff52d")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "-"
+		(at 156.1211 108.7236)
+		(layer "F.SilkS")
+		(uuid "3004240f-27eb-43da-824f-55c7c2ba4af7")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
 			)
 		)
 	)
@@ -2585,7 +2608,7 @@
 		(layer "Edge.Cuts")
 		(uuid "dd9f1215-7766-487a-9022-4a4937579f70")
 	)
-	(gr_text "MCP16252 breakout"
+	(gr_text "MCP16252"
 		(at 140.40485 99.44735 0)
 		(layer "F.SilkS")
 		(uuid "be607c72-1c9a-4b01-ae6a-48f8c3d29785")

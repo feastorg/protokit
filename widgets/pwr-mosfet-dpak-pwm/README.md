@@ -52,6 +52,12 @@ pins flush underneath. J1's end pins sit on the centres of the board's rounded c
 its pads are round, 1.4 mm (KiCad-Master-Lib's
 `PinHeader_1x03_P2.54mm_Vertical_RoundPad1.4mm`).
 
+The load current comes in on J1 pin 3 (VLOAD) and returns on pin 1 (GND), through the
+breadboard contacts those pins sit in. The header is not the limit: a 2.54 mm header pin
+is rated 3 A (Würth Elektronik WR-PHD 61300311121, datasheet revision 003.000). A
+breadboard's spring contacts come with no rating and carry less, so for a heavy load,
+solder the supply and ground wires to J1's pins.
+
 ## parts dump
 
 - Q1: onsemi [FDD8780](https://www.onsemi.com/download/data-sheet/pdf/fdd8780-d.pdf), N-MOSFET, D-PAK (TO-252)
