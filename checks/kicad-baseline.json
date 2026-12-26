@@ -126,7 +126,6 @@
    "excluded:starved_thermal": 2,
    "unconnected": 0,
    "warning:silk_edge_clearance": 4,
-   "warning:silk_over_copper": 8,
    "warning:silk_overlap": 1
   },
   "widgets/conn-usb-c-cc/conn-usb-c-cc.kicad_sch:erc": {},
