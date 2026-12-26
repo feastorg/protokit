@@ -15,10 +15,13 @@ wherever a via and its strip, or two tracks of one strip, share that opening.
 The mask is left as drawn: `32x48/classic-stripboard_32x48.kicad_dru` ignores
 those bridges between the strips' open-mask 0.75 mm tracks and the 1.524 mm
 vias, and `tests/test_mask_bridges.py` holds every such pair to copper that
-touches. A bridge to an item outside those two sets still fails DRC. Nothing
-guards new copper that touches the strips, such as an open-mask track joining
-two strips: it passes DRC and the test, and touching no-net copper raises no
-clearance error either.
+touches. A bridge to an item outside those two sets still fails DRC. New
+copper that touches the strips, such as an open-mask track joining two strips,
+passes DRC and that test; `tests/test_copper_clearance.py` catches it only as
+two strips' connected copper becoming one. DRC measures no gap from a no-net
+track or via, so that test also measures the gaps between strips and holes
+against the board's 0.2 mm clearance; the closest, 1.016 mm between holes on
+neighbouring strips, passes (#96).
 
 Every via joins only its F.Cu strip, which is how a stripboard is built, so
 DRC would report each of the 1536 as `via_dangling`. The rule file ignores
