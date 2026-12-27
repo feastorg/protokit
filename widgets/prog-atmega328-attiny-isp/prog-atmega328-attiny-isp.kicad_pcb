@@ -2275,61 +2275,61 @@
 		(uuid "d36941b7-2fef-4850-b703-490f47da7bd9")
 	)
 	(gr_text "GND"
-		(at 144.88 96.1136 0)
+		(at 144.68 96.1136 0)
 		(layer "F.SilkS")
 		(uuid "d1e8ddb9-475b-5a9b-8233-f373f81eb17d")
 		(effects
 			(font
-				(size 0.8 0.55)
-				(thickness 0.1)
+				(size 0.8 0.6)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
 	)
 	(gr_text "VCC"
-		(at 144.88 101.1936 0)
+		(at 144.68 101.1936 0)
 		(layer "F.SilkS")
 		(uuid "9721d389-3969-50ac-b648-5ad1eb062b05")
 		(effects
 			(font
-				(size 0.8 0.55)
-				(thickness 0.1)
+				(size 0.8 0.6)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
 	)
 	(gr_text "SCK"
-		(at 144.88 103.7336 0)
+		(at 144.68 103.7336 0)
 		(layer "F.SilkS")
 		(uuid "fb82afb8-5728-5b36-9a2a-d90952e878f9")
 		(effects
 			(font
-				(size 0.8 0.55)
-				(thickness 0.1)
+				(size 0.8 0.6)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
 	)
 	(gr_text "MISO"
-		(at 144.88 106.2736 0)
+		(at 144.68 106.2736 0)
 		(layer "F.SilkS")
 		(uuid "fe730011-a3dd-5ef5-9e71-82654dee4a93")
 		(effects
 			(font
-				(size 0.8 0.55)
-				(thickness 0.1)
+				(size 0.8 0.6)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
 	)
 	(gr_text "MOSI"
-		(at 144.88 108.8136 0)
+		(at 144.68 108.8136 0)
 		(layer "F.SilkS")
 		(uuid "b605913c-29f3-5c5d-b6a0-0dd2fefc64d2")
 		(effects
 			(font
-				(size 0.8 0.55)
-				(thickness 0.1)
+				(size 0.8 0.6)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
@@ -2340,8 +2340,8 @@
 		(uuid "e170f4f6-c4ad-5b7b-90e4-79790a10b391")
 		(effects
 			(font
-				(size 0.8 0.55)
-				(thickness 0.1)
+				(size 0.8 0.6)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
@@ -2353,7 +2353,7 @@
 		(effects
 			(font
 				(size 0.9017 0.9017)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify right top)
 		)
@@ -2365,7 +2365,7 @@
 		(effects
 			(font
 				(size 1.143 1.143)
-				(thickness 0.127)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -2377,7 +2377,7 @@
 		(effects
 			(font
 				(size 1.63576 1.63576)
-				(thickness 0.14224)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -2389,7 +2389,7 @@
 		(effects
 			(font
 				(size 1.63576 1.63576)
-				(thickness 0.14224)
+				(thickness 0.15)
 			)
 			(justify right top mirror)
 		)
