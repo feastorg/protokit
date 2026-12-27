@@ -30,6 +30,13 @@ outside the switch body's edge, so its pin and its solder joint's ring (0.675 mm
 edge) reach under it. The B3F has no stand-off: its body sits on the board. Solder the
 headers first, trim J2's pins flush on top and keep the fillets flat, then fit SW1.
 
+The front's SIG is 0.9 mm tall, and PWR, RAIL and the back's R1 and R2 references 0.8 mm,
+under the 1.0 mm of the rest. At 1.0 mm SIG is 2.20 mm long, and J1's pad and the rounded
+corner leave it 2.02 mm, 0.15 mm off each. RAIL does not fit beside J2 at 0.9 mm (2.43 mm
+of room, 0.15 mm off each end), and PWR keeps its size so the split label reads as one. R1
+and R2 sit in a strip that leaves 0.80 mm between the top edge and their pads, less than
+0.8 mm text draws (0.95 mm).
+
 ## parts dump
 
 - 1 × [Omron B3F-1000](https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf), 6 x 6 mm tactile switch

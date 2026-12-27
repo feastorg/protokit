@@ -24,6 +24,9 @@ The headers are on the back, their plastic under the board, 7.62 mm apart. The u
 board drew SparkFun's offset "locking" header; these are straight pin headers in the same
 places.
 
+D1's `1` pin mark, from KiCad's footprint, stays 0.8 mm tall, under the 1.0 mm of the
+other text: it sits on a via, and no place within 0.8 mm of it clears the via by 0.15 mm.
+
 ## parts dump
 
 - 1 × [WS2812B](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf) (Worldsemi), 5050 RGB LED
