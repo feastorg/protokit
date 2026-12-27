@@ -295,10 +295,11 @@ zero). `release.yml` refuses any other tag.
   minimum legend height ("Characters height less than 40 mil(1.0mm) will be
   unidentifiable", https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-26), and
   `min_text_height` is 1.0 mm in each widget project whose texts all reach it (#109). A text
-  that cannot reach it keeps its size, and the widget's README records which text, the room
-  it has and the size that would fit; that project keeps `min_text_height` at 0.8 mm. The
-  same page prefers a 1:6 width-to-height ratio, about 0.17 mm at 1.0 mm; the 0.15 mm stroke
-  does not chase it. Footprint graphics (outlines, pin-1 marks) keep their library's widths,
+  that cannot reach it keeps its size, or takes the largest size of at least 0.9 mm that
+  fits, and the widget's README records which text, the room it has and the size that would
+  fit; that project keeps `min_text_height` at 0.8 mm. The same page prefers a 1:6 line
+  (stroke) width to height ratio, about 0.17 mm at 1.0 mm; the 0.15 mm stroke does not
+  chase it. Footprint graphics (outlines, pin-1 marks) keep their library's widths,
   0.12 mm in KiCad's stock footprints: DRC compares each copy's graphics with its
   library and reports a changed one as `lib_footprint_mismatch`.
 
