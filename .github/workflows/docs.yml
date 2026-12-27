@@ -60,8 +60,7 @@ jobs:
 
   docs:
     needs: prepare
-    uses: feastorg/bread-infra/.github/workflows/kibot-docs.yml@cbdcc700bf323362f412fc1d81bafde259027e3e
+    uses: feastorg/bread-infra/.github/workflows/kibot-docs.yml@v1.22.0
     with:
       projects: ${{ needs.prepare.outputs.projects }}
       tree_artifact: generated-boards
-      infra_ref: cbdcc700bf323362f412fc1d81bafde259027e3e
