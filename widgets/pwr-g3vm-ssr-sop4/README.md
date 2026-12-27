@@ -1,0 +1,74 @@
+# Pwr: MOS FET Relay Omron G3VM-61VY4 SOP4
+
+## info
+
+An Omron G3VM-61VY4 MOS FET relay (a photo-MOSFET solid-state relay, 1 Form A): a logic pin
+lights its LED through a series resistor, and the output switches a DC or AC load, isolated
+from the logic side. The circuit is one channel of the BREAD IOCT slice's solid-state outputs
+(`Slice_IOCT/hardware/ssr_out_cpc1002n.kicad_sch`, U8, R12 and D13), drawn here as its own
+board.
+
+Silkscreen text is 1.0 mm tall with a 0.15 mm stroke throughout, and the project's
+`min_text_height` is 1.0 mm.
+
+## pinout
+
+| Header | Pin | Net | Connects to |
+|---|---|---|---|
+| J1 (IN, back) | 1 (square pad) | IN | U1 pin 1, the LED anode |
+| J1 (IN, back) | 2 | RTN | R1 1.3 kΩ to U1 pin 2, the LED cathode |
+| J2 (OUT, back) | 1 (square pad) | OUT- | U1 pin 4; D1 anode |
+| J2 (OUT, back) | 2 | OUT+ | U1 pin 3; D1 cathode |
+
+Both headers are on the back, their plastic under the board, and each puts its two pins in
+one column 2.54 mm apart: plug them into two strips, not one. The front silkscreen marks IN
+and RTN beside J1 and - and + beside J2.
+
+Drive IN high against RTN (logic ground) to close the output. From 5 V the LED current is
+(5 V - 1.27 V) / 1.3 kΩ = 2.9 mA; from 3.3 V it is 1.6 mA. Omron gives the trigger current
+IFT as 1 mA maximum and the operating LED current as 2 mA typical, 25 mA maximum
+(Recommended Operating Conditions), so either logic level turns the relay on.
+
+The output is a pair of MOSFETs in series, so it switches either polarity: OUT+ and OUT-
+name D1's orientation, not a requirement on the load. With an AC load, D1 must go (see
+parts).
+
+## ratings
+
+From Omron's datasheet for the G3VM-61VY4/351VY1, K347-E1:
+
+| | G3VM-61VY4 |
+|---|---|
+| Load voltage, absolute maximum | 60 V AC peak or DC |
+| Load voltage, recommended maximum | 48 V |
+| Continuous load current | 700 mA (derated 8.3 mA/°C above 50 °C) |
+| On resistance | 0.15 Ω typical, 0.3 Ω maximum, at IF 2 mA |
+| Turn-on / turn-off | 3 ms / 0.4 ms typical, at IF 2 mA |
+| Input-output dielectric strength | 3,750 Vrms, 1 min |
+
+The board's own copper sets a lower isolation figure than the package: the nearest LED-side
+and output-side pads (U1's two rows, 4.95 mm between centres, 1.2 mm wide) are 3.75 mm
+apart edge to edge, and nothing here was designed or tested to a safety standard. Treat it as functional isolation for low-voltage
+work, not as a mains barrier.
+
+D1, the SMF33A, stands off 33 V, which is the part number. Above that it starts to conduct,
+so with D1 fitted the working load voltage is 33 V or less.
+
+## parts
+
+| Ref | Value | Land | Note |
+|---|---|---|---|
+| U1 | Omron G3VM-61VY4 | KiCad-Master-Lib `KMLib_Relays:G3VM-61VY4` | symbol `KMLib_Electromechanical:G3VM-61VY4`; pins 1 LED anode, 2 LED cathode, 3 and 4 output |
+| R1 | 1.3 kΩ | `Resistor_SMD:R_0603_1608Metric` | LED current, above |
+| D1 | SMF33A TVS, unidirectional | `Diode_SMD:D_SMF` | across the output: clamps an inductive load's turn-off spike under the 60 V rating |
+
+D1 is unidirectional, as on the slice, so it suits a DC load with OUT+ the positive side. For
+an AC load, or a DC load wired the other way, leave D1 off or fit a bidirectional part
+(SMF33CA) on the same land. I have not checked the SMF33A's clamping voltage against the
+60 V rating at a given surge current; read its maker's sheet before relying on it.
+
+## layout
+
+20.32 x 10.16 mm, two layers, all parts on the front but the headers. The LED side is on
+the left, the output on the right, with U1 between them; the output tracks are 0.6 mm wide
+for the 700 mA rating.

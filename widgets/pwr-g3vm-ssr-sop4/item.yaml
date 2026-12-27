@@ -1,0 +1,7 @@
+name: pwr-g3vm-ssr-sop4
+kind: widget
+summary: "Omron G3VM-61VY4 MOS FET relay breakout, 60 V 700 mA, driven from a logic pin"
+source: kicad
+origin: null
+licence: CERN-OHL-S-2.0
+status: concept
