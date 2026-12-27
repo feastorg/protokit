@@ -1091,7 +1091,7 @@
 			(layer "B.SilkS")
 			(effects
 				(font
-					(size 0.90871 0.90871)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top mirror)
@@ -1230,12 +1230,12 @@
 		)
 	)
 	(gr_text "SIG"
-		(at 142.4749 101.8236 270)
+		(at 142.5349 101.7936 270)
 		(layer "F.SilkS")
 		(uuid "40b6844d-0b29-5930-92c1-3a39c5215743")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 0.9 0.9)
 				(thickness 0.15)
 			)
 			(justify left bottom)

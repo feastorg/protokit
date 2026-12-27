@@ -17,6 +17,10 @@ free for wires. Every signal runs from its IC pad to a via under the IC and on t
 to its header pin; the front carries the IC, VDD between pins 11 and 33, and each header
 pin's net printed beside it.
 
+The three-character pin names (A10-A17, D10-D15, VDD, GND) are 0.9 mm tall and the rest
+1.0 mm: at 1.0 mm each would be 2.63 mm long or more (GND 2.82 mm) on the headers' 2.54 mm
+pitch, touching its neighbours.
+
 The nets are named for the FM22L16 (datasheet 001-86188 Rev. *H, Figure 1), and every
 one matches its pin there. The silkscreen's `~RD` and `~WR` are the datasheet's `~OE` and
 `~WE`. With an FM22L16, drive the `~ZZ` header pin or tie it high (to VDD): the part

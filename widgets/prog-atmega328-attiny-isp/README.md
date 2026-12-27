@@ -64,6 +64,9 @@ the rails of a breadboard whose rails lie 7.62 and 10.16 mm from J2's column. J1
 J5 point up and plug into nothing. The board lies face up, so the holes sit as the board
 file draws them seen from the front, and fitting J2 and J4 from the back moves no pin.
 
+The MOSI and RST labels stay 0.8 mm tall, under the 1.0 mm of the other text: each sits on
+a via, and at 0.9 mm or more no place level with its pin clears the via by 0.15 mm.
+
 ## parts dump
 
 - J1: 2x03 2.54 mm pin header; J2: 1x08 2.54 mm pin header; J3: 1x02 2.54 mm pin header; J4: 2x02 2.54 mm pin header; J5: 1x01 2.54 mm pin header

@@ -49,11 +49,15 @@ from the board's rounded corner.
 
 The back's `S1`, directly above J1, marks the top pin of the J1-J2 column as SIG1, the
 button's pin; J2 below it is SIG2, LED4's input. Nothing fits beside the pins themselves:
-J1's and J2's pads are 1.14 mm apart, less than a 0.8 mm name's 0.95 mm height and 0.15 mm
+J1's and J2's pads are 1.14 mm apart, less than a 1.0 mm name's 1.15 mm height and 0.15 mm
 either side; left of them and below J2 is the board edge; on the right, LED3's and LED4's
 outlines on the front come within 0.04 mm of the pads, and R2 and R4 on the back leave
 0.66 mm. The rails carry no label: J3 and J5 sit under SW1 on the front, and C2's
 reference fills the back above J3.
+
+The back's R1 reference stays 0.8 mm tall, under the 1.0 mm of the other text: the board
+between the pads around it leaves 0.84 mm for its ink, 0.15 mm off each, and 0.9 mm text
+draws 1.05 mm.
 
 The B3F has no stand-off: Omron's drawing seats its body on the board. J3 and J5 come up
 under it, and J4's solder ring reaches 0.36 mm under its edge, so solder the five pins
