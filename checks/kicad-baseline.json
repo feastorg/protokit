@@ -79,6 +79,10 @@
    "warning:silk_edge_clearance": 2
   },
   "widgets/conn-audio35-3p/conn-audio35-3p.kicad_sch:erc": {},
+  "widgets/conn-bnc-ra/conn-bnc-ra.kicad_pcb:drc": {
+   "unconnected": 0
+  },
+  "widgets/conn-bnc-ra/conn-bnc-ra.kicad_sch:erc": {},
   "widgets/conn-combo-rca2-audio35-5p-2sw/conn-combo-rca2-audio35-5p-2sw.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:silk_edge_clearance": 5

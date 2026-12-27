@@ -25,6 +25,7 @@ An item marked `not released` is left out of the fab-output releases.
 | Item | Summary | Origin | Licence | Status |
 | --- | --- | --- | --- | --- |
 | [`conn-audio35-3p`](https://github.com/feastorg/protokit/tree/main/widgets/conn-audio35-3p) | 3.5 mm 3-conductor audio jack breakout | [sufzoli](https://github.com/sufzoli/suf-electronics-breadboard), CC0-1.0 | CC0-1.0 | concept |
+| [`conn-bnc-ra`](https://github.com/feastorg/protokit/tree/main/widgets/conn-bnc-ra) | Right-angle BNC jack breakout, signal and shield on a 2-pin header | own design | CERN-OHL-S-2.0 | concept |
 | [`conn-combo-rca2-audio35-5p-2sw`](https://github.com/feastorg/protokit/tree/main/widgets/conn-combo-rca2-audio35-5p-2sw) | Dual RCA and 3.5 mm audio jack breakout, 5 pins and 2 switches | [sufzoli](https://github.com/sufzoli/suf-electronics-breadboard), CC0-1.0 → [stefan-lochbrunner](https://github.com/stefan-lochbrunner/breadboard-widgets), NOASSERTION | NOASSERTION | concept |
 | [`conn-dsub-db9-da15-de15`](https://github.com/feastorg/protokit/tree/main/widgets/conn-dsub-db9-da15-de15) | D-sub breakout for DB9, DA15 and DE15 connectors | [stefan-lochbrunner](https://github.com/stefan-lochbrunner/breadboard-widgets), NOASSERTION | NOASSERTION | concept |
 | [`conn-rca`](https://github.com/feastorg/protokit/tree/main/widgets/conn-rca) | Dual RCA jack breakout, left and right | [sufzoli](https://github.com/sufzoli/suf-electronics-breadboard), CC0-1.0 | CC0-1.0 | concept |
