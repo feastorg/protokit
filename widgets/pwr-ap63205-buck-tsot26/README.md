@@ -52,10 +52,12 @@ AP63205; its track taps VOUT at C3. An AP63203 (3.3 V) fits the same land; Table
 asks for a 3.9 µH inductor.
 
 L1: the datasheet asks for a DC rating at least 35 % above the load current and a DC
-resistance under 100 mΩ (section 10). The SWPA4020S4R7MT is 98 mΩ, with a saturation
-current of 2.35 to 2.5 A and a 1.34 A temperature-rise rating (LCSC and distributor
-listings, read 2026-12-27; check the Sunlord sheet before ordering). That makes the widget a
-1 A supply. The slice template's 1210 land was not kept: the 4.7 µH 1210 parts a search of
+resistance under 100 mΩ (section 10). Sunlord's SWPA series sheet (revised 2019/04/01)
+gives the SWPA4020S4R7MT 98 mΩ maximum, a saturation current of 2.35 A (inductance down
+30 %) and a heat rating of 1.34 A (40 °C rise). 1.34 A is 34 % above 1 A, a point short of the
+35 % asked (0.99 A meets it exactly), and the saturation current is more than twice 1 A,
+so I rate the widget a 1 A supply. The footprint matches the sheet's land: 1.1 × 3.7 mm
+pads with a 1.9 mm gap. The slice template's 1210 land was not kept: the 4.7 µH 1210 parts a search of
 LCSC turned up (Murata LQH32PB4R7NN0L, TDK NLCV32T-4R7M-PF) are rated 1 A or less, under the
 template's own 1.4 A saturation figure.
 
