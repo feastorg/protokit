@@ -54,7 +54,7 @@ rigid or 26 to 14 AWG, 7 mm stripped, 0.5 to 0.6 Nm.
 The board is drawn for the relay's 12 A. Each contact net runs as a copper pour on both
 layers, about 4.0 mm wide or more on each layer between K1 and J2 (NO 4.0 mm, COM 4.6 mm,
 measured on KiCad's zone fill), with two exceptions: NC where it passes K1's NO pin, and
-NO, which narrows to 3.0 mm over the last 1.4 mm into J2's pad to keep clear of the pads
+NO, which narrows to 3.0 mm over the last 1.5 mm into J2's pad to keep clear of the pads
 beside it. By IPC-2221's formula for outer layers, two 4.0 mm conductors of 35 µm (1 oz)
 copper carry 12 A at about 13 °C rise.
 
