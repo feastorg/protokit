@@ -257,6 +257,19 @@ class DrawnBoardTablesTest(unittest.TestCase):
                 for uri in re.findall(r'\(uri "\$\{KIPRJMOD\}/([^"]+)"', want):
                     self.assertTrue((sch.parent / uri).is_file(), f"{uri} is missing")
 
+    def test_each_page_layout_a_project_names_is_in_its_folder(self):
+        # KiCad draws its default frame in place of a missing one, but KiBot stops.
+        root = Path(__file__).resolve().parent.parent
+        projects = sorted([*root.glob("boards/**/*.kicad_pro"), *root.glob("widgets/**/*.kicad_pro")])
+        self.assertGreater(len(projects), 30)
+        for pro in projects:
+            settings = json.loads(pro.read_text())
+            for editor in ("pcbnew", "schematic"):
+                name = settings.get(editor, {}).get("page_layout_descr_file")
+                if name:
+                    with self.subTest(project=pro.relative_to(root).as_posix(), editor=editor):
+                        self.assertTrue((pro.parent / name).is_file(), f"{name} is missing")
+
     def test_each_stock_symbol_library_a_table_names_is_in_kicads_library(self):
         # KiCad's symbol directory: the variable if set, else where KiCad's Linux packages
         # (and CI's KiCad image) put it. CI's `check` job has no KiCad, and skips; its
