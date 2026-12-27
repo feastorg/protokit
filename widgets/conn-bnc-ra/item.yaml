@@ -1,0 +1,7 @@
+name: conn-bnc-ra
+kind: widget
+summary: "Right-angle BNC jack breakout, signal and shield on a 2-pin header"
+source: kicad
+origin: null
+licence: CERN-OHL-S-2.0
+status: concept
