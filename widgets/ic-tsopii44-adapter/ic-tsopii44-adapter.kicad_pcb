@@ -1978,7 +1978,7 @@
 		(uuid "30ba5ae2-6471-5a4c-8cdd-520b3bf9a41f")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2000,7 +2000,7 @@
 		(uuid "d3d3c85c-ef0b-580a-8613-b106a598c0ae")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2022,7 +2022,7 @@
 		(uuid "239bb2b7-0fad-5762-9aa5-ebdff666957d")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2154,7 +2154,7 @@
 		(uuid "343f84f8-d66a-5e82-b258-4f506fb90258")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2176,40 +2176,40 @@
 		(uuid "bfcda31a-67e3-5ae0-8df6-ba03e6f21a03")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "VDD"
-		(at 141.3011 103.6836 90)
+		(at 141.3011 103.7336 90)
 		(layer "F.SilkS")
 		(uuid "8fbe05d6-1112-5438-b0b2-a42484b22ae8")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "VDD"
-		(at 155.7011 106.3136 90)
+		(at 155.7011 106.2736 90)
 		(layer "F.SilkS")
 		(uuid "0f252eed-263b-52cd-a30b-f928098b2616")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "GND"
-		(at 141.3011 106.3236 90)
+		(at 141.3011 106.2736 90)
 		(layer "F.SilkS")
 		(uuid "70c9b878-511b-5d0e-8bf0-ee445ca2e38f")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2220,7 +2220,7 @@
 		(uuid "4a7082e1-3ce8-5c15-a864-4f4fe10ce61a")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2242,7 +2242,7 @@
 		(uuid "600afb17-3d2a-5ef6-be9f-5c1f941c26e9")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2264,7 +2264,7 @@
 		(uuid "3e21d934-5d43-5b64-8014-f8bab01f5261")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2286,7 +2286,7 @@
 		(uuid "4218a144-1c67-587f-ac8f-27f00a1ca8ac")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2308,7 +2308,7 @@
 		(uuid "12441ba5-71e7-5d75-af4f-7b3ac4379a23")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2341,7 +2341,7 @@
 		(uuid "6a4cfa19-96c7-569b-b668-bc48dc112bd8")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2363,7 +2363,7 @@
 		(uuid "497b19a2-2191-5fd9-8ca6-96b25630a989")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2385,7 +2385,7 @@
 		(uuid "7bd831cb-2165-5eeb-b974-2e3594e21891")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2407,7 +2407,7 @@
 		(uuid "357a4ad6-b272-5ab3-ad1f-7acfc9465e58")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
@@ -2429,7 +2429,7 @@
 		(uuid "7a67cc3f-6066-5310-b52f-b22be59e4ffa")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
