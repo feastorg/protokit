@@ -90,7 +90,7 @@
 	(footprint "KMLib_Connectors:PinHeader_1x03_P2.54mm_Vertical_RoundPad1.4mm"
 		(layer "B.Cu")
 		(uuid "99c99d47-c27b-5fd7-bc08-687bc8971160")
-		(at 88.37 96.46 180)
+		(at 88.37 97.46 180)
 		(descr "Through-hole straight pin header, 1x03, 2.54 mm pitch, single row, round 1.4 mm pads on 1.0 mm holes for 0.64 mm square pins: pad 1 round too, so a pad 0.95 mm from a routed edge keeps 0.25 mm of board to it; no silkscreen outline")
 		(tags "Through hole pin header THT 1x03 2.54mm single row round pad")
 		(property "Reference" "J1"
@@ -265,7 +265,7 @@
 	(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0785bb4b-a023-564d-b3a0-e6f7a1db4a2d")
-		(at 132.9 105.08 90)
+		(at 135.7 105.08 90)
 		(descr "Terminal Block Phoenix MKDS-1,5-3-5.08, 3 pins, pitch 5.08mm, size 15.2x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf")
 		(tags "THT Terminal Block Phoenix MKDS-1,5-3-5.08 pitch 5.08mm size 15.2x9.8mm drill 1.3mm pad 2.6mm")
 		(property "Reference" "J2"
@@ -634,7 +634,7 @@
 	(footprint "Relay_THT:Relay_SPDT_Omron_G2RL-1"
 		(layer "F.Cu")
 		(uuid "75a0ce3b-ed89-531a-8a7b-9e95e4f769e7")
-		(at 100 100 90)
+		(at 100 103.75 90)
 		(descr "Omron Relay, SPDT, https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf")
 		(tags "Omron Relay SPDT")
 		(property "Reference" "K1"
@@ -973,7 +973,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "51664932-f066-51a2-8f1f-473adc03d0f4")
-		(at 94.4 92.5)
+		(at 94.3 94)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
@@ -1322,7 +1322,7 @@
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
 		(uuid "1bbe08fe-8cc7-50d7-ae9a-1cafec4e8dc8")
-		(at 96.4 96.25 90)
+		(at 95.7 100 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D1"
@@ -1616,7 +1616,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "cf10d66c-1e76-54c7-a757-f24b543eac28")
-		(at 90 93.5 90)
+		(at 90 94 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
@@ -1902,104 +1902,104 @@
 		)
 	)
 	(segment
-		(start 88.37 96.46)
-		(end 90 96.46)
+		(start 88.37 97.46)
+		(end 90 95.83)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/IN")
 		(uuid "7f702530-decf-5cc4-af4a-6eaf0b04649a")
 	)
 	(segment
-		(start 90 96.46)
-		(end 90 94.325)
+		(start 90 95.83)
+		(end 90 94.825)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/IN")
 		(uuid "464d4a2a-0490-5c6f-92a0-aa701ddc4c9a")
 	)
 	(segment
-		(start 90 92.675)
-		(end 90 91.55)
+		(start 90 93.175)
+		(end 91.6 93.175)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/GATE")
 		(uuid "da24ee02-7d4a-58f3-8f87-97dd1ce4ef8e")
 	)
 	(segment
-		(start 90 91.55)
-		(end 93.4625 91.55)
+		(start 91.6 93.175)
+		(end 93.3625 93.175)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/GATE")
 		(uuid "1e97aee9-1cbb-5b28-899e-a3f1c9dbdb57")
 	)
 	(segment
-		(start 91.6 93.175)
-		(end 91.6 91.55)
-		(width 0.3)
+		(start 88.37 100)
+		(end 93.3625 100)
+		(width 0.5)
 		(layer "F.Cu")
-		(net "/GATE")
+		(net "/GND")
 		(uuid "191af1eb-081e-5af5-b037-0ebc1b3b13fa")
 	)
 	(segment
-		(start 88.37 99)
-		(end 93.4625 99)
+		(start 93.3625 100)
+		(end 93.3625 94.95)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "df84b65a-ff69-5ee4-9aad-0b91462fd6b9")
 	)
 	(segment
-		(start 93.4625 99)
-		(end 93.4625 93.45)
+		(start 91.6 94.825)
+		(end 93.3625 94.825)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "11cda504-3ed2-5d33-b8c2-5291e8c4ff45")
 	)
 	(segment
-		(start 91.6 94.825)
-		(end 93.4625 94.825)
+		(start 88.37 102.54)
+		(end 98.79 102.54)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "/GND")
+		(net "/VCOIL")
 		(uuid "1941deb7-a944-5366-9ecc-2a4fa04ba746")
 	)
 	(segment
-		(start 88.37 101.54)
-		(end 98.46 101.54)
+		(start 98.79 102.54)
+		(end 100 103.75)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/VCOIL")
 		(uuid "fe667b11-2fd9-59aa-969d-1863388c1432")
 	)
 	(segment
-		(start 98.46 101.54)
-		(end 100 100)
+		(start 95.7 101.05)
+		(end 95.7 102.54)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/VCOIL")
 		(uuid "dc19d98a-1171-511f-88a5-bce138df3235")
 	)
 	(segment
-		(start 96.4 97.3)
-		(end 96.4 101.54)
+		(start 95.2375 94)
+		(end 97.75 94)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "/VCOIL")
+		(net "/COIL")
 		(uuid "6b982fb0-d1b3-5a61-9bdc-26571e6fb072")
 	)
 	(segment
-		(start 95.3375 92.5)
-		(end 100 92.5)
+		(start 97.75 94)
+		(end 100 96.25)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/COIL")
 		(uuid "bdd64232-c2c0-5284-82a6-3112d076f636")
 	)
 	(segment
-		(start 96.4 95.2)
-		(end 96.4 92.5)
+		(start 95.7 98.95)
+		(end 95.7 94)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/COIL")
@@ -2024,10 +2024,7 @@
 		)
 		(polygon
 			(pts
-				(xy 121 98)
-				(xy 138.6 98)
-				(xy 138.6 102)
-				(xy 121 102)
+				(xy 121.5 98) (xy 141.4 98) (xy 141.4 102) (xy 127 102) (xy 125 103.75) (xy 121.5 103.75)
 			)
 		)
 	)
@@ -2050,10 +2047,7 @@
 		)
 		(polygon
 			(pts
-				(xy 114 88.5)
-				(xy 138.6 88.5)
-				(xy 138.6 98)
-				(xy 114 98)
+				(xy 114 90.5) (xy 141.4 90.5) (xy 141.4 98) (xy 114 98)
 			)
 		)
 	)
@@ -2076,12 +2070,7 @@
 		)
 		(polygon
 			(pts
-				(xy 114 98)
-				(xy 120 98)
-				(xy 120 102)
-				(xy 138.6 102)
-				(xy 138.6 109.5)
-				(xy 114 109.5)
+				(xy 114 98) (xy 120 98) (xy 120 102) (xy 141.4 102) (xy 141.4 109.5) (xy 114 109.5)
 			)
 		)
 	)
@@ -2104,10 +2093,7 @@
 		)
 		(polygon
 			(pts
-				(xy 121 98)
-				(xy 138.6 98)
-				(xy 138.6 102)
-				(xy 121 102)
+				(xy 121.5 98) (xy 141.4 98) (xy 141.4 102) (xy 127 102) (xy 125 103.75) (xy 121.5 103.75)
 			)
 		)
 	)
@@ -2130,10 +2116,7 @@
 		)
 		(polygon
 			(pts
-				(xy 114 88.5)
-				(xy 138.6 88.5)
-				(xy 138.6 98)
-				(xy 114 98)
+				(xy 114 90.5) (xy 141.4 90.5) (xy 141.4 98) (xy 114 98)
 			)
 		)
 	)
@@ -2156,17 +2139,12 @@
 		)
 		(polygon
 			(pts
-				(xy 114 98)
-				(xy 120 98)
-				(xy 120 102)
-				(xy 138.6 102)
-				(xy 138.6 109.5)
-				(xy 114 109.5)
+				(xy 114 98) (xy 120 98) (xy 120 102) (xy 141.4 102) (xy 141.4 109.5) (xy 114 109.5)
 			)
 		)
 	)
 	(gr_text "IN"
-		(at 90.4 96.46)
+		(at 89.87 97.46)
 		(layer "F.SilkS")
 		(uuid "d0e382c0-d1d0-5dea-b670-d3234963fce9")
 		(effects
@@ -2178,7 +2156,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 89.87 99)
+		(at 89.87 100)
 		(layer "F.SilkS")
 		(uuid "997dad07-d707-5cb6-b8bc-87828164db45")
 		(effects
@@ -2190,7 +2168,7 @@
 		)
 	)
 	(gr_text "VCOIL"
-		(at 89.87 101.54)
+		(at 89.87 102.54)
 		(layer "F.SilkS")
 		(uuid "731d96a9-cb55-5444-91a1-0d6af4808f44")
 		(effects
@@ -2202,7 +2180,7 @@
 		)
 	)
 	(gr_text "COM"
-		(at 132.9 90.4)
+		(at 128.49 94.92)
 		(layer "F.SilkS")
 		(uuid "ebd1b27c-2199-5cee-a855-f3b883220c27")
 		(effects
@@ -2213,7 +2191,7 @@
 		)
 	)
 	(gr_text "NC"
-		(at 132.93 108.6)
+		(at 128.49 105.08)
 		(layer "F.SilkS")
 		(uuid "03f929eb-2d06-50f3-ade2-8cabc6f6ebb4")
 		(effects
@@ -2223,8 +2201,41 @@
 			)
 		)
 	)
+	(gr_text "5V COIL"
+		(at 92.1 107.2)
+		(layer "F.SilkS")
+		(uuid "511821f0-6e59-574d-8e0d-482ce3fbcf72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "RELAY"
+		(at 92.1 105.4)
+		(layer "F.SilkS")
+		(uuid "9ba7a667-5d0b-5aa5-8433-fed6d9063b24")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "NO"
+		(at 128.49 100)
+		(layer "F.SilkS")
+		(uuid "aba2ecbd-5600-591c-b3c4-3a53c17175b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "IN"
-		(at 89.77 96.46)
+		(at 89.77 97.46)
 		(layer "B.SilkS")
 		(uuid "bbdf7931-69da-5c19-8cde-66e2fd4df611")
 		(effects
@@ -2236,7 +2247,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 89.77 99)
+		(at 89.77 100)
 		(layer "B.SilkS")
 		(uuid "df3dce4e-7624-5b56-b32e-43dad0bf1686")
 		(effects
@@ -2248,7 +2259,7 @@
 		)
 	)
 	(gr_text "VCOIL"
-		(at 89.77 101.54)
+		(at 89.77 102.54)
 		(layer "B.SilkS")
 		(uuid "06861e1c-7bf1-58b7-a68b-98895c86216b")
 		(effects
@@ -2260,7 +2271,7 @@
 		)
 	)
 	(gr_text "COM"
-		(at 131.1 94.92)
+		(at 133.9 94.92)
 		(layer "B.SilkS")
 		(uuid "1b9a1aa4-0303-5795-ac15-74f66dc10d51")
 		(effects
@@ -2272,7 +2283,7 @@
 		)
 	)
 	(gr_text "NO"
-		(at 131.1 100)
+		(at 133.9 100)
 		(layer "B.SilkS")
 		(uuid "053c9f33-62be-5f10-86d8-bfb590833abf")
 		(effects
@@ -2284,7 +2295,7 @@
 		)
 	)
 	(gr_text "NC"
-		(at 131.1 105.08)
+		(at 133.9 105.08)
 		(layer "B.SilkS")
 		(uuid "4ab64366-04cb-53e5-92ea-cccadd81a006")
 		(effects
@@ -2295,16 +2306,89 @@
 			(justify left mirror)
 		)
 	)
-	(gr_rect
-		(start 87.1 88.5)
-		(end 138.6 109.5)
+	(gr_line
+		(start 88.1 90.5)
+		(end 140.4 90.5)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
-		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "f26d050a-6a76-56bb-8c04-d974007acc77")
+		(uuid "ec7df875-59b4-57f6-a5a2-2099bfe20f81")
+	)
+	(gr_line
+		(start 141.4 91.5)
+		(end 141.4 108.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "053a2f97-3d0c-50e9-932c-998cc507c3cb")
+	)
+	(gr_line
+		(start 140.4 109.5)
+		(end 88.1 109.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "20bab338-be20-5d81-8ee9-353533e6d157")
+	)
+	(gr_line
+		(start 87.1 108.5)
+		(end 87.1 91.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4e9fe447-9519-53ca-aff1-0231580e66b0")
+	)
+	(gr_arc
+		(start 87.1 91.5)
+		(mid 87.392893 90.792893)
+		(end 88.1 90.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ded0d7f8-2338-5a72-b1d7-a4d602eef9d7")
+	)
+	(gr_arc
+		(start 140.4 90.5)
+		(mid 141.107107 90.792893)
+		(end 141.4 91.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3513b055-0af8-5743-8404-6e016d8af1fb")
+	)
+	(gr_arc
+		(start 141.4 108.5)
+		(mid 141.107107 109.207107)
+		(end 140.4 109.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8bec16a8-10be-5ff7-b16a-550aaaca55f5")
+	)
+	(gr_arc
+		(start 88.1 109.5)
+		(mid 87.392893 109.207107)
+		(end 87.1 108.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5a9453f8-8703-5c12-8321-665abb772a6e")
 	)
 	(embedded_fonts no)
 )
