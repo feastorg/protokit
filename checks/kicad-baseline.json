@@ -207,6 +207,11 @@
    "warning:silk_overlap": 9
   },
   "widgets/prog-attiny-isp/prog-attiny-isp.kicad_sch:erc": {},
+  "widgets/pwr-ap63205-buck-tsot26/pwr-ap63205-buck-tsot26.kicad_pcb:drc": {
+   "unconnected": 0,
+   "warning:silk_edge_clearance": 5
+  },
+  "widgets/pwr-ap63205-buck-tsot26/pwr-ap63205-buck-tsot26.kicad_sch:erc": {},
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_pcb:drc": {
    "excluded:starved_thermal": 1,
    "unconnected": 0,
