@@ -254,7 +254,7 @@ The same tag deploys https://feastorg.github.io/protokit/ (`pages.yml`): the doc
 feastorg.github.io reads for the item pages, and redirects to its pages
 (`scripts/stage_site.py`). The release does not wait for the site. If the commit has no
 successful Docs run, `pages.yml` fails and says so: re-run Docs, then run `pages.yml` by
-hand for the tag.
+hand for the tag, within the 90 days its artifact is kept.
 
 ## KiCad
 

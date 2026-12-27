@@ -6,7 +6,8 @@ name: Pages
 # It never rebuilds, and release.yml neither waits for it nor needs it.
 #
 # Run by hand for a tag, it deploys that tag's site again, or for the first time when the
-# tag was pushed before its Docs run had finished.
+# tag was pushed before its Docs run had finished. It needs that run's artifact, which is
+# kept 90 days.
 
 on:
   push:
@@ -93,6 +94,7 @@ jobs:
           path: _site
 
   # Apart from staging, so that a failed deploy is re-run on its own, on the same artifact.
+  # That artifact is kept for one day: later, run Pages by hand for the tag instead.
   deploy:
     needs: stage
     runs-on: ubuntu-latest
