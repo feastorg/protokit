@@ -1472,7 +1472,7 @@
 			(effects
 				(font
 					(size 0.8 0.8)
-					(thickness 0.12)
+					(thickness 0.15)
 				)
 				(justify right top mirror)
 			)
@@ -1882,13 +1882,13 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at -1.4288 1.0725 0)
+			(at -1.4788 1.0725 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(effects
 				(font
 					(size 0.90871 0.90871)
-					(thickness 0.10729)
+					(thickness 0.15)
 				)
 				(justify left bottom mirror)
 			)
@@ -2451,7 +2451,7 @@
 			(effects
 				(font
 					(size 1.1557 1.1557)
-					(thickness 0.1143)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -2782,25 +2782,25 @@
 		(uuid "f8e78fe5-aef1-4e5c-9219-09820a355eed")
 	)
 	(gr_text "+"
-		(at 146.11985 98.49485 0)
+		(at 146.17985 98.52485 0)
 		(layer "F.SilkS")
 		(uuid "e9a8c875-9f9c-4f1f-84d0-098bd8e8685e")
 		(effects
 			(font
 				(size 1.1684 1.1684)
-				(thickness 0.1016)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
 	)
 	(gr_text "+"
-		(at 146.5961 98.6536 -90)
+		(at 146.5961 98.6836 -90)
 		(layer "B.SilkS")
 		(uuid "b06ed4b2-1b84-49bc-9225-51851691aa58")
 		(effects
 			(font
 				(size 1.1684 1.1684)
-				(thickness 0.1016)
+				(thickness 0.15)
 			)
 			(justify left bottom mirror)
 		)
@@ -2812,7 +2812,7 @@
 		(effects
 			(font
 				(size 1.308608 1.308608)
-				(thickness 0.113792)
+				(thickness 0.15)
 			)
 			(justify left mirror)
 		)
@@ -2824,7 +2824,7 @@
 		(effects
 			(font
 				(size 1.308608 1.308608)
-				(thickness 0.113792)
+				(thickness 0.15)
 			)
 			(justify left mirror)
 		)
@@ -2836,7 +2836,7 @@
 		(effects
 			(font
 				(size 1.308608 1.308608)
-				(thickness 0.113792)
+				(thickness 0.15)
 			)
 			(justify left mirror)
 		)
@@ -2848,7 +2848,7 @@
 		(effects
 			(font
 				(size 1.308608 1.308608)
-				(thickness 0.113792)
+				(thickness 0.15)
 			)
 			(justify left mirror)
 		)
@@ -2860,7 +2860,7 @@
 		(effects
 			(font
 				(size 1.308608 1.308608)
-				(thickness 0.113792)
+				(thickness 0.15)
 			)
 			(justify left mirror)
 		)

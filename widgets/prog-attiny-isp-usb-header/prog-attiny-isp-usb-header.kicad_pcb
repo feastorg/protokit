@@ -3352,7 +3352,7 @@
 		(effects
 			(font
 				(size 0.8 0.65)
-				(thickness 0.1)
+				(thickness 0.15)
 			)
 			(justify left)
 		)
@@ -3364,7 +3364,7 @@
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -3376,7 +3376,7 @@
 		(effects
 			(font
 				(size 0.9017 0.9017)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify right top)
 		)
@@ -3388,7 +3388,7 @@
 		(effects
 			(font
 				(size 0.9017 0.9017)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify right top)
 		)
@@ -3400,7 +3400,7 @@
 		(effects
 			(font
 				(size 0.9017 0.9017)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -3412,19 +3412,19 @@
 		(effects
 			(font
 				(size 0.9017 0.9017)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify right top)
 		)
 	)
 	(gr_text "5"
-		(at 139.928603 115.163594 0)
+		(at 139.798603 115.163594 0)
 		(layer "F.SilkS")
 		(uuid "fa596059-0fdc-4d4c-8262-db08885a1b4a")
 		(effects
 			(font
 				(size 0.93472 0.93472)
-				(thickness 0.08128)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -3436,7 +3436,7 @@
 		(effects
 			(font
 				(size 0.93472 0.93472)
-				(thickness 0.08128)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -3448,7 +3448,7 @@
 		(effects
 			(font
 				(size 0.986089 0.986089)
-				(thickness 0.1)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -3460,7 +3460,7 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.14224)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -3472,19 +3472,19 @@
 		(effects
 			(font
 				(size 1.1557 1.1557)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
 	)
 	(gr_text "C1"
-		(at 140.25 108.813594 90)
+		(at 140.28 108.813594 90)
 		(layer "B.SilkS")
 		(uuid "ac9bbea3-f6d9-5afb-96cb-2bd295e12f26")
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.1)
+				(thickness 0.15)
 			)
 			(justify mirror)
 		)
@@ -3496,7 +3496,7 @@
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify left bottom mirror)
 		)
@@ -3508,19 +3508,19 @@
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify left bottom mirror)
 		)
 	)
 	(gr_text "R2"
-		(at 155.073353 109.893094 270)
+		(at 155.143353 110.053094 270)
 		(layer "B.SilkS")
 		(uuid "1c08d8b8-9bb9-5312-80bb-5ddb82ff4d58")
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.1143)
+				(thickness 0.15)
 			)
 			(justify left bottom mirror)
 		)
@@ -3532,7 +3532,7 @@
 		(effects
 			(font
 				(size 1.63576 1.63576)
-				(thickness 0.14224)
+				(thickness 0.15)
 			)
 			(justify left bottom mirror)
 		)
