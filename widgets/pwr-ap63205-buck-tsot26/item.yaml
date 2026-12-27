@@ -1,0 +1,7 @@
+name: pwr-ap63205-buck-tsot26
+kind: widget
+summary: "AP63205 synchronous buck breakout, 3.8-32 V in, 5 V out onto the power rails"
+source: kicad
+origin: null
+licence: CERN-OHL-S-2.0
+status: concept
