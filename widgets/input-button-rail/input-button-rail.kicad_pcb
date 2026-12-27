@@ -1241,10 +1241,22 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "PWR RAIL"
-		(at 153.9049 101.5061 270)
+	(gr_text "PWR"
+		(at 153.9049 101.4561 270)
 		(layer "F.SilkS")
 		(uuid "67070006-c013-536f-aede-3ff922982361")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "RAIL"
+		(at 153.9049 105.82 270)
+		(layer "F.SilkS")
+		(uuid "637e860f-cc13-4d03-8bdd-2c6c5cea5cfb")
 		(effects
 			(font
 				(size 0.8 0.8)
