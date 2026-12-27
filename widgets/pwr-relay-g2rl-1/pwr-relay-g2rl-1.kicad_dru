@@ -8,7 +8,7 @@
 	(condition "(A.NetName == '/COM' || A.NetName == '/NO' || A.NetName == '/NC') && B.NetName != '/COM' && B.NetName != '/NO' && B.NetName != '/NC'")
 	(constraint clearance (min 8mm)))
 
-# COM, NO and NC keep 2.4 mm from each other: the contact pours are filled 2.5 mm apart, and
+# COM, NO and NC keep 2.4 mm from each other: the contact pours are filled to this rule, and
 # J2's stock land (2.6 mm pads on a 5.08 mm pitch) leaves 2.48 mm between its pads.
 (rule "contacts apart"
 	(condition "(A.NetName == '/COM' || A.NetName == '/NO' || A.NetName == '/NC') && (B.NetName == '/COM' || B.NetName == '/NO' || B.NetName == '/NC') && A.NetName != B.NetName")
