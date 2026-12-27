@@ -32,7 +32,8 @@ headers straddle the centre channel (columns c and g, say), and each pin has its
 back is at most 1.2 mm thick, under the header's 2.5 mm plastic.
 
 Silkscreen text is 1.0 mm tall except the back's "TSSOP-20", which stays 0.8 mm: it runs
-between the ends of U2's outline, where 0.81 mm fits.
+between the ends of U2's outline, where 0.81 mm fits. At 1.0 mm it fits only about 4.3 mm
+off U2, beside the header pins, where it would no longer read as U2's.
 
 ## pinout
 

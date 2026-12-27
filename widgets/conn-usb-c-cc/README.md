@@ -63,10 +63,10 @@ header's 1.4 mm of pin below the board stops short of a breadboard that J2 holds
 below it). On the back the stock numbering puts pin 2 where upstream's pin 3 was: pin 2
 is now beside pin 1 (VUSB) and pin 3 beside pin 4 (GND).
 
-Silkscreen text is 1.0 mm tall except: SBU2 and SBU1 stay 0.8 mm (0.82 mm fits between
+Silkscreen text is 1.0 mm tall except: SBU2 and SBU1 stay 0.8 mm (0.84 mm fits between
 J1's pads and J2 pin 3, 0.88 mm between D1's name and pin 7), D1's name is 0.9 mm (1.0 mm
 does not fit between J1's shell slot and D1's outline), and the back's "USB-C breakout"
-stays 0.8 mm (0.84 mm fits between the edge and J2's outline).
+stays 0.8 mm (0.83 mm fits between the edge and J2's outline).
 
 ## parts dump
 
