@@ -37,6 +37,7 @@ board; KiCad's DRC reports nothing for it.
 
 ## layout
 
-17.78 x 19.05 mm, two layers. The back is a ground pour that joins the shield pin, both
-mounting posts and J2's GND pin; the signal is one 0.25 mm track on the front, straight from
-the jack's centre pin to J2.
+17.78 x 17.78 mm, two layers. J2's pins sit 2.9 mm below the jack's, just clear of the
+jack's housing, so the header's joints stay off it. The back is a ground pour that joins the
+shield pin, both mounting posts and J2's GND pin; the signal is one 0.25 mm track on the
+front, straight from the jack's centre pin to J2.
