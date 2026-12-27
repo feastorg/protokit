@@ -73,9 +73,8 @@ D1 is bidirectional, as the IOCT slice's output TVS diodes are after its change 
 SMF33CA, so the output terminals
 can go either way round (see above for a polarised load). MCC's SMF series sheet (SMF5.0A
 to SMF200CA, Rev. 4-1, 07/29/2024) gives the SMF33CA a 33 V standoff, breakdown 36.70 to
-40.60 V, and a clamp of 53.3 V at 3.8 A, below the relay's 60 V. Distributor listings for
-Littelfuse's SMF33CA give the same figures (DigiKey, JLCPCB C1851347); I have not read
-Littelfuse's own sheet. An inductive load still wants a flyback diode across it, or D1
+40.60 V, and a clamp of 53.3 V at 3.8 A, below the relay's 60 V. Littelfuse's SMF series
+sheet (revised 11/02/23) gives its SMF33CA the same figures. An inductive load still wants a flyback diode across it, or D1
 takes the coil's energy at every switch-off.
 
 ## layout
