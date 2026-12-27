@@ -26,7 +26,7 @@ silkscreen marks GND and SIG beside them.
 
 | Ref | Value | Land | Note |
 |---|---|---|---|
-| J1 | Amphenol RF 031-5431-1010 | KiCad-Master-Lib `KMLib_Connectors:03154311010` | symbol `KMLib_Connectors:031-5431-1010_BNC_Coaxial_Right_Angle`; PCB bulkhead receptacle, 15.8 mm tall |
+| J1 | Amphenol RF 031-5431-1010 | KiCad-Master-Lib `KMLib_Connectors:03154311010` | symbol `KMLib_Connectors:031-5431-1010_BNC_Coaxial_Right_Angle`; PCB bulkhead receptacle, 15.6 mm tall (Amphenol drawing 31-5431-1010 rev E, 11/29/12) |
 | J2 | 1x02 pin header, 2.54 mm | `Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical` | |
 
 The jack's square housing sits on the board with its face 0.25 mm inside the top edge, as
