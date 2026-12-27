@@ -106,6 +106,32 @@ class BuildOutputsTest(unittest.TestCase):
         made = sorted(p.name for p in (self.root / "build" / "outputs").glob("*.zip"))
         self.assertEqual(made, ["led-x.zip", "led-x_big.zip"])
 
+    def test_the_list_names_the_boards_that_get_a_zip_and_an_ibom_for_a_widget(self):
+        self.widget("led-x")
+        self.widget("relay-y", extra="release: false\n")
+        self.widget("proto-z", extra="unreleased: [cell]\n")
+        d = self.root / "widgets" / "proto-z"
+        (d / "cell").mkdir()
+        (d / "cell" / "proto-z_cell.kicad_pcb").write_text("")
+        board = self.root / "boards" / "grid" / "10x24"
+        board.mkdir(parents=True)
+        (board / "grid_10x24.kicad_pcb").write_text("")
+        (board / "grid_10x24.kicad_pro").write_text("{}")
+        (board.parent / "item.yaml").write_text(
+            ITEM.format(name="grid", extra="").replace("kind: widget", "kind: board"))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(build_outputs.main(self.root, ["--list"]), 0)
+        self.assertEqual(json.loads(out.getvalue()), [
+            {"path": "boards/grid/10x24/grid_10x24.kicad_pcb", "ibom": False},
+            {"path": "widgets/led-x/led-x.kicad_pcb", "ibom": True},
+            {"path": "widgets/proto-z/proto-z.kicad_pcb", "ibom": True}])
+        self.assertFalse((self.root / "build").exists())
+
+    def test_an_unknown_argument_is_refused(self):
+        with self.assertRaises(SystemExit):
+            build_outputs.main(self.root, ["--lsit"])
+
     def test_gerbers_are_one_fixed_layer_set_with_zones_refilled_and_silk_clipped(self):
         self.widget("led-x")
         self.stub()

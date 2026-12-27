@@ -218,6 +218,15 @@ board stores.
 - A generated board's `.kicad_pro` is written by `just generate`, so an exclusion added
   to it is lost: fix the violation in `board.py`.
 
+## Docs outputs
+
+`docs.yml` builds both renders and `PCB.pdf` of every released board, with
+`Schematic.pdf` where it has a schematic and an interactive BOM for a widget, as the
+`kibot-docs` artifact. bread-infra's `kibot-docs.yml` does the work;
+`scripts/build_outputs.py --list` names the boards, the same ones the fab outputs hold. It
+is not a required check, and neither `ci.yml` nor a release waits for it: ERC, DRC and the
+gerbers stay in `ci.yml`.
+
 ## Releases
 
 Fab outputs are never committed. CI builds every released board's gerbers and drill
