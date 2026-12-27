@@ -9697,7 +9697,7 @@
 		(uuid "ad396b73-82de-5795-bd0c-4972df96d9c2")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
@@ -9708,18 +9708,18 @@
 		(uuid "1dbed3a8-1e36-528b-bcf5-80dcb7b7f7ea")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "16"
-		(at 154.7522 97.3836 90)
+		(at 154.7922 97.5836 90)
 		(layer "F.SilkS")
 		(uuid "e2196dc7-53ae-5ef7-aefa-2e54dd1bf18b")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
@@ -9730,7 +9730,7 @@
 		(uuid "2e43f52c-b46a-5004-9dc8-613f460e2e42")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
@@ -9741,7 +9741,7 @@
 		(uuid "0a2b9dd9-92da-5fbb-a8e7-3963cbda616d")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
@@ -9753,7 +9753,7 @@
 		(uuid "4c0ca80c-28b5-5903-aed0-beaec4aa2da0")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
@@ -9765,7 +9765,7 @@
 		(uuid "c5f926d1-d960-5a81-8d9f-152d9120c711")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
@@ -9777,7 +9777,7 @@
 		(uuid "6b7546a7-f1b0-57a8-8548-de907bfccf5f")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
