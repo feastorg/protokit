@@ -5005,7 +5005,7 @@
 		(uuid "ebe01a33-894c-4e55-9396-2418b9d165f0")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom)
@@ -5017,7 +5017,7 @@
 		(uuid "cd950fb5-4130-48fd-8042-91c9429583a6")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom)
@@ -5029,7 +5029,7 @@
 		(uuid "98149168-ddf9-4b88-ac2b-2891fd2ba661")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom)
@@ -5041,7 +5041,7 @@
 		(uuid "a950de8b-0f8c-4eb0-b94d-9e07de382798")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom)
@@ -5053,7 +5053,7 @@
 		(uuid "8f5b66ff-44ba-4b9f-9f50-83a6bf486a3a")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom)
@@ -5065,7 +5065,7 @@
 		(uuid "b1024e42-d8d5-4f53-a554-be1c70111529")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
@@ -5077,7 +5077,7 @@
 		(uuid "70d44681-8d2f-4188-8515-b5ff673b22b0")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
@@ -5089,7 +5089,7 @@
 		(uuid "a64d5157-1f6e-4f7b-8bc6-af14ea28536b")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
@@ -5101,7 +5101,7 @@
 		(uuid "bb83c0a1-064e-47e3-b91b-f9464dbc00d9")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
@@ -5113,7 +5113,7 @@
 		(uuid "fe82c810-5d84-432a-9c28-18bc0ea4eb91")
 		(effects
 			(font
-				(size 0.93472 0.93472)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
