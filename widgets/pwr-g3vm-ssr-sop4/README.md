@@ -30,8 +30,14 @@ IFT as 1 mA maximum and the operating LED current as 2 mA typical, 25 mA maximum
 (Recommended Operating Conditions), so either logic level turns the relay on.
 
 The output is a pair of MOSFETs in series, so it switches either polarity, and D1 is
-bidirectional: OUT+ and OUT- are names, not a requirement on the load. It switches DC
-either way round, or AC up to 33 V peak.
+bidirectional: OUT+ and OUT- are names, and the two terminals are interchangeable. It
+switches DC either way round, or AC up to 33 V peak.
+
+That is not true of a load that has a polarity. A valve or coil with a built-in flyback
+diode, wired backwards, shorts its supply through that diode as soon as the output closes.
+The relay is rated 700 mA continuous and 2.1 A for 100 ms at duty 1/10 (K347-E1, pulse ON
+current); a supply that can deliver more can damage it, and a relay that fails shorted no
+longer turns the load off. Wire such a load the way its own diode requires.
 
 ## ratings
 
@@ -63,12 +69,14 @@ peak.
 | R1 | 1.3 kΩ | `Resistor_SMD:R_0603_1608Metric` | LED current, above |
 | D1 | SMF33CA TVS, bidirectional | `Diode_SMD:D_SMF` | across the output: clamps an inductive load's turn-off spike under the 60 V rating |
 
-D1 is the bidirectional part where the IOCT slice fits the unidirectional SMF33A, so the
-widget works with the load wired either way round. Littelfuse's SMF33CA breaks down at
-36.7 V minimum and clamps at 53.3 V at 3.8 A (200 W, 10/1000 µs), below the relay's 60 V.
-Those are the figures distributors list for the part (DigiKey, JLCPCB C1851347); I have not
-read them from Littelfuse's own sheet. An inductive load still wants a flyback diode across
-it, or D1 takes the coil's energy at every switch-off.
+D1 is bidirectional, as the IOCT slice's output TVS diodes are after its change to the
+SMF33CA, so the output terminals
+can go either way round (see above for a polarised load). MCC's SMF series sheet (SMF5.0A
+to SMF200CA, Rev. 4-1, 07/29/2024) gives the SMF33CA a 33 V standoff, breakdown 36.70 to
+40.60 V, and a clamp of 53.3 V at 3.8 A, below the relay's 60 V. Distributor listings for
+Littelfuse's SMF33CA give the same figures (DigiKey, JLCPCB C1851347); I have not read
+Littelfuse's own sheet. An inductive load still wants a flyback diode across it, or D1
+takes the coil's energy at every switch-off.
 
 ## layout
 
