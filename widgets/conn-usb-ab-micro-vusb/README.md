@@ -76,5 +76,5 @@ have not checked.
 - 1 × MIC2920A-3.3WS (Microchip), SOT-223 ([datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/mic2920.pdf))
 - 2 × TZMC3V6-GS08 (Vishay), 3.6 V zener, MiniMELF ([datasheet](https://www.vishay.com/docs/84122/tzm.pdf))
 - 3 × 0603 resistor: 1.5 kOhm, 2 × 68 Ohm
-- 2 × 0805 capacitor: 100 nF (C1), 22 uF 6.3 V or more X5R/X7R (C2)
+- 2 × 0805 capacitor: 100 nF (C1), 22 uF 10 V or more X5R/X7R (C2; check the part's DC-bias curve)
 - 1 × 1x05 2.54 mm pin header, 1 × 2x02 2.54 mm pin header
