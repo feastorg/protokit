@@ -1,0 +1,111 @@
+name: Pages
+
+# Pushing a CalVer tag deploys https://feastorg.github.io/protokit/ from the docs outputs
+# docs.yml built for the tagged commit on main: the renders, PDFs and interactive BOMs, the
+# outputs.json and catalog.json that feastorg.github.io reads, and redirects to its pages.
+# It never rebuilds, and release.yml neither waits for it nor needs it.
+#
+# Run by hand for a tag, it deploys that tag's site again, or for the first time when the
+# tag was pushed before its Docs run had finished. It needs that run's artifact, which is
+# kept 90 days.
+
+on:
+  push:
+    tags: ["[0-9][0-9][0-9][0-9].[0-9]+.[0-9]+"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The release to deploy, such as 2026.12.0"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # In the C locale [0-9] is the ASCII digits only.
+      - name: Check the tag
+        env:
+          LC_ALL: C
+        run: |
+          if ! [[ "$TAG" =~ ^[0-9]{4}\.(1[0-2]|[1-9])\.(0|[1-9][0-9]*)$ ]]; then
+            echo "::error::$TAG is not YYYY.M.PATCH with no leading zeros, such as 2027.1.0"
+            exit 1
+          fi
+
+      # All of main, to check that the tagged commit is on it.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/tags/${{ env.TAG }}
+          fetch-depth: 0
+
+      - name: Find main's Docs build of this commit
+        id: find
+        run: |
+          sha=$(git rev-parse HEAD)
+          if ! git merge-base --is-ancestor "$sha" origin/main; then
+            echo "::error::$sha is not on main"
+            exit 1
+          fi
+          run_id=$(gh run list --workflow Docs --branch main --event push --commit "$sha" --status success \
+            --json databaseId --jq '.[0].databaseId')
+          if [ -z "$run_id" ]; then
+            echo "::error::no successful Docs run on main for $sha: once it has one, run Pages by hand for $TAG"
+            exit 1
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+
+      # With github-token, the action downloads from that run, not this one.
+      - name: Download its docs outputs
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: kibot-docs
+          path: _site
+          run-id: ${{ steps.find.outputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
+
+      - name: Add the catalog and the redirects
+        env:
+          SHA: ${{ steps.find.outputs.sha }}
+        run: uv run --locked python scripts/stage_site.py _site --tag "$TAG" --commit "$SHA"
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  # Apart from staging, so that a failed deploy is re-run on its own, on the same artifact.
+  # That artifact is kept for one day: later, run Pages by hand for the tag instead.
+  deploy:
+    needs: stage
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
