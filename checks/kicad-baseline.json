@@ -165,7 +165,7 @@
   "widgets/input-button-rail/input-button-rail.kicad_pcb:drc": {
    "unconnected": 0,
    "warning:silk_edge_clearance": 5,
-   "warning:silk_over_copper": 10,
+   "warning:silk_over_copper": 9,
    "warning:silk_overlap": 3
   },
   "widgets/input-button-rail/input-button-rail.kicad_sch:erc": {},
