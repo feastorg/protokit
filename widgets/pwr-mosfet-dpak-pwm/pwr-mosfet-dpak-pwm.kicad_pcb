@@ -1407,7 +1407,7 @@
 		(uuid "c739493f-55e4-4b4c-a058-10676deb23ee")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)

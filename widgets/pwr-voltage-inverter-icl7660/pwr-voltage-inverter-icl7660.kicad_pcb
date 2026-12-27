@@ -893,7 +893,7 @@
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.9017 0.9017)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -1033,12 +1033,12 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 2.54 -0.635 0)
+			(at 2.54 -0.545 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.9017 0.9017)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -1183,7 +1183,7 @@
 			(layer "B.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top mirror)
@@ -1334,7 +1334,7 @@
 			(uuid "7c5cf12b-39ea-59f0-a32e-12deaa6ef3e6")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
@@ -1599,7 +1599,7 @@
 			(layer "B.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top mirror)
@@ -1744,12 +1744,12 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 2.195 0 270)
+			(at 2.295 0.215 270)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)

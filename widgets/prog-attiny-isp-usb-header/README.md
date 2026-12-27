@@ -9,6 +9,11 @@ USB version pin compatible with conn-usb-ab-micro-vusb breakout.
 The chip sits in U1 (8-pin DIP) or U2 (8-pin SOIC, 208 mil): the two lands share one site,
 and one or the other is fitted. The pinout is the same for the ATtiny25.
 
+Silkscreen text is 1.0 mm tall where it fits. `USB` stays 0.8 mm (2.28 mm between the board
+edge and J4's outline; 0.86 mm would fit), `PB` 0.8 mm (between two vias 1.0 mm apart) and
+the back `C1` 0.8 mm (1.34 mm between the edge and C1's pads); `PB1` is 0.95 mm (1.47 mm
+between U1's and D2's outlines).
+
 ## pinout
 
 Checked against Microchip (Atmel) ATtiny25/45/85 datasheet 2586Q–AVR–08/2013: Figure 1-1
