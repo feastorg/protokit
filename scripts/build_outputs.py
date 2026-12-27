@@ -1,6 +1,7 @@
 """Build every released item's fab outputs: gerbers and drill files, one zip per board.
 
-    python3 scripts/build_outputs.py   # into build/outputs/
+    python3 scripts/build_outputs.py          # into build/outputs/
+    python3 scripts/build_outputs.py --list   # the boards, as JSON for docs.yml
 
 Every board (.kicad_pcb) in an item folder whose item.yaml does not say
 `release: false`, outside the folders its `unreleased` names, is exported with kicad-cli
@@ -13,8 +14,12 @@ outline gerber draws nothing, is refused, as are two boards with the same file n
 Each board's files are zipped as build/outputs/<board>.zip, with fixed timestamps so
 the same files make the same zip, and build/outputs/MANIFEST.txt lists each zip and
 what is in it.
+
+--list builds nothing and prints the same boards, each with whether the docs make it an
+interactive BOM: a widget's parts are soldered from one, and a prototyping board has none.
 """
 
+import json
 import re
 import shutil
 import subprocess
@@ -37,8 +42,8 @@ FILE_FUNCTION = re.compile(r"%TF\.FileFunction,([^*]*)\*%")
 STAMP = (1980, 1, 1, 0, 0, 0)  # zip's earliest date: the same files make the same zip
 
 
-def boards(root: Path) -> list[Path]:
-    """Every board in a released item's folder."""
+def released(root: Path) -> list[tuple[Path, dict]]:
+    """Every board in a released item's folder, with its item."""
     items, errors = load(root)
     if errors:
         raise SystemExit("item.yaml errors; run `just check`:\n" + "\n".join(errors))
@@ -50,8 +55,18 @@ def boards(root: Path) -> list[Path]:
         for f in sorted(d.rglob("*.kicad_pcb")):
             if not any(part.startswith(".") for part in f.relative_to(root).parts) \
                     and f.relative_to(d).parts[0] not in held:
-                found.append(f)
+                found.append((f, item))
     return found
+
+
+def boards(root: Path) -> list[Path]:
+    return [board for board, _ in released(root)]
+
+
+def listing(root: Path) -> list[dict]:
+    """The boards as bread-infra's kibot-docs.yml takes them."""
+    return [{"path": board.relative_to(root).as_posix(), "ibom": item["kind"] == "widget"}
+            for board, item in released(root)]
 
 
 def run(args: list[str], what: str) -> None:
@@ -94,7 +109,12 @@ def write_zip(path: Path, files: list[Path]) -> None:
             z.writestr(info, f.read_bytes())
 
 
-def main(root: Path = Path(".")) -> int:
+def main(root: Path = Path("."), argv: list[str] | None = None) -> int:
+    if argv == ["--list"]:
+        print(json.dumps(listing(root)))
+        return 0
+    if argv:
+        raise SystemExit(f"usage: build_outputs.py [--list], not {' '.join(argv)}")
     out = root / OUTPUTS
     if out.exists():
         shutil.rmtree(out)
@@ -117,4 +137,4 @@ def main(root: Path = Path(".")) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(argv=sys.argv[1:]))
