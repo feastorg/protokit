@@ -1481,7 +1481,7 @@
 		)
 	)
 	(gr_text "R"
-		(at 151.75 96.7 0)
+		(at 151.1 96.7 0)
 		(layer "F.SilkS")
 		(uuid "5cd3c08f-6b44-51c4-a7eb-ee20b0297727")
 		(effects
@@ -1503,12 +1503,12 @@
 		)
 	)
 	(gr_text "1 GND\n2 R\n3 RS\n4 LS\n5 L"
-		(at 152.65 94.6 0)
+		(at 151.85 94.6 0)
 		(layer "F.SilkS")
 		(uuid "e9642334-5ccf-5fd3-ab62-a66960023c19")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left)
@@ -1520,7 +1520,7 @@
 		(uuid "ffc41df2-20a0-5d28-9e02-7bc7a1d01e9a")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)

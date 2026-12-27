@@ -76,6 +76,9 @@ and beside pins 2, 3 and 5 the resistor lands and a via leave at most 0.64 mm th
 0.15 mm from silkscreen, pads and vias, where the shortest name, `ID`, is 0.99 mm wide at
 0.8 mm. Right of the pins, 0.25 mm is left before the edge.
 
+C2's reference on the back stays 0.91 mm tall: it sits between J3's outline and the Vcc
+label, over a via, and the nearest spot clear for 1.0 mm text is 2.2 mm away, off C2.
+
 ## parts dump
 
 - [Amphenol ICC (FCI) - 10104111-0001LF - CONN RCPT USB2.0 MICRO AB SMD RA](https://www.digikey.ca/en/products/detail/amphenol-cs-fci/10104111-0001LF/2350354)

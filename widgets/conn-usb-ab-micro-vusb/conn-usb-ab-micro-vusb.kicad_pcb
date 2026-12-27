@@ -1465,13 +1465,13 @@
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
 		(property "Reference" "U1"
-			(at -0.4384 1.143 0)
+			(at -0.6384 1.143 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "7ce3ce20-15dd-5f75-8d96-bc7ae7f90ecf")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top mirror)

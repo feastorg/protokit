@@ -756,7 +756,7 @@
 		(uuid "65182b7b-5b0f-5603-a888-a35d1265f8f3")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
@@ -768,7 +768,7 @@
 		(uuid "77b9f118-c9a6-5fa9-95f2-bf4fbc937a52")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
@@ -780,7 +780,7 @@
 		(uuid "0003b74b-2407-546c-8631-ca2fe8068a62")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
