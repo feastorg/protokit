@@ -24,8 +24,7 @@ gate low while IN floats, so the relay stays released until the logic drives IN.
 | J2 (contacts, front) | 1 (bottom, the pad with square corners) | NC | K1 pin 12 (Omron's 2), closed to COM while the coil is released |
 
 Top and bottom are with J1 on the left and J2's wire entries facing the right-hand edge.
-The front silkscreen marks COM above J2 and NC below it; the back marks all three beside
-J2's pins and the header's nets beside J1.
+Both sides mark COM, NO and NC beside J2's pins and the header's nets beside J1.
 
 K1 is KiCad's `Relay_THT:Relay_SPDT_Omron_G2RL-1` and `Relay:G2RL-1`. The footprint matches
 Omron's PCB mounting holes for the G2RL-1 (catalogue J117-E1-17): five 1.3 mm holes, the
@@ -53,9 +52,18 @@ overvoltage category III and pollution degree 3 (400 V in III/2); wire 0.14 to 2
 rigid or 26 to 14 AWG, 7 mm stripped, 0.5 to 0.6 Nm.
 
 The board is drawn for the relay's 12 A. Each contact net runs as a copper pour on both
-layers, 4.0 mm wide on each layer between K1 and J2 at its narrowest (NO; NC 4.5 mm, COM
-6.5 mm, measured on KiCad's zone fill); by IPC-2221's formula for outer layers, two 4.0 mm
-conductors of 35 µm (1 oz) copper carry 12 A at about 13 °C rise. The six contact pads
+layers, about 4.0 mm wide or more on each layer between K1 and J2 (NO 4.0 mm, COM 4.6 mm,
+measured on KiCad's zone fill) except where NC passes K1's NO pin. By IPC-2221's formula
+for outer layers, two 4.0 mm conductors of 35 µm (1 oz) copper carry 12 A at about 13 °C
+rise.
+
+NC narrows to 1.85 mm on each layer between K1's NO pin and the board's edge, because the
+relay sits on the board's centre line. It is under 4 mm wide for 7.7 mm, about 0.8 mΩ, or
+0.11 W at 12 A. The formula gives a long conductor of that width about 45 °C rise; this one
+is short and joins wide pours at both ends, which take heat from it. Its rise has not been
+measured.
+
+The six contact pads
 (K1 pins 11, 12 and 14, J2 pins 1 to 3) join their pours solid, an exception to the
 thermal reliefs the repository keeps on through-hole pads: spokes would narrow the 12 A
 path to their own width, at J2's NO pad two spokes of about 1.1 mm on each layer. A rule
@@ -64,12 +72,12 @@ in `pwr-relay-g2rl-1.kicad_dru` makes the exception, for those six pads only.
 ## creepage and clearance
 
 - **Contact side to logic side: 13.0 mm** on both layers, as drawn: the contact pours start
-  14 mm from the coil pins, and the nearest pads of the two sides (K1's NC pin and coil
+  14 mm from the coil pins' centres, and the nearest pads of the two sides (K1's NC pin and coil
   pin A1) are 14.5 mm apart. There is no slot; along the board's surface the creepage is
   the same distance. `pwr-relay-g2rl-1.kicad_dru` holds at least 8 mm, Omron's own figure
   for the relay, between any contact net and any other copper, so DRC fails a change that
   brings them closer.
-- **Between contacts**: the pours keep 2.5 mm apart; K1's NC and NO pads are 5.0 mm apart.
+- **Between contacts**: the pours keep 2.4 mm apart; K1's NC and NO pads are 5.0 mm apart.
   At J2 the stock land leaves 2.48 mm between neighbouring pads (5.08 mm pitch, 2.6 mm
   pads), the terminal block's own spacing. A second rule holds the contact nets at least
   2.4 mm from each other.
@@ -79,10 +87,9 @@ IEC 60664-1:2020, Table F.5 (creepage distances to avoid failure due to tracking
 for 250 V r.m.s. at pollution degree 2: 1.0 mm on printed wiring material (all groups
 except IIIb), and 1.25, 1.8 and 2.5 mm in material groups I, II and III; at pollution
 degree 3, 3.2, 3.6 and 4.0 mm. I read these figures from the 2018 committee draft of that
-edition. At pollution degree 2 the pours, 2.5 mm apart, meet the 250 V figure in every
-material group, group III at its limit. J2's land, at 2.48 mm, meets groups I and II and
-the printed-wiring figure but falls 0.02 mm short of group III. Neither meets pollution
-degree 3.
+edition. At pollution degree 2 the pours, 2.4 mm apart, and J2's land, at 2.48 mm, meet the
+250 V figure for material groups I and II and the printed-wiring figure, but fall short of
+group III's 2.5 mm. Neither meets pollution degree 3.
 
 This is not a mains-rated assembly: no part of the board has been assessed against a
 safety standard. Switching mains needs it off the breadboard, in an enclosure, with the
