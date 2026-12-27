@@ -19,7 +19,7 @@ footprint's name, `FTDI_DEVICE_SIDE`): pin 1, the square pad by the GRN label, i
 TXO and RXI are the device's names for its transmit and receive pins, as the silkscreen
 prints them. Those J2 pin names stay 0.8 mm tall: beside the jumpers' pin-1 marks 0.97 mm
 is free, and left of the vias between J2's pins at most 0.72 mm, where 1.0 mm text is 1.15 mm across.
-TXO alone would fit at 1.0 mm; it keeps the column's size.
+TXO alone would fit at 1.0 mm and VCC at 0.9 mm; both keep the column's size.
 
 Each breadboard pin n of J1 (on the back, pin 1 at the square pad) has three 3-pad
 solder jumpers, one per row of the matrix (the DTR/TX row at J2's pin 1 end). Bridging a
