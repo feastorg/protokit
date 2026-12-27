@@ -1280,12 +1280,12 @@
 		(descr "Inductor SMD 1008 (2520 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://ecsxtal.com/store/pdf/ECS-MPI2520-SMD-POWER-INDUCTOR.pdf)")
 		(tags "inductor")
 		(property "Reference" "L1"
-			(at 3.0436 0.6033 0)
+			(at 3.0436 0.7333 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top)
@@ -1425,12 +1425,12 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 1.905 -0.635 0)
+			(at 2.075 -0.757 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top)
@@ -1570,12 +1570,12 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 1.905 -0.4762 0)
+			(at 2.024 -1.0562 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify right top)
@@ -1869,7 +1869,7 @@
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -2014,7 +2014,7 @@
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -2159,7 +2159,7 @@
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -2304,7 +2304,7 @@
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -2466,7 +2466,7 @@
 		(uuid "c76e06fc-1204-5032-adbf-8fa991ce2026")
 		(effects
 			(font
-				(size 0.9017 0.9017)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left bottom)
@@ -2478,7 +2478,7 @@
 		(uuid "2fb08f92-a071-5c80-8a9f-6471b765bbb9")
 		(effects
 			(font
-				(size 0.922528 0.922528)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify right top)
@@ -2609,24 +2609,24 @@
 		(uuid "dd9f1215-7766-487a-9022-4a4937579f70")
 	)
 	(gr_text "MCP16252"
-		(at 140.40485 99.44735 0)
+		(at 140.3399 98.8723 0)
 		(layer "F.SilkS")
 		(uuid "be607c72-1c9a-4b01-ae6a-48f8c3d29785")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify left top)
 		)
 	)
 	(gr_text "5V\n3.3V"
-		(at 154.69235 103.4161 90)
+		(at 154.5624 103.4411 90)
 		(layer "F.SilkS")
 		(uuid "70b6892a-b1b8-4b98-b233-420232dc1c04")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 0.9 0.9)
 				(thickness 0.15)
 			)
 			(justify right bottom)

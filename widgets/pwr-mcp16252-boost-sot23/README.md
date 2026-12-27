@@ -8,6 +8,10 @@ Based on @stefan-lochbrunner's https://github.com/stefan-lochbrunner/breadboard-
 A Microchip MCP16252 synchronous boost converter: 0.82 V start-up, input below the output,
 3.3 V out with the jumper fitted, 5 V without.
 
+Silkscreen text is 1.0 mm tall where it fits. U1's reference stays 0.8 mm, between pad rows
+0.95 mm apart; the `5V`/`3.3V` legend is 0.9 mm, the most that clears R2's pads and J3's
+outline.
+
 ## pinout
 
 | Header | Pin | Net | Connects to |

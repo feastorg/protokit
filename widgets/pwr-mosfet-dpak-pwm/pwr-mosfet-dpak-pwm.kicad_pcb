@@ -1402,12 +1402,12 @@
 		)
 	)
 	(gr_text "+"
-		(at 156.1211 102.2026)
+		(at 156.1211 102.1526)
 		(layer "B.SilkS")
 		(uuid "c739493f-55e4-4b4c-a058-10676deb23ee")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 1 1)
 				(thickness 0.15)
 			)
 			(justify mirror)
