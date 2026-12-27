@@ -53,9 +53,10 @@ rigid or 26 to 14 AWG, 7 mm stripped, 0.5 to 0.6 Nm.
 
 The board is drawn for the relay's 12 A. Each contact net runs as a copper pour on both
 layers, about 4.0 mm wide or more on each layer between K1 and J2 (NO 4.0 mm, COM 4.6 mm,
-measured on KiCad's zone fill) except where NC passes K1's NO pin. By IPC-2221's formula
-for outer layers, two 4.0 mm conductors of 35 µm (1 oz) copper carry 12 A at about 13 °C
-rise.
+measured on KiCad's zone fill), with two exceptions: NC where it passes K1's NO pin, and
+NO, which narrows to 3.0 mm over the last 1.4 mm into J2's pad to keep clear of the pads
+beside it. By IPC-2221's formula for outer layers, two 4.0 mm conductors of 35 µm (1 oz)
+copper carry 12 A at about 13 °C rise.
 
 NC narrows to 1.85 mm on each layer between K1's NO pin and the board's edge, because the
 relay sits on the board's centre line. It is under 4 mm wide for 7.7 mm, about 0.8 mΩ, or
@@ -63,11 +64,11 @@ relay sits on the board's centre line. It is under 4 mm wide for 7.7 mm, about 0
 is short and joins wide pours at both ends, which take heat from it. Its rise has not been
 measured.
 
-The six contact pads
-(K1 pins 11, 12 and 14, J2 pins 1 to 3) join their pours solid, an exception to the
-thermal reliefs the repository keeps on through-hole pads: spokes would narrow the 12 A
-path to their own width, at J2's NO pad two spokes of about 1.1 mm on each layer. A rule
-in `pwr-relay-g2rl-1.kicad_dru` makes the exception, for those six pads only.
+The six contact pads (K1 pins 11, 12 and 14, J2 pins 1 to 3) join their pours solid, an
+exception to the thermal reliefs the repository keeps on through-hole pads: spokes would
+narrow the 12 A path to their own width, at J2's NO pad two spokes of about 1.1 mm on each
+layer. A rule in `pwr-relay-g2rl-1.kicad_dru` makes the exception, for those six pads
+only.
 
 ## creepage and clearance
 
