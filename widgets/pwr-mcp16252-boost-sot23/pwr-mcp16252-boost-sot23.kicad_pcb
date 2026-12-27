@@ -1280,7 +1280,7 @@
 		(descr "Inductor SMD 1008 (2520 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://ecsxtal.com/store/pdf/ECS-MPI2520-SMD-POWER-INDUCTOR.pdf)")
 		(tags "inductor")
 		(property "Reference" "L1"
-			(at 0.4445 0.6033 0)
+			(at 3.0436 0.6033 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
@@ -2488,7 +2488,7 @@
 		(start 152.46985 101.1936)
 		(end 153.42235 101.1936)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -2498,7 +2498,7 @@
 		(start 152.46985 103.0986)
 		(end 152.46985 101.1936)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -2508,7 +2508,7 @@
 		(start 153.42235 101.1936)
 		(end 153.42235 103.0986)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -2518,7 +2518,7 @@
 		(start 153.42235 103.0986)
 		(end 152.46985 103.0986)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
