@@ -70,6 +70,12 @@ in its own breadboard row; J3's two columns go into a pair of power rails, 7.62 
 10.16 mm from J2, as upstream drew them. Whether a given breadboard's rails sit there I
 have not checked.
 
+J2's pin names are on the back only, so they face the breadboard once it is plugged in.
+The front has no room for them: D1's and D2's outlines end 0.04 mm from pins 1 and 4,
+and beside pins 2, 3 and 5 the resistor lands and a via leave at most 0.64 mm that keeps
+0.15 mm from silkscreen, pads and vias, where the shortest name, `ID`, is 0.99 mm wide at
+0.8 mm. Right of the pins, 0.25 mm is left before the edge.
+
 ## parts dump
 
 - [Amphenol ICC (FCI) - 10104111-0001LF - CONN RCPT USB2.0 MICRO AB SMD RA](https://www.digikey.ca/en/products/detail/amphenol-cs-fci/10104111-0001LF/2350354)

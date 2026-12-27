@@ -2171,10 +2171,21 @@
 		(layer "Edge.Cuts")
 		(uuid "eaf1c655-e76d-4447-ab1b-9577d7780986")
 	)
-	(gr_text "+\nG"
-		(at 144.6911 107.2261 90)
+	(gr_text "+"
+		(at 143.7381 107.1266 0)
 		(layer "F.SilkS")
 		(uuid "d44cda4c-ebbb-441f-8c5e-a6400e8cfb9e")
+		(effects
+			(font
+				(size 1.308608 1.308608)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "G"
+		(at 145.6511 107.1266 0)
+		(layer "F.SilkS")
+		(uuid "7a5bfff2-3032-470f-a90d-ad84e6e2e77e")
 		(effects
 			(font
 				(size 1.308608 1.308608)
@@ -2193,10 +2204,22 @@
 			)
 		)
 	)
-	(gr_text "G\n+"
-		(at 144.6911 107.2261 -90)
+	(gr_text "+"
+		(at 143.6561 107.1396 0)
 		(layer "B.SilkS")
 		(uuid "936b14a2-a520-42d2-aaae-cf849945e353")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "G"
+		(at 145.6811 107.2696 0)
+		(layer "B.SilkS")
+		(uuid "4dc72bd6-aacc-4155-aabb-710e6740d268")
 		(effects
 			(font
 				(size 1.1684 1.1684)

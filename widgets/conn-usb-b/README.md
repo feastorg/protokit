@@ -23,6 +23,10 @@ The shell legs are tied to GND on the back; upstream left them unconnected.
 
 The header is on the back, its plastic under the board. It is one row, so each pin lands
 in its own breadboard row.
+The front names GND, D- and D+ beside their pins as well, so they show with the board
+plugged in. Pin 2 (VBUS) is named on the back only, as VCC: beside pin 2 the
+receptacle's pin-1 mark leaves 1.83 mm of front, clear of silkscreen and pad by 0.15 mm,
+and `VBUS` is 3.01 mm wide at the 0.8 mm text height that fits the other rows.
 
 ## parts dump
 

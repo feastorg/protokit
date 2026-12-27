@@ -2439,6 +2439,18 @@
 		(layer "Edge.Cuts")
 		(uuid "292be6e5-1a7e-4567-9790-104b488f3eca")
 	)
+	(gr_text "S1"
+		(at 143.4274 103.1486 0)
+		(layer "B.SilkS")
+		(uuid "a9443721-a80c-40ed-a38c-07b3c37294ce")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(segment
 		(start 146.84485 102.7486)
 		(end 147.43805 102.1436)

@@ -11,10 +11,10 @@ with a flyback diode across the load for inductive loads (motors, solenoids, rel
 
 | Header | Pin | Net | Connects to |
 |---|---|---|---|
-| J1 (CTRL, back) | 1 | GND | Q1 source, R2 |
-| J1 (CTRL, back) | 2 | CTRL | Q1 gate through R1 1 kΩ |
-| J1 (CTRL, back) | 3 | VLOAD | the load supply: J2 pin 1, D1 cathode |
-| J2 (OUT, front) | 1 (square pad) | VLOAD | the load's supply end |
+| J1 (CTRL, back) | 1 (`-` on the front, a triangle on the back) | GND | Q1 source, R2 |
+| J1 (CTRL, back) | 2 (`CTRL`) | CTRL | Q1 gate through R1 1 kΩ |
+| J1 (CTRL, back) | 3 (`+`) | VLOAD | the load supply: J2 pin 1, D1 cathode |
+| J2 (OUT, front) | 1 (square pad, `+` on the back) | VLOAD | the load's supply end |
 | J2 (OUT, front) | 2 | DRAIN | the load's switched end: Q1 drain (tab), D1 anode |
 
 The load goes between J2's pins; CTRL high turns Q1 on and pulls DRAIN to GND. R2 (10 kΩ)
