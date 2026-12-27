@@ -70,8 +70,10 @@ Check the part's DC-bias curve.
 
 ## layout
 
-27.94 x 12.7 mm, two layers. Power runs left to right along the board's centre line: J1,
-C5, U1, L1, then C3 and C4 and J3, with J1's and J3's pins placed about that line. The input
-loop follows the datasheet's Figure 25: C1 sits under U1's VIN and GND pins, and C2 over BST
-and SW. C3 and C4 are mirrored about the centre line. Both layers carry a GND pour,
-joined by vias at C1, C3, C4 and C5 and inside the FB track's loop over U1.
+40.64 x 10 mm, two layers, 1 mm corners. The height is C5's 7.1 mm courtyard plus about
+1.4 mm each side. Power runs left to right along the board's centre line: J1, C5, U1, L1,
+C3 and C4, J3, with J1's and J3's pins placed about that line and C3 and C4 upright in one
+row. The input loop follows the datasheet's Figure 25: C1 sits under U1's VIN and GND pins,
+the one part off the line, and C2 beside BST and SW. The legends sit beside the header pins
+they name; the VIN and VOUT tracks into J1 and J3, and the EN and FB tracks, run on the
+back, so no legend sits on a track. Both layers carry a GND pour, joined by vias.
