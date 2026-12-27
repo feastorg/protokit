@@ -427,12 +427,12 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 1.519 0.64 90)
+			(at 1.349 0.64 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.9017 0.9017)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -572,12 +572,12 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 1.524 0.635 90)
+			(at 1.434 0.655 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.9017 0.9017)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -717,12 +717,12 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 1.524 0.635 90)
+			(at 1.434 0.635 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.9017 0.9017)
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -862,12 +862,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at -1.524 -0.589 90)
+			(at -1.464 -0.589 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(effects
 				(font
-					(size 0.8 0.8)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 				(justify left bottom)
@@ -1682,7 +1682,7 @@
 		(uuid "d93a091c-8e16-5765-812a-88f2216beb86")
 		(effects
 			(font
-				(size 0.8 0.747776)
+				(size 1 0.93472)
 				(thickness 0.15)
 			)
 			(justify right)
@@ -1694,7 +1694,7 @@
 		(uuid "143139e4-f42a-5c58-a95b-b4498b353754")
 		(effects
 			(font
-				(size 0.8 0.747776)
+				(size 1 0.93472)
 				(thickness 0.15)
 			)
 			(justify right)
@@ -1713,12 +1713,12 @@
 		)
 	)
 	(gr_text "CC1"
-		(at 152.7411 103.7336 0)
+		(at 152.9211 103.8136 0)
 		(layer "F.SilkS")
 		(uuid "6d619e4f-491f-56f2-9c74-15443c3c5758")
 		(effects
 			(font
-				(size 0.8 0.747776)
+				(size 1 0.93472)
 				(thickness 0.15)
 			)
 			(justify right)
@@ -1730,7 +1730,7 @@
 		(uuid "8aedbf56-6837-5ab6-b57e-fa7f88a0cc5b")
 		(effects
 			(font
-				(size 0.8 0.747776)
+				(size 1 0.93472)
 				(thickness 0.15)
 			)
 			(justify right)
@@ -1742,7 +1742,7 @@
 		(uuid "d1220ac2-9e04-5bfc-af39-e0318e1ef703")
 		(effects
 			(font
-				(size 0.8 0.747776)
+				(size 1 0.93472)
 				(thickness 0.15)
 			)
 			(justify right)
@@ -1766,7 +1766,7 @@
 		(uuid "45f55242-931f-5b06-aec8-d4abd21678f9")
 		(effects
 			(font
-				(size 0.8 0.747776)
+				(size 1 0.93472)
 				(thickness 0.15)
 			)
 			(justify right)

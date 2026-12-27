@@ -31,6 +31,9 @@ where KiCad's 1.7 mm square pad 1 would come within 0.07 mm. On a solderless bre
 headers straddle the centre channel (columns c and g, say), and each pin has its own 5-hole strip: no two pins share one. A TSSOP on the
 back is at most 1.2 mm thick, under the header's 2.5 mm plastic.
 
+Silkscreen text is 1.0 mm tall except the back's "TSSOP-20", which stays 0.8 mm: it runs
+between the ends of U2's outline, where 0.81 mm fits.
+
 ## pinout
 
 Rows run from the top of the board, the side of J1's pin 1 and the SOIC's pin 1.
