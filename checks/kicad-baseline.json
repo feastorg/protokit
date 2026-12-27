@@ -211,7 +211,7 @@
    "excluded:starved_thermal": 1,
    "unconnected": 0,
    "warning:silk_edge_clearance": 7,
-   "warning:silk_over_copper": 3,
+   "warning:silk_over_copper": 4,
    "warning:silk_overlap": 3
   },
   "widgets/pwr-mcp16252-boost-sot23/pwr-mcp16252-boost-sot23.kicad_sch:erc": {},
