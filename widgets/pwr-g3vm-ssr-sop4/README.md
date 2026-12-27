@@ -69,6 +69,9 @@ an AC load, or a DC load wired the other way, leave D1 off or fit a bidirectiona
 
 ## layout
 
-20.32 x 10.16 mm, two layers, all parts on the front but the headers. The LED side is on
-the left, the output on the right, with U1 between them; the output tracks are 0.6 mm wide
-for the 700 mA rating.
+22.86 x 7.5 mm, two layers, 1 mm corners, all parts on the front but the headers. The
+height is D1's 4.7 mm courtyard plus about 1.4 mm each side. J1, R1, U1, D1 and J2 sit on
+one centre line, LED side on the left and output on the right; U1's pin rows line up with
+the header rows, so every track is straight. The legends sit beside the header pins they
+name, and the tracks under them run on the back. The output tracks are 0.6 mm wide for the
+700 mA rating.
