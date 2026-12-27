@@ -286,6 +286,14 @@ zero). `release.yml` refuses any other tag.
   on a machine without it replaces the stored outlines (`render_cache`) with the
   substitute's. Decorative lettering is drawn as silkscreen polygons instead, as on
   protoplus and project-board-olimex-smt.
+- Silkscreen text on a widget has a stroke of at least 0.15 mm, JLCPCB's minimum
+  silkscreen line width, and each widget's `.kicad_pro` sets `min_text_thickness` to
+  0.15 mm so DRC holds it (#101). KiCad draws a stroke no wider than a quarter of the
+  text's smaller size (`ClampTextPenSize` in `gr_text.cpp`), and DRC measures that
+  drawn width, so a 0.15 mm stroke needs text at least 0.6 mm wide. DRC skips hidden
+  text. Footprint graphics (outlines, pin-1 marks) keep their library's widths, 0.12 mm
+  in KiCad's stock footprints: DRC compares each copy's graphics with its library and
+  reports a changed one as `lib_footprint_mismatch`.
 
 ## Conventions
 

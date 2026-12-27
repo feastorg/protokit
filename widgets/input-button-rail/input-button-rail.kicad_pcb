@@ -540,7 +540,7 @@
 			(effects
 				(font
 					(size 1.1557 1.1557)
-					(thickness 0.1143)
+					(thickness 0.15)
 				)
 				(justify left bottom)
 			)
@@ -792,7 +792,7 @@
 			(effects
 				(font
 					(size 0.8 0.8)
-					(thickness 0.12)
+					(thickness 0.15)
 				)
 				(justify left bottom mirror)
 			)
@@ -942,7 +942,7 @@
 			(effects
 				(font
 					(size 0.8 0.8)
-					(thickness 0.12)
+					(thickness 0.15)
 				)
 				(justify right top mirror)
 			)
@@ -1092,7 +1092,7 @@
 			(effects
 				(font
 					(size 0.90871 0.90871)
-					(thickness 0.10729)
+					(thickness 0.15)
 				)
 				(justify right top mirror)
 			)
@@ -1236,7 +1236,7 @@
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.12)
+				(thickness 0.15)
 			)
 			(justify left bottom)
 		)
@@ -1248,7 +1248,7 @@
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.12)
+				(thickness 0.15)
 			)
 			(justify left top)
 		)
