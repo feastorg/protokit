@@ -300,7 +300,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF33A"
+		(property "Value" "SMF33CA"
 			(at 0 2 90)
 			(layer "F.Fab")
 			(uuid "5c6d8117-c032-48eb-aed0-53bf2f16fcdc")

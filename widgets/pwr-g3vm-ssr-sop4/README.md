@@ -17,8 +17,8 @@ Silkscreen text is 1.0 mm tall with a 0.15 mm stroke throughout, and the project
 |---|---|---|---|
 | J1 (IN, back) | 1 (square pad) | IN | U1 pin 1, the LED anode |
 | J1 (IN, back) | 2 | RTN | R1 1.3 kΩ to U1 pin 2, the LED cathode |
-| J2 (OUT, back) | 1 (square pad) | OUT- | U1 pin 4; D1 anode |
-| J2 (OUT, back) | 2 | OUT+ | U1 pin 3; D1 cathode |
+| J2 (OUT, back) | 1 (square pad) | OUT- | U1 pin 4; D1 |
+| J2 (OUT, back) | 2 | OUT+ | U1 pin 3; D1 |
 
 Both headers are on the back, their plastic under the board, and each puts its two pins in
 one column 2.54 mm apart: plug them into two strips, not one. The front silkscreen marks IN
@@ -29,9 +29,9 @@ Drive IN high against RTN (logic ground) to close the output. From 5 V the LED c
 IFT as 1 mA maximum and the operating LED current as 2 mA typical, 25 mA maximum
 (Recommended Operating Conditions), so either logic level turns the relay on.
 
-The output is a pair of MOSFETs in series, so it switches either polarity: OUT+ and OUT-
-name D1's orientation, not a requirement on the load. With an AC load, D1 must go (see
-parts).
+The output is a pair of MOSFETs in series, so it switches either polarity, and D1 is
+bidirectional: OUT+ and OUT- are names, not a requirement on the load. It switches DC
+either way round, or AC up to 33 V peak.
 
 ## ratings
 
@@ -51,8 +51,9 @@ and output-side pads (U1's two rows, 4.95 mm between centres, 1.2 mm wide) are 3
 apart edge to edge, and nothing here was designed or tested to a safety standard. Treat it as functional isolation for low-voltage
 work, not as a mains barrier.
 
-D1, the SMF33A, stands off 33 V, which is the part number. Above that it starts to conduct,
-so with D1 fitted the working load voltage is 33 V or less.
+D1, the SMF33CA, stands off 33 V in either direction, which is the part number. Above that
+it starts to conduct, so with D1 fitted the working load voltage is 33 V or less, DC or AC
+peak.
 
 ## parts
 
@@ -60,12 +61,14 @@ so with D1 fitted the working load voltage is 33 V or less.
 |---|---|---|---|
 | U1 | Omron G3VM-61VY4 | KiCad-Master-Lib `KMLib_Relays:G3VM-61VY4` | symbol `KMLib_Electromechanical:G3VM-61VY4`; pins 1 LED anode, 2 LED cathode, 3 and 4 output |
 | R1 | 1.3 kΩ | `Resistor_SMD:R_0603_1608Metric` | LED current, above |
-| D1 | SMF33A TVS, unidirectional | `Diode_SMD:D_SMF` | across the output: clamps an inductive load's turn-off spike under the 60 V rating |
+| D1 | SMF33CA TVS, bidirectional | `Diode_SMD:D_SMF` | across the output: clamps an inductive load's turn-off spike under the 60 V rating |
 
-D1 is unidirectional, as on the slice, so it suits a DC load with OUT+ the positive side. For
-an AC load, or a DC load wired the other way, leave D1 off or fit a bidirectional part
-(SMF33CA) on the same land. I have not checked the SMF33A's clamping voltage against the
-60 V rating at a given surge current; read its maker's sheet before relying on it.
+D1 is the bidirectional part where the IOCT slice fits the unidirectional SMF33A, so the
+widget works with the load wired either way round. Littelfuse's SMF33CA breaks down at
+36.7 V minimum and clamps at 53.3 V at 3.8 A (200 W, 10/1000 µs), below the relay's 60 V.
+Those are the figures distributors list for the part (DigiKey, JLCPCB C1851347); I have not
+read them from Littelfuse's own sheet. An inductive load still wants a flyback diode across
+it, or D1 takes the coil's energy at every switch-off.
 
 ## layout
 
