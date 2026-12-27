@@ -23,7 +23,9 @@ recommended layout places them. The housing front
 sits on the board's left edge, and the bushing stands 4 mm past it.
 
 The header is on the back, its plastic under the board, and the labels are on the back
-too. The upstream board's labels read RIGHT, LEFT, GND from pin 3 to pin 1, which its copper
+too, so they face the breadboard once it is plugged in. The front has no room for them:
+the jack's body outline ends 0.47 mm from the pads, and the pads 0.65 mm from the right
+edge. The upstream board's labels read RIGHT, LEFT, GND from pin 3 to pin 1, which its copper
 contradicts: the copper took the jack's doubled sleeve pin to header pin 2, its jack pin 2
 to header pin 3 and its pin 3 to header pin 1. The silkscreen was wrong; the copper's
 pinout is kept, so a board built from an earlier release plugs in the same way, with the

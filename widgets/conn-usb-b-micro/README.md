@@ -29,6 +29,8 @@ back through a via.
 
 The header is on the back, its plastic under the board. It is one row, so each pin lands
 in its own breadboard row.
+The front names each pin beside it as well (VBUS, as the net is named, for the back's
+VCC), so the names show with the board plugged in.
 
 ## parts dump
 

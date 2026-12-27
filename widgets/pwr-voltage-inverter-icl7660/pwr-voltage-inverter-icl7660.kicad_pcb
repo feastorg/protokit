@@ -2171,14 +2171,25 @@
 		(layer "Edge.Cuts")
 		(uuid "eaf1c655-e76d-4447-ab1b-9577d7780986")
 	)
-	(gr_text "+\nG"
-		(at 144.6911 107.2261 90)
+	(gr_text "+"
+		(at 143.7381 107.1266 0)
 		(layer "F.SilkS")
 		(uuid "d44cda4c-ebbb-441f-8c5e-a6400e8cfb9e")
 		(effects
 			(font
 				(size 1.308608 1.308608)
-				(thickness 0.113792)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "G"
+		(at 145.6511 107.1266 0)
+		(layer "F.SilkS")
+		(uuid "7a5bfff2-3032-470f-a90d-ad84e6e2e77e")
+		(effects
+			(font
+				(size 1.308608 1.308608)
+				(thickness 0.15)
 			)
 		)
 	)

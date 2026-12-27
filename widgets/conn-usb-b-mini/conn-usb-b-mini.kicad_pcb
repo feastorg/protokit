@@ -1031,6 +1031,54 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "GND"
+		(at 69.555 62.555 0)
+		(layer "F.SilkS")
+		(uuid "70839880-82c6-42b4-8f08-bda77aa8720c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "VBUS"
+		(at 69.555 60.015 0)
+		(layer "F.SilkS")
+		(uuid "d122fd2d-b56c-4386-8100-1b21ebfcf3bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "D-"
+		(at 69.555 57.475 0)
+		(layer "F.SilkS")
+		(uuid "3d4fea45-49ed-4a9e-a25c-1e26763477a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "D+"
+		(at 69.555 54.935 0)
+		(layer "F.SilkS")
+		(uuid "33ea5105-8419-4231-9cfd-67689aee5fcc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
 	(segment
 		(start 58.5 60.345)
 		(end 60 60.345)
