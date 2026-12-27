@@ -19,15 +19,16 @@ boards/<item>/      a board; a family keeps one folder per size inside
                     (boards/classic-protoboard/10x24/)
 widgets/<item>/     a breadboard module, named [type]-[footprint]-[variant or feature]
                     (docs/widgets/naming-convention.md)
-docs/               documentation, published by GitHub Pages (built from the repo
-                    root); docs/catalog.md is generated
+docs/               documentation, published on feastorg.github.io/projects/protokit/;
+                    docs/catalog.md is generated
 lib/KiCad-Master-Lib
                     a submodule, pinned by commit: the footprints the boards link
                     to and the pkidl board files read
 scripts/            catalog.py validates every item.yaml and builds docs/catalog.md;
                     generate.py writes the pkidl items' boards and the library
                     tables; kicad_check.py and build_outputs.py run ERC/DRC
-                    and build the fab outputs
+                    and build the fab outputs; stage_site.py completes the
+                    Pages site
 tests/              their tests
 ```
 
@@ -247,6 +248,13 @@ A tag is `YEAR.MONTH.PATCH` with no leading zeros. PATCH counts the month's rele
 from 0: December 2026's are `2026.12.0`, `2026.12.1`, and January 2027's first is
 `2027.1.0`, never `2027.01.0` (semantic-versioning tools reject or rewrite a leading
 zero). `release.yml` refuses any other tag.
+
+The same tag deploys https://feastorg.github.io/protokit/ (`pages.yml`): the docs outputs
+`docs.yml` built for the tagged commit on main, `outputs.json` and `catalog.json`, which
+feastorg.github.io reads for the item pages, and redirects to its pages
+(`scripts/stage_site.py`). The release does not wait for the site. If the commit has no
+successful Docs run, `pages.yml` fails and says so: re-run Docs, then run `pages.yml` by
+hand for the tag.
 
 ## KiCad
 
